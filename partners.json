@@ -1,0 +1,1004 @@
+[
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/analyze-and-manage-client-engagement",
+    "title": "Use Partner Clients",
+    "sections": [
+      {
+        "title": "Review your Partner Clients",
+        "content": [
+          "To review your Partner Clients:",
+          "• In your HubSpot account, navigate toCRM>Partner Clients.",
+          "• In the table, you can review your Partner Client records.",
+          "For customer data privacy protection, when reviewing individual Partner Client records, the Partner Client properties displayed and the available property groups will vary based on the Solution Partner's relationship with each client.",
+          "To measure how much value your customers are receiving from their HubSpot subscriptions, you can consult the Unified Usage Score (UUS). Learn more about the Unified Usage Score on the HubSpot Academy.",
+          "Please note:you must be logged into your partner account to view partner-specific HubSpot Academy content."
+        ]
+      },
+      {
+        "title": "Partner Client default properties",
+        "content": [
+          "To view your Partner Client properties:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toProperties.",
+          "• Click theSelect an object drop down menu and selectPartner Client.",
+          "Learn how to create and edit a custom Partner Client property."
+        ]
+      },
+      {
+        "title": "Use Partner Clients",
+        "content": [
+          "The Partner Clients object is like other HubSpot CRM objects such as contacts and companies. With this object, you can:",
+          "• Edit the Partner Client record",
+          "• Associate it to other object records like companies",
+          "• View and filter records for segmentation purposes. For example, create a view or list that shows your relationship type with each client and the amount ofSold MRRassociated with each client. Learn how toview and filter records and create lists.",
+          "• Create custom object properties.",
+          "• Use Partner Client properties in work flows. For example, create a work flow that will send a notification to the record owner based on theManaged relationship estimated expiration date property.",
+          "• Create custom reports. For example, create a report showing the number of services set to expire in the next 90 days. Learn how to create custom single object reports and how to use the custom report builder."
+        ]
+      }
+    ],
+    "meta_description": "If you are a HubSpot Solution Partner, use the Partner Clients object to access new data and collaboration tools for sold and managed customers. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:37:08.646567"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/assign-the-partner-seat-to-partner-and-provider-employees",
+    "title": "Assign the Partner Seat to Partner and Provider employees",
+    "sections": [
+      {
+        "title": "Assign the Partner Seat",
+        "content": [
+          "There are two methods to add a Solutions Partner and Provider employee to a client's account: from the Partner account or directly in the client's account. Learn more about how to assign the Partner Seat via these two methods."
+        ]
+      },
+      {
+        "title": "Assign the Partner Seat via the Partner's account",
+        "content": [
+          "The employee is automatically granted eligibility and access to the Partner Seat when added as a Partner admin in the client account directly via theClient Access Manager."
+        ]
+      },
+      {
+        "title": "Assign the Partner Seat in the client's account",
+        "content": [
+          "To assign a user in the client's account to a Partner Seat:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate to Users & Teams.",
+          "• In the top right, click Create user.",
+          "• Enter the employee's email address into the Add email address(es) field.",
+          "• If the user is also a user in an existing Solutions Partner account and has an approved email partner domain, you can assign the user a Partner Seat from the Seat assignment drop down menu. If the user does not meet this criteria, you can assign the user a Core Seat or a View-Only Seat.",
+          "• In the Choose to narrow access section, select which permission template you want to assign to the user.",
+          "• Click Next.",
+          "• Click Send to create the user. The user will receive an email notification stating that they've been added as a user in the client's account.",
+          "Please note: the Partner user must have Add and edit users permissions to add a user in the client account."
+        ]
+      },
+      {
+        "title": "Change a user's seat to a Partner Seat",
+        "content": [
+          "If you mistakenly added a user to a Core or View-Only Seat and you want to change it to a Partner Seat, there are two ways to do so: from the Partner account or directly in the client's account."
+        ]
+      },
+      {
+        "title": "Change to the Partner Seat via the Partner's account",
+        "content": [
+          "The user is automatically granted eligibility and access to a Partner Seat when a Partner admin makes any permission changes on a user in the Partner account. No extra steps are required."
+        ]
+      },
+      {
+        "title": "Change to the Partner Seat via the client's account",
+        "content": [
+          "You must either be asuper adminor haveAdd and edit userand Modify billing permissions to edit a user's seat.",
+          "To change a user's seat to a Partner Seat:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toUsers & Teams.",
+          "• Hover over the user and click Edit permissions.",
+          "• Click theSeat assignment drop down menu, then selectPartner Seat.",
+          "• In theChoose to narrow access section, select which permission template you want to assign to the user.",
+          "• ClickSave."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about the Partner Seat and how to assign it to HubSpot Solution Partner and Provider employees. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:37:22.976715"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/create-and-add-your-partner-profile-to-the-solutions-directory",
+    "title": "Create and add your profile to the HubSpot Solutions Directory",
+    "sections": [
+      {
+        "title": "Company Info",
+        "content": [
+          "In theCompany Infotab, you can add details for your company profile.",
+          "• In theBasic information section, enter your Company name and Website.",
+          "• If you have a company logo, click Upload to add your logo.",
+          "• In theProfile URLsection, enter your company nameto customize your profile URL. Only use hyphens to separate words. Your profile URL will be:https://ecosystem.hub spot qa.com/marketplace/solutions/[company-name]",
+          "• Add your office location. Use theDo you have a physical office or does your team work remotely?drop down menu to select if your location is a physical office location or a remote location. Physical office location:enter the street address for your office. If your company has multiple physical office locations, you can click Add another location to enter a new location. Your company profile can list up to five office locations. Work remotely:enter up to five locations where you’re available to physically meet with clients. These locations will be listed on your profile when you hover over the “Remote” label.",
+          "• Physical office location:enter the street address for your office. If your company has multiple physical office locations, you can click Add another location to enter a new location. Your company profile can list up to five office locations.",
+          "• Work remotely:enter up to five locations where you’re available to physically meet with clients. These locations will be listed on your profile when you hover over the “Remote” label.",
+          "Please note:if it is determined that you don't have an office in a location listed on your profile, HubSpot will remove the location.",
+          "• Your profile will appear when filtering the directory to the countries or states you entered when creating your profile.",
+          "• Enter a company description.",
+          "• In the top right, clickNext.",
+          "In theServicestab, you can add details for the services you provide.",
+          "• In theAreas of expertise section, use the drop down menus to select the services you offer and the industries you operate in.",
+          "• In theRegionsection, select the regions your company serves customers in.",
+          "• In theLanguagesection, select the languages your company serves customers in.",
+          "• In theBudgetsection, select abudget range for your company's services.",
+          "• To view your directory profile, click Previewin the top right.",
+          "• When you're finished, click Publish in the top right to take your profile live.",
+          "For more information and assistance with the HubSpot Solutions Directory, check out the HubSpot Solutions Directory FAQ."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to create and add your partner profile to the HubSpot Agency Directory to share information about your business and make it easy for HubSpot customers to find you.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:37:34.720829"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partners/create-and-manage-confirmation-links-in-your-partner-account",
+    "title": "Create and manage POI confirmation links in your partner account",
+    "sections": [
+      {
+        "title": "Automated confirmation links",
+        "content": [
+          "To save time and make the shared selling process more efficient, a POI is automatically generated and attached to the deal when a quote is created from a shared deal. There must be a HubSpot partner attached to the quote for the POI to generate automatically.",
+          "Notifications will be sent to the HubSpot partner and HubSpot Partner Development Manager (PDM) when the POI is created, updated, and when it is rejected or confirmed by the customer. If the quote is updated, the POI will also be updated to reflect the changes made.",
+          "To find your automatically generated POIs:",
+          "• In your HubSpot account, navigate toPartner>Dashboard.",
+          "• Navigate to theConfirmation Linkstab.",
+          "In some cases, you might need to manually create a POI. These cases include:",
+          "• If the automatically created link was rejected by the customer and you need create a new one.",
+          "• If the customer contacted you to change something on the quote, a new POI must be manually created.",
+          "• If there are any issues with the automatic generation."
+        ]
+      },
+      {
+        "title": "Manually create a confirmation link",
+        "content": [
+          "• In your HubSpot account, navigate toPartner>Dashboard.",
+          "• Navigate to theConfirmation links tab.",
+          "• In the top right, click Create confirmation link.",
+          "• In the right sidebar, select the check box next to the product type then use the drop down menu to select the on boarding type.",
+          "Please note:allProfessionalandEnterpriseproducts require on boarding.",
+          "• If you are providing on boarding, click to toggle theProviding on boarding switch on.",
+          "• Click theEstimated on boarding duration drop down menu to select the estimated length of on boarding.",
+          "• click Preview.",
+          "• Enter a name for your confirmation link. click Create.",
+          "• If this confirmation link is to be used in a shared deal, you can attach it directly to the shared deal.Navigate to the shared dealin your portal.In theProof of Involvementsection, click Add.Select the confirmation link you want to add to the deal and click Add.Once the link has been added, your PDM will be able to view it on the shared deal.",
+          "• Navigate to the shared dealin your portal.",
+          "• In theProof of Involvementsection, click Add.",
+          "• Select the confirmation link you want to add to the deal and click Add.",
+          "• Once the link has been added, your PDM will be able to view it on the shared deal.",
+          "• Once the confirmation link has been created, your Partner Development Manager will automatically be notified.",
+          "• To remove the confirmation link from a shared deal:In theProof of Involvementsection, clickActions.ClickRemove from dealand clickDelete.",
+          "• In theProof of Involvementsection, clickActions.",
+          "• ClickRemove from dealand clickDelete.",
+          "• Any updates to theProof of Involvementsection will be reflect on the deal's activity timeline.",
+          "• For non-shared deals, reach out to your PDM and ask them to add the confirmation link to the appropriate deal.",
+          "• In either case above, the confirmation link will automatically be sent to your customer as part of their checkout experience when confirming their purchase",
+          "• If there is an issue with attaching the confirmation link to the checkout flow, clickCopyto copy the link, then share the link with your client.",
+          "When the client has confirmed or rejected the confirmation link, you will receive an email notification. When a confirmation link is confirmed, your PDM will automatically be notified. When a confirmation link is rejected, the email will include a rejection reason.",
+          "You can also review confirmation link statuses in your partner dashboard."
+        ]
+      },
+      {
+        "title": "Review and manage your confirmation links",
+        "content": [
+          "Once you have created a confirmation link you can track and manage them from your confirmation links dashboard."
+        ]
+      },
+      {
+        "title": "Review your confirmation link status",
+        "content": [
+          "• In your HubSpot account, navigate toPartner>Dashboard.",
+          "• Navigate to theConfirmation links tab.",
+          "• In theClient & status column, you can track your confirmation links by status:Pending:your client has not been assigned.Confirmed:your client has confirmed the confirmation link that was sent.Rejected:your client has rejected the confirmation link. A reason for rejection will be included.",
+          "• Pending:your client has not been assigned.",
+          "• Confirmed:your client has confirmed the confirmation link that was sent.",
+          "• Rejected:your client has rejected the confirmation link. A reason for rejection will be included."
+        ]
+      },
+      {
+        "title": "Manage your confirmation links",
+        "content": [
+          "• In your HubSpot account, navigate toPartner>Dashboard.",
+          "• Navigate to theConfirmation links tab.",
+          "• Hover over an existing confirmation link and click theActionsdropdown menu to manage your confirmation link:Preview:preview your confirmation link.Edit:edit yourPendinglinks.ConfirmedandRejectedconfirmation links cannot be edited.Clone:clone your confirmation link.Remove:permanently delete your pending confirmation link. Confirmed or rejected confirmation links cannot be deleted.",
+          "• Preview:preview your confirmation link.",
+          "• Edit:edit yourPendinglinks.ConfirmedandRejectedconfirmation links cannot be edited.",
+          "• Clone:clone your confirmation link.",
+          "• Remove:permanently delete your pending confirmation link. Confirmed or rejected confirmation links cannot be deleted."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about creating and managing your confirmation links for use in your partner account.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:37:46.273186"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/create-shared-partner-deals",
+    "title": "Create shared partner deals",
+    "sections": [
+      {
+        "title": "Create a shared deal",
+        "content": [
+          "To create a shared deal, create a deal from the contact or company record:",
+          "• Navigate to your contact or company records:Contacts:In your HubSpot account, navigate toCRM>Contacts.Companies:In your HubSpot account, navigate toCRM>Companies.",
+          "• Contacts:In your HubSpot account, navigate toCRM>Contacts.",
+          "• Companies:In your HubSpot account, navigate toCRM>Companies.",
+          "• Click the name of the contact or company you want to register.",
+          "• In the right panel, navigate to theShared deal section.",
+          "• Click+Add.",
+          "• In the right panel, enter your shared deal details.Deal name:the deal name will sync one-way to HubSpot. Once created, any changes made to the deal name will not sync between HubSpot and your account.Pipeline:this property does notsync to HubSpot from your partner account.Deal stage:this property does notsync to HubSpot from your partner account.Close date:this property syncs to HubSpot. Once created, if the close date property is adjusted in HubSpot, this will sync to theShared Sellingcard in your partner account.HubSpot product interest:this property syncs both ways between HubSpot and your partner account.Deal owner:this property does notsync between HubSpot and your partner account.Deal team:this property syncs both ways between HubSpot and your partner account.Associated company:this property will sync one-way to HubSpot.Associated contact:this property will notsync to HubSpot.",
+          "• Deal name:the deal name will sync one-way to HubSpot. Once created, any changes made to the deal name will not sync between HubSpot and your account.",
+          "• Pipeline:this property does notsync to HubSpot from your partner account.",
+          "• Deal stage:this property does notsync to HubSpot from your partner account.",
+          "• Close date:this property syncs to HubSpot. Once created, if the close date property is adjusted in HubSpot, this will sync to theShared Sellingcard in your partner account.",
+          "• HubSpot product interest:this property syncs both ways between HubSpot and your partner account.",
+          "• Deal owner:this property does notsync between HubSpot and your partner account.",
+          "• Deal team:this property syncs both ways between HubSpot and your partner account.",
+          "• Associated company:this property will sync one-way to HubSpot.",
+          "• Associated contact:this property will notsync to HubSpot.",
+          "• ClickNext.",
+          "• Enter qualifying information about the deal in theIntro note,Specific pain/opportunity definedandNext steps fields.",
+          "• click Create shared deal."
+        ]
+      },
+      {
+        "title": "Register an existing deal as a shared deal",
+        "content": [
+          "To register an existing deal as a shared deal, the following conditions need to be met:",
+          "• As a partner, you need to be under your capacity limit.",
+          "• There must be a company and contact record associated with the deal record.",
+          "To register the deal:",
+          "• In your HubSpot account, navigate toCRM>Deals.",
+          "• Click the name of the deal you want to convert to a shared deal.",
+          "• In the right panel, in theShared Dealssection, clickConvert to shared deal.",
+          "• Follow thesame steps aboveto fill out information about the shared deal and qualifying information.",
+          "Creating a shared deal in a partner account will automatically create the deal in HubSpot's CRM and assign it to a HubSpot sales representative.",
+          "Both the HubSpot sales representative and the partner will have shared visibility to comments, partner compensation eligibility, products selected during deal registration, and any quotes associated with the deal record if relevant."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about creating and managing shared deals in your partner account to collaborate with the HubSpot sales team.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:37:57.690866"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/earn-managed-mrr-credit",
+    "title": "Earn Managed MRR Credit",
+    "sections": [
+      {
+        "title": "Earn Managed MRR credit",
+        "content": [
+          "• If the partner employee is already a user in the client's HubSpot account and have an email address that matches the partner employee email domain, they will automatically be assigned. You will not need to take further action.",
+          "• If an employee does not have the partner employee email domain, you must manually link the employee to the client's account for them to receive managed credit for their actions.In your HubSpot Partner account, navigate toPartner>Client Access Manager.In theEmployeestab, hover over the employee you want to associate to a client account and clickActions>Link clients.Select a client from the drop down menu and clickConfirm.",
+          "• In your HubSpot Partner account, navigate toPartner>Client Access Manager.",
+          "• In theEmployeestab, hover over the employee you want to associate to a client account and clickActions>Link clients.",
+          "• Select a client from the drop down menu and clickConfirm.",
+          "• If the partner employee is deactivated in the client's HubSpot account:In your Partner account, navigate toPartner>Client Access Manager.Click theClientstab and click the name of a client.Hover over a deactivated employee and clickActions, then selectReactivate user on client.",
+          "• In your Partner account, navigate toPartner>Client Access Manager.",
+          "• Click theClientstab and click the name of a client.",
+          "• Hover over a deactivated employee and clickActions, then selectReactivate user on client.",
+          "Please note:only Partner admins can add or reactivate employees. You can link employees as long as you have access to the Client Access Manager.",
+          "You will receive Managed MRR credit as long as your employees are set up correctly and consistently perform qualifying activities in the client’s account.",
+          "• Each qualifying activity performed by each employee counts towards Managed MRR credit for60 days, after which it will expire.",
+          "• Once the activities of all partner employees in the client account expire, you will stop receiving Managed MRR credit.",
+          "Please note:certain partner tiers have additional requirements for the number of qualifying activities that must be performed in a given timeframe. Read more about those requirements here.",
+          "To confirm if you’re receiving Managed MRR credit for your employee’s activity in the client’s account:",
+          "• In your HubSpot account, navigate toPartner>Dashboard.",
+          "• Click thePoints Breakdowntab.",
+          "• Use the search bar to search for a specific client.",
+          "• In theManagedcolumn, you will see both theManaged MRR Creditin the client’s account currency, and theManaged Tier points associated with the client."
+        ]
+      },
+      {
+        "title": "Ending the managed client relationship",
+        "content": [
+          "You will no longer receive Managed MRR credit after ending a managed relationship with a client. Any one of the following actions will immediately end a managed relationship:",
+          "• Removing all partner employee from a client's HubSpot account.",
+          "• Removing all partner employees managing the client from your Partner account."
+        ]
+      },
+      {
+        "title": "Remove all employees from a client's HubSpot account",
+        "content": [
+          "To remove all partner employees from a client's HubSpot account:",
+          "• In your Partner account, navigate toPartner>Client Access Manager.",
+          "• In theClientstab, click theAccess types filter and select all the check boxes. This ensures you have a list of clients that any of your employees have access to.",
+          "• Click the name of the client you want to end the managed relationship with.",
+          "• Select the check box to select all employees.",
+          "• ClickRemove partner employee.",
+          "• In the wizard, review all employees and the assets affected.",
+          "• ClickConfirm removal.",
+          "Doing the following will not immediately end a managed relationship between youand your HubSpot client. The relationship will only end60 days after the last qualifying partner activity in the client account:",
+          "• Deactivating all partner employees who manage the client in your partner account.",
+          "• Ceasing all partner activity in the client’s account."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to receive Managed MRR credit for your client relationships. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:38:10.703160"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/grant-partner-admin-access-to-partner-employees",
+    "title": "Grant Partner Admin permissions to partner employees",
+    "sections": [
+      {
+        "title": "Before you get started",
+        "content": [
+          "A Partner admin is designed as an alternative to a super admin for HubSpot Solutions Partner and Provider employees working in your HubSpot account. Review the table for the differences between the two types of admins and the available features:"
+        ]
+      },
+      {
+        "title": "Approve a Partner admin access link",
+        "content": [
+          "• You will receive a Partner admin access link from your partner via email or other channels.",
+          "• Click on the access link and clickApprove.You will be redirected to a page to choose the specific HubSpot account you want to grant the partner access to.",
+          "• You will be redirected to a page to choose the specific HubSpot account you want to grant the partner access to.",
+          "• Once granted, the partner employee will be created in your HubSpot account with full partner admin permissions.",
+          "• Once granted, the partner employee will be created in your HubSpot account with full partner admin permissions."
+        ]
+      },
+      {
+        "title": "Migrate a super admin to Partner admin",
+        "content": [
+          "If the partner employee is already a super admin in your HubSpot account, there are two ways to migrate them to a Partner admin:",
+          "• The Partner employee can migrate themselves in their Partner account.",
+          "• You can also change their permissions in your account by editing their user permissions."
+        ]
+      },
+      {
+        "title": "Create a Partner admin directly in your HubSpot account",
+        "content": [
+          "You can also create a Partner admin directly in your HubSpot account. When setting up a Partner admin, the Partner admin permission set will only appear for eligible partner employees. If the user is not an eligible partner employee, this option will not display.",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toUsers & Teams.",
+          "• In the upper right, click Create user.",
+          "• Enter the user'semail address and clickNext.",
+          "• SelectStart with a template>Narrow access with a default permission set.",
+          "• Click theSelect template drop down menu and select thePartner admin default set."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to assign HubSpot Solutions Partner employees Partner admin permissions.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:38:23.452995"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partners/hubspot-solutions-directory-frequently-asked-questions",
+    "title": "HubSpot Solutions Directory | Frequently Asked Questions",
+    "sections": [
+      {
+        "title": "How do I publish my profile?",
+        "content": [
+          "You can create your profile for the Solutions Directory following these instructions."
+        ]
+      },
+      {
+        "title": "Is the directory listing free?",
+        "content": [
+          "Yes. All inbound-certified companies can be listed in the Solutions Directory for free."
+        ]
+      },
+      {
+        "title": "Why do I have to be inbound-certified?",
+        "content": [
+          "Thecertificationis required to make sure your company is equipped to deliver quality Inbound services to your clients. The Inbound Certification teaches this methodology."
+        ]
+      },
+      {
+        "title": "I published or changed my profile; why don't I see it live?",
+        "content": [
+          "There is a nightly sync that needs to occur before new profiles appear or before changes are reflected in your existing profile. Wait 24 hours before looking for your new or updated profile."
+        ]
+      },
+      {
+        "title": "Can I use two different URLs in my profile - one for the Contact Us CTA and one for the website URL?",
+        "content": [
+          "Not right now. The same URL is used for both links. You can also use a custom link here, which takes visitors to a custom page on your site."
+        ]
+      },
+      {
+        "title": "My company has two locations or multiple offices across the country/globe. Can I list my company in multiple locations?",
+        "content": [
+          "Yes you canlist up to five office locations or five remote locations."
+        ]
+      },
+      {
+        "title": "How do reviews work?",
+        "content": [
+          "Learn more about how to leave a review and review guidelines. A reviewer must be logged in to their HubSpot account to submit a review."
+        ]
+      },
+      {
+        "title": "How do I manage notifications for reviews?",
+        "content": [
+          "Users in a HubSpot account with a directory profile are opted-in to receiving notifications about new reviews or reviews that are removed automatically. An individual user can customize their notifications in theNotifications Centerin theGeneralsection."
+        ]
+      },
+      {
+        "title": "How do I reply to reviews?",
+        "content": [
+          "Learn more about replying to reviews in your Solutions Directory profile."
+        ]
+      },
+      {
+        "title": "How do I add a Solutions Directory review badge to my website",
+        "content": [
+          "A review badge is a pre-designed, hyperlinked image that can be added to your website to help drive traffic to your Solutions Directory profile. Learn more about adding a review badge to your website."
+        ]
+      },
+      {
+        "title": "Where are my case studies?",
+        "content": [
+          "While you can use case studies in your HubSpot account, for now case studies won't be live on your profile page."
+        ]
+      },
+      {
+        "title": "How does rank work?",
+        "content": [
+          "HubSpot partners earn tiers based on the level of success they've achieved for their clients using inbound marketing or sales, plus HubSpot's software — ranked from elite level (highest honor) to gold level. Partners that have not earned a tier (and companies that are not HubSpot partners) are listed after tiered partners."
+        ]
+      },
+      {
+        "title": "Is the directory localized for non-English speakers?",
+        "content": [
+          "Yes. The directory is currently available inSpanish,French,German,Japanese, andPortuguese."
+        ]
+      },
+      {
+        "title": "Still having trouble creating your profile?",
+        "content": [
+          "If you are still having trouble creating your profile,contact support."
+        ]
+      }
+    ],
+    "meta_description": "Find the answers to frequently asked questions about setting up a profile on the agency directory and how to use the directory once your profile is live. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:38:34.470772"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/hubspot-default-partner-lists",
+    "title": "HubSpot's default partner lists",
+    "sections": [
+      {
+        "title": "Content",
+        "content": [
+          "Last updated:February 11, 2025",
+          "As a HubSpot Partner, you will have five default partner lists to help you gain insight into the overall status of your registered leads and review them cumulatively.",
+          "• In your HubSpot account, navigate toCRM>Lists.",
+          "• In the upper right, use the search boxto locate the five default lists by searching \"HubSpot Partner\".",
+          "• HubSpot Partner – Expired:this list contains contacts that have expired and are no longer registered.",
+          "• HubSpot Partner – Invalid Data:this list contains contacts that cannot be registered because they are missing required contact information for registration. Possible information that is missing or invalid include:First nameLast nameWebsite URLEmailCompany",
+          "• First name",
+          "• Last name",
+          "• Website URL",
+          "• Email",
+          "• Company",
+          "• First name",
+          "• Last name",
+          "• Website URL",
+          "• Email",
+          "• Company",
+          "• HubSpot Partner – Pending Registration:this list contains contacts that you have requested to register but have not yet been processed by HubSpot.",
+          "• HubSpot Partner – Registered:this list contains contacts that have been processed in HubSpot’s sales database and are owned by your company until the listed expiration date.",
+          "• HubSpot Partner – Unavailable:this list contains contacts that cannot be registered under your company as they are being pursued by HubSpot or have already been registered by HubSpot or another HubSpot Partner."
+        ]
+      }
+    ],
+    "meta_description": "In your HubSpot Partner account, there are five default partner lists to help you gain insight into the overall status of your registered leads and review them cumulatively.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:38:46.103800"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/hubspot-default-partner-registration-properties",
+    "title": "HubSpot's default partner registration properties",
+    "sections": [
+      {
+        "title": "Content",
+        "content": [
+          "Last updated:February 11, 2025",
+          "As a HubSpot Partner, your account will have five default partner registration contact properties that tracks important information about your registered leads. Learn how tosee all contact properties.",
+          "The default partner registration contact properties in thePartner Registration Informationsection are:",
+          "• Expiration Date:the date your claim on this contact expires.",
+          "• Registered Domain:the registered domain for this contact.",
+          "• Registration Action:the action to perform on this contact, which will be performed on the next sync with the HubSpot sales database.",
+          "• Registration Message:a message providing insight into why a contact was not registered during the sync to the HubSpot sales database.",
+          "• Registration Status:the status of this contact as of the last sync with the HubSpot sales database."
+        ]
+      }
+    ],
+    "meta_description": "In your HubSpot Partner account, there are five default partner registration contact properties to help you keep track of important information about your registered leads.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:38:58.193832"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/manage-partner-employee-access-to-client-accounts",
+    "title": "Manage Partner employee access to client accounts",
+    "sections": [
+      {
+        "title": "Before you get started",
+        "content": [
+          "Partner admin is a permission set applied upon user creation or applied to existing users. Partner admins can have individual permissions removed or added as needed.In addition, Partner admins do nothave access to the following features:",
+          "• User provisioning through SCIM through Okta.",
+          "• Migration to other data centres.",
+          "Review the table below for differences between the two types of admins in a client's HubSpot account and the available features for each:"
+        ]
+      },
+      {
+        "title": "Become a Partner admin",
+        "content": [
+          "To become a Partner admin and manage your employees' permissions, you need access to the Client Access Manager. To do so:",
+          "• You must either be a super admin or haveViewandEditPartner Employee management permissions.",
+          "To become a Partner Admin in a client’s account, you must first give your client your Partner Admin access link. Only Solutions Partners and Providers can be Partner Admins.",
+          "• In your Partner account, navigate toPartner>Client Access Manager.",
+          "• In the upper-right, clickGet access link.",
+          "• In the dialog box, clickCopy linkto copy your personal access link. Send this to your clients.",
+          "• Once your client opens and approves your access, link, you will be created as a partner employee in their HubSpot account with Partner Admin permissions.",
+          "• You will receive an email when your client has approved your access link.",
+          "You can also send an access link on behalf of a partner employee. To do so:",
+          "• In your Partner account, navigate toPartner>Client Access Manager.",
+          "• Click theEmployeestab.",
+          "• Click the name of an employee.",
+          "• In the upper-right, clickActionsand selectCopy Access Linkand send this to your clients."
+        ]
+      },
+      {
+        "title": "Add employees to your client's HubSpot account",
+        "content": [
+          "Partner Admins can add employees to client accounts directly from your partner account.",
+          "Please note:the client name displayed in the Client Access Manager comes from the name of the company record in your partner CRM, which may differ from the client's official name.",
+          "• In your HubSpot Partner account, navigate toPartner>Client Access Manager.",
+          "• In theClientstab, hover over the client you want to add Partner employees to and clickActionsand selectAdd employees.",
+          "• In the right panel, click theEmployeesdropdown menu and select which employees to add to the account.",
+          "• Click thePermissions set drop down menu to select which permission set these employees should have.",
+          "• click Add employees.",
+          "All employees can be found in theEmployeestab of the Client Access Manager. Employees with a partner employee email domain will have a check mark beside their email address. When an employee is added to your client's HubSpot account, they will have access to thePartner Seat."
+        ]
+      },
+      {
+        "title": "Manually link existing employees to your client's HubSpot account",
+        "content": [
+          "If an employee without a partner employee email domain already exists in the client's account, you must manually link the employee to the client's account for them to received managed credit. To manually link an employee:",
+          "• In your HubSpot Partner account, navigate toPartner>Client Access Manager.",
+          "• In theEmployeestab, hover over the employee you want to associate to an account and clickActions>Link clients.",
+          "• Select a client from the drop down menu and clickConfirm."
+        ]
+      },
+      {
+        "title": "Update employee permissions in the client's HubSpot account",
+        "content": [
+          "Partner Admins can update Partner employees’ permissions in their client account from their Partner account. When doing so, Partner Admins can only add or remove permissions that they have from another employee. For example, in the case that the Partner Admin does not haveReports access permissions:",
+          "• If they add an employee or change the employee’s permission set, the employee will not haveReports access permissions.",
+          "• If the employeealreadyhasReports access permissions, itwill notbe removed when the Partner Admin changes their permission set.",
+          "To update an employee's permissions:",
+          "• In your HubSpot Partner account, navigate toPartner>Client Access Manager.",
+          "• In theClientstab, hover over the client you want to edit permissions for and clickActionsand selectDetails.Hover over the employee whose permissions you want to edit and clickActionsand selectChange permission set.",
+          "• Hover over the employee whose permissions you want to edit and clickActionsand selectChange permission set.",
+          "• Click thePermission set drop down menu and select the permission setyou want to apply to the employee.ClickConfirm.",
+          "• Click thePermission set drop down menu and select the permission setyou want to apply to the employee.",
+          "• ClickConfirm."
+        ]
+      },
+      {
+        "title": "Remove employees from the client's HubSpot account",
+        "content": [
+          "Partner Admins can remove employees from a client’s account via the Partner account. When removing personnel, Partner Admins can review all assets owned by the employee.",
+          "If you are a super admin or haveViewandEditPartner Employee management permissions, you can deactivate or remove any partner employees from any client account. You must be a partner admin in a client account to reactivate, edit permissions, or add employees to clients.",
+          "Please note:deactivating an employee does notend a managed relationship between a Partner and client. To end the managed relationship, you must remove all employees from the client account."
+        ]
+      },
+      {
+        "title": "Remove an employee from one or many client accounts",
+        "content": [
+          "• In your Partner account, navigate toPartner>Client Access Manager.",
+          "• Click theEmployeestab.",
+          "• Hover over the employee you want to remove from the client account and clickRemove employee from clients.",
+          "• In the wizard, review all client accounts that the Partner employee is a user in and all assets affected.",
+          "• Select the check boxes next to the client accounts you want to remove the employee from.",
+          "• ClickNext.",
+          "• Review the removal information and clickDone."
+        ]
+      },
+      {
+        "title": "Remove all employees from one client account",
+        "content": [
+          "To remove all partner employees from a client's HubSpot account:",
+          "• In your Partner account, navigate toPartner>Client Access Manager.",
+          "• In theClientstab, click theAccess types filter and select all the check boxes. This ensures you have a list of clients that any of your employees have access to.",
+          "• Click the name of the client you want to end the managed relationship with.",
+          "• Select the check box to select all employees.",
+          "• ClickRemove partner employee.",
+          "• In the wizard, review all employees and the assets affected.",
+          "• ClickConfirm removal."
+        ]
+      },
+      {
+        "title": "Migrate from super admin to Partner admin",
+        "content": [
+          "If you are already a super admin in your client’s account, you can become a Partner Admin through your partner account. Once you are a Partner admin, you can use the Client Access Manager to change other super admins to Partner admins.",
+          "• In your HubSpot Partner account, navigate toPartner>Client Access Manager.",
+          "• Hover over the client account you want to be a Partner Admin for and clickChange to Partner Admin.",
+          "• In the popup window, click theKeep billing permissions toggle on if you want to retain your billing permissions in the client account after becoming a Partner Admin.",
+          "• ClickConfirm.",
+          "Please note:there must be at least one super admin in the client account. If you are the only super admin in the client account, it will not be possible to change yourself or others to a Partner admin."
+        ]
+      }
+    ],
+    "meta_description": "Learn how Partner Admins can easily manage user permissions in a client account. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:39:10.093728"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/manage-upcoming-client-renewals",
+    "title": "Manage upcoming client renewals",
+    "sections": [
+      {
+        "title": "Content",
+        "content": [
+          "Last updated:April 25, 2025",
+          "You can view any upcoming renewals for clients you are managing on your partner dashboard. You can also prioritize by MRR change or time to renewal.",
+          "• In your HubSpot account, navigate toPartner>Dashboard.",
+          "• In theUpcoming HubSpot Renewalssection, you can view the following information for clients who have upcoming renewals:Client:name of the client, with a link to their client record.Products:the client's HubSpot subscriptions.MRR Change:the anticipated change in the client's monthly recurring revenue based on their renewal status.Last active employee:the user who was last active in the client's HubSpot account.Renewal Manager:the HubSpot employee who is managing the client's renewal.Time to Renewal:when the client's contract will renew.",
+          "• Client:name of the client, with a link to their client record.",
+          "• Products:the client's HubSpot subscriptions.",
+          "• MRR Change:the anticipated change in the client's monthly recurring revenue based on their renewal status.",
+          "• Last active employee:the user who was last active in the client's HubSpot account.",
+          "• Renewal Manager:the HubSpot employee who is managing the client's renewal.",
+          "• Time to Renewal:when the client's contract will renew.",
+          "• Client:name of the client, with a link to their client record.",
+          "• Products:the client's HubSpot subscriptions.",
+          "• MRR Change:the anticipated change in the client's monthly recurring revenue based on their renewal status.",
+          "• Last active employee:the user who was last active in the client's HubSpot account.",
+          "• Renewal Manager:the HubSpot employee who is managing the client's renewal.",
+          "• Time to Renewal:when the client's contract will renew."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to manage upcoming client renewals on your HubSpot Partner dashboard.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:39:23.717059"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/frequently-asked-questions",
+    "title": "Partner Tools | Frequently Asked Questions",
+    "sections": [
+      {
+        "title": "Why don't I see the HubSpot Solutions Partner Certification in my learning center?",
+        "content": [
+          "The HubSpotSolutions Partner Certificationis only available to partner Self-Purchase Portals with at least one account user who has already passed the HubSpotMarketing SoftwareCertificationexamandpracticum.",
+          "The user who passes the Solutions Partner Certification exam for their company does not have to be the same user who passed the HubSpot Marketing Software Certification."
+        ]
+      },
+      {
+        "title": "Why can't I access the partner project templates?",
+        "content": [
+          "If you encounter an error when copying partner campaign kits or projects to your portal, ensure that you have marketing access and partner employee user permissions.",
+          "For more information and assistance with HubSpot's Solutions Partner Program, review this list of frequently asked questions. If you are setting up your solutions partner profile on the directory, check out this list of technical frequently asked questions related to the HubSpot Solutions Directory."
+        ]
+      }
+    ],
+    "meta_description": "Find answers and general information quickly about the partner tools in HubSpot.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:39:35.422234"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner/reply-to-reviews-in-your-solutions-directory-profile",
+    "title": "Reply to reviews in your Solutions Directory profile",
+    "sections": [
+      {
+        "title": "",
+        "content": [
+          "• In your HubSpot partner account, navigate toPartner>Directory Profile.",
+          "• If your login has access tomore than one HubSpot account, select yourpartnerHubSpot account. This will redirect you back to your profile. You can identify your partner HubSpot account by its domain or HubID.",
+          "• In theReviewssection, locate the review you want to reply to and clickReply.",
+          "• In the dialog box, type theReply, and clickSend."
+        ]
+      }
+    ],
+    "meta_description": "As a partner agency employee, learn how to reply to reviews on your profile in the Agency Directory.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:39:47.159347"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/set-up-partner-notifications-for-lead-activity",
+    "title": "Set up partner notifications for lead activity",
+    "sections": [
+      {
+        "title": "Content",
+        "content": [
+          "Last updated:February 11, 2025",
+          "Set up email notifications to be sent when a registered lead or a current client takes a high-value action on HubSpot.com. For example, receive a notification when one of your leads views the pricing page or requests a demo. You can also receive a notification when a prospect on a shared deal signs up for HubSpot CRM.",
+          "There are two types of notifications that you'll receive through this setting:",
+          "Please note:only the first partner to be added to the shared deal will receive partner deal notifications.",
+          "To enable partner lead notifications:",
+          "To enable partner deal notifications:",
+          "• Partner lead notifications:notifications triggered by high-value actions taken on HubSpot.com by leads already registered to you. Learn more about lead activity notification triggers.",
+          "• Partner deal notifications:notifications triggered by CRM signups on HubSpot.com by leads on ashared deal. This type of notification will be sent to the deal owner and all users on the deal team. For a CRM signup to trigger this type of notification, the contact must meet all of the following criteria:The contact must be associated with a company owned by a HubSpot Growth Specialist.The contact's company must have a co-sold deal associated with it that is shared with you.",
+          "• The contact must be associated with a company owned by a HubSpot Growth Specialist.",
+          "• The contact's company must have a co-sold deal associated with it that is shared with you.",
+          "• The contact must be associated with a company owned by a HubSpot Growth Specialist.",
+          "• The contact's company must have a co-sold deal associated with it that is shared with you.",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toPartners>Communications.",
+          "• Click to toggle theGet notified about lead activity switch on.",
+          "• Click theSelect notification recipient drop down menu and select the user to receive the email notifications.",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toNotifications.",
+          "• On the notifications page, click theEmail,Desktop,Other appsandMobile apptabs to set the notification location.",
+          "• Click to expand the HubSpot Partnerssection, then select theCo Selling Prospect Activitycheckbox.",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toNotifications.",
+          "• On the notifications page, click theEmail,Desktop,Other appsandMobile apptabs to set the notification location.",
+          "• Click to expand the HubSpot Partnerssection, then select theCo Selling Prospect Activitycheckbox.",
+          "• ClickSave."
+        ]
+      }
+    ],
+    "meta_description": "Set up email notifications to be sent when a registered lead or a current client expresses interest in HubSpot. This includes instances when your leads or clients view the pricing page, request a demo, or sign up for HubSpot CRM. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:39:58.209631"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner/solutions-directory-ratings-and-reviews-frequently-asked-questions",
+    "title": "Solutions Directory ratings and reviews | Frequently asked questions",
+    "sections": [
+      {
+        "title": "Who can leave a review?",
+        "content": [
+          "Customers must be logged into a HubSpot account in order to leave a review. Reviews must submitted by customers receiving a paid service. You can only receive one review per paid service. To learn more about who can leave a review please check out HubSpot'sreview guidelines and directory terms of use."
+        ]
+      },
+      {
+        "title": "How can I ask my customers to leave a review?",
+        "content": [
+          "• Log into your partner account and navigate toPartner>Directory Profile.",
+          "• Next to the reviews search bar, clickActions>Copy review link."
+        ]
+      },
+      {
+        "title": "How will I know when I receive new reviews?",
+        "content": [
+          "You can configure your settings to receive email notifications about new reviews. In theRatings & Reviewssection of your account, click Edit Notifications>General>Marketplace."
+        ]
+      },
+      {
+        "title": "What do reviews look like for users?",
+        "content": [
+          "There are three sections for users to complete when filling out a review.",
+          "1. Overall ratings and services",
+          "2. Reviewer information"
+        ]
+      },
+      {
+        "title": "Can users edit their reviews?",
+        "content": [
+          "Reviews and replies are both locked once they’re submitted."
+        ]
+      },
+      {
+        "title": "Where can I see the customers who have already submitted a review?",
+        "content": [
+          "To protect customer privacy, HubSpot does not share information on the customers who submit reviews."
+        ]
+      },
+      {
+        "title": "Why are services not displaying on the reviews?",
+        "content": [
+          "HubSpot is only collecting this information now, we may display this information with reviews in the future."
+        ]
+      },
+      {
+        "title": "Where can I find my reviews?",
+        "content": [
+          "You can view your reviews in your partner account by clickingPartner>Directory Profile. You reviews will display in theReviewssection of your profile."
+        ]
+      },
+      {
+        "title": "How do replies work?",
+        "content": [
+          "When a customer leaves a review, you and anyone on your team who receives notifications will receive an email stating that there’s a new review. You’ll need to log in to your partner account and respond to the review. When you have responded, the user that left the review will receive an email with your response, unless they have opted out of these notifications. You will only be able to respond once and customers will not be able to reply to your response."
+        ]
+      },
+      {
+        "title": "There was a typo in my reply and I want to fix it. How do I do this?",
+        "content": [
+          "For grammar and spelling mistakes, please file a support ticket. We do not support editing reviews or replies outside of grammar and spelling mistakes at this point."
+        ]
+      },
+      {
+        "title": "How can I delete a review or ask HubSpot to remove a review?",
+        "content": [
+          "Only the HubSpot team can remove a review. If a review is offensive or otherwise violates HubSpot's guidelines, click Report at the bottom of a review. Once a review or a reply is reported, it will be reviewed by the HubSpot team.",
+          "Please note: we will only remove a review that is offensive, uses profane language or violatesHubSpot's review guidelines."
+        ]
+      },
+      {
+        "title": "What happens when a review or reply gets reported?",
+        "content": [
+          "Any prospect, customer, or solutions partner can report a review or reply in the HubSpot Solutions Directory. When a review or reply is reported, the user reporting it will be asked to provide a reason and share additional comments. The review or reply will not be removed until a member of the HubSpot team reviews it and decides whether or not to remove it based onHubSpot's review guidelines.",
+          "When a review is removed, HubSpot will notify the user who reported it and the Solutions partner who the review was left for. If the review was left by a customer who authenticated with LinkedIn, we will not be able to email them. If the review was left by a logged-in HubSpot user, we will notify them that their review was removed.",
+          "The review count will go down and this review will no longer be included in the star ratings. This user will be able to leave a new review. When a reply is removed, we’ll notify the user who reported it and the solutions partner who wrote the response. The partner will be able to leave a new response."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about frequently asked questions about the HubSpot Solutions Directory.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:40:10.328817"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/update-your-partner-employee-email-domain",
+    "title": "Update your partner employee email domain",
+    "sections": [
+      {
+        "title": "Update or change your partner employee email domain",
+        "content": [
+          "You must be asuper adminto update your partner employee email domain.",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar, clickPartners>Automation.",
+          "• Enter thePartner employee email domain.",
+          "If you have multiple employee email domains, enter the email domain for majority of the employees working in your customer accounts. Then, use theClient Access Managerto manually add employees or contractors with different email domains to your customers' accounts."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to update or change your partner employee email domain. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:40:21.453649"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partners/how-can-i-add-a-solutions-directory-review-badge-to-my-website",
+    "title": "Use a Solutions Directory review badge on your website",
+    "sections": [
+      {
+        "title": "Why should I add the review badge to my website?",
+        "content": [
+          "If you add a review badge to your website, you can drive traffic to your directory listing. You can use the badge to show your profile to your website visitors. Badges can also be added to email marketing campaigns to encourage reviews from previous clients."
+        ]
+      },
+      {
+        "title": "How do I add the review badge to my website?",
+        "content": [
+          "To add the badge to your site, copy the HTML code below:",
+          "Add your directory profile URL after thehref=in between the quotation marks. Then paste the code into the HTML of your website.The badge image is 150px by default, but you can adjust the size in the code if needed.",
+          "Learn more about setting up a profile on the Solutions Directory."
+        ]
+      }
+    ],
+    "meta_description": "Embed your Agency Directory badge on your website and drive traffic to your agency directory listing.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:40:33.938165"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/partner-tools/use-partner-custom-crm-sign-up-link",
+    "title": "Use Partner Custom CRM Sign-up Link (BETA)",
+    "sections": [
+      {
+        "title": "Content",
+        "content": [
+          "Last updated:February 11, 2025",
+          "This BETA is currently closed and not accepting new requests to join.",
+          "Create a custom HubSpot CRM sign-up link for your company. If a lead signs up for the CRM through your custom link, a contact will be created in your portal. HubSpot will automatically attempt to register the lead to you following lead registration rules.",
+          "Learn more aboutHubSpot’s Partner custom CRM sign-up link.",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toPartners.",
+          "• In theCommunicationssection,Custom partner CRM sign-up link setting, click to toggle the switch on to create a personalized CRM sign-up link.",
+          "• In the right panel, enter the URL of your website’s privacy policy, and clickSave.",
+          "• In theCustom partner CRM sign-up link, your sign-up link will be generated. ClickCopyto share your link in your communications."
+        ]
+      }
+    ],
+    "meta_description": "Create a custom HubSpot CRM sign-up link for your company.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:40:45.389617"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/account/view-and-manage-your-partner-dashboard",
+    "title": "View and manage your partner dashboard",
+    "sections": [
+      {
+        "title": "Review the Partner Center Dashboard",
+        "content": [
+          "• In your HubSpot account, navigate toPartner>Dashboard.",
+          "• In theProgram Progresssection, you can review the following:Tier information, including your current credited tier and your current tier performance.Your total points, the total points needed to reach the next tier, your total 12 month source dollar amount, your rolling 12 month sourced MRR $ amount, and your 12 month average C$R (customer dollar retention.",
+          "• Tier information, including your current credited tier and your current tier performance.",
+          "• Your total points, the total points needed to reach the next tier, your total 12 month source dollar amount, your rolling 12 month sourced MRR $ amount, and your 12 month average C$R (customer dollar retention.",
+          ".",
+          "• In theTier progression section, review your current performance towards the next tier. To change your tier goal, click theGet to drop down menu and select atier. You can review the following metricsTotal points:the total overall points required to reach the selected next tier.Sold minimums:the sold minimums required to reach the selected next tier.Managed minimums:the managed minimums required to reach the next tier.",
+          "• Total points:the total overall points required to reach the selected next tier.",
+          "• Sold minimums:the sold minimums required to reach the selected next tier.",
+          "• Managed minimums:the managed minimums required to reach the next tier.",
+          "• In theTier Point Changessection, understand how your points are changing in certain date ranges and the differentPartner Clientsassociated with these changes.To filter your data by date, click theDate range drop down menu and select arange.To review a report about each metric, click the number of new sold points, lost sold points,new managed points, orlost managed points. In the dialog box, you can do the following:To create a list of clients, clickUse in lists. In the dialog box, selectCreate a new listorAdd to an existing static list. Then, clickSubmit.To export the report data, clickExport un summarized data. Enter a name for your export, and select afile format. Then, clickExport.To save the data as a new report, clickSave as report.In the right panel, configure your report details and clickSaveorSave & add.",
+          "• To filter your data by date, click theDate range drop down menu and select arange.",
+          "• To review a report about each metric, click the number of new sold points, lost sold points,new managed points, orlost managed points. In the dialog box, you can do the following:To create a list of clients, clickUse in lists. In the dialog box, selectCreate a new listorAdd to an existing static list. Then, clickSubmit.To export the report data, clickExport un summarized data. Enter a name for your export, and select afile format. Then, clickExport.To save the data as a new report, clickSave as report.In the right panel, configure your report details and clickSaveorSave & add.",
+          "• To create a list of clients, clickUse in lists. In the dialog box, selectCreate a new listorAdd to an existing static list. Then, clickSubmit.",
+          "• To export the report data, clickExport un summarized data. Enter a name for your export, and select afile format. Then, clickExport.",
+          "• To save the data as a new report, clickSave as report.In the right panel, configure your report details and clickSaveorSave & add.",
+          "• In theShared Sellingsection, track trends in your sales pipeline within specific date ranges and review deal information in yourShared Sellingpipeline.Click theDate range drop down menu and select a range for your data.To review a report about each metric, click thenumberofHubSpot deals created,sourced in flight deals, or closed won HubSpot deals. In the dialog box, you can do the following:To create a list of clients, clickUse in lists. In the dialog box, selectCreate a new listorAdd to an existing static list. Then, clickSubmit.To export the report data, clickExport un summarized data. Enter a name for your export, and select afile format. Then, clickExport.To save the data as a new report, clickSave as report.In the right panel, configure your report details and clickSaveorSave & add.",
+          "• Click theDate range drop down menu and select a range for your data.",
+          "• To review a report about each metric, click thenumberofHubSpot deals created,sourced in flight deals, or closed won HubSpot deals. In the dialog box, you can do the following:To create a list of clients, clickUse in lists. In the dialog box, selectCreate a new listorAdd to an existing static list. Then, clickSubmit.To export the report data, clickExport un summarized data. Enter a name for your export, and select afile format. Then, clickExport.To save the data as a new report, clickSave as report.In the right panel, configure your report details and clickSaveorSave & add.",
+          "• To create a list of clients, clickUse in lists. In the dialog box, selectCreate a new listorAdd to an existing static list. Then, clickSubmit.",
+          "• To export the report data, clickExport un summarized data. Enter a name for your export, and select afile format. Then, clickExport.",
+          "• To save the data as a new report, clickSave as report.In the right panel, configure your report details and clickSaveorSave & add.",
+          "• In theCommissionsection, track past and future commission payments. To review your commission statements, click throughGo toCommission App.",
+          "• In theUpcoming Hubspot Renewalssection, you can review the following the table:Review your client’s upcoming renewal information including products,MRR change,last active employee,renewal manager, andtime to renew.To view the client's CRM record, In theClient column of the table, click on theClient's name.",
+          "• Review your client’s upcoming renewal information including products,MRR change,last active employee,renewal manager, andtime to renew.",
+          "• To view the client's CRM record, In theClient column of the table, click on theClient's name."
+        ]
+      },
+      {
+        "title": "Review your partner tier points",
+        "content": [
+          "• In your HubSpot account, navigate toPartner>Tier.",
+          "• At the top of the dashboard, view your solutions partner tier.",
+          "• In theTier Performancesection, view your current partner tier performance and how the current number of sold points and managed points add up to the credited tier. Sold points are earned by selling to new or existing customers and managed points are earned by servicing your existing customers.The tier progress chart shows a breakdown of yourSoldandManagedpoints, along with your progress for each track. The chart includes a line indicator along with the number of points required to move to the next tier.",
+          "• The tier progress chart shows a breakdown of yourSoldandManagedpoints, along with your progress for each track. The chart includes a line indicator along with the number of points required to move to the next tier.",
+          "• TheTier Insightssection shows your partner tier progress based on your current points, along with the minimum points required to maintain your tier and the points needed to move up to the next tier.",
+          "• TheAccount Performancesection shows your median tool usage and whether or not you're Partner Certified. To qualify for a partner tier, you must have a validSolutions Partner Certification.",
+          "• To view your combined sold and managed points by client, click thePoints Breakdowntab, then view thePoints Breakdowntable.Click theDeal type drop down menu to filter clients by their deal type.Click theMarket type drop down menu to filter clients by their market type.Click a client to view more details about the client, including a breakdown of the sold and managed history, sold sales history and active managed points, and which points are active or expired.",
+          "• Click theDeal type drop down menu to filter clients by their deal type.",
+          "• Click theMarket type drop down menu to filter clients by their market type.",
+          "• Click a client to view more details about the client, including a breakdown of the sold and managed history, sold sales history and active managed points, and which points are active or expired.",
+          "• You can also view how your points have changed over the months with theProgress Over Timechart."
+        ]
+      },
+      {
+        "title": "Preview sold and managed points with the points calculator",
+        "content": [
+          "Using the points calculator tool on your partner dashboard, you can estimate how many sold and managed points you can earn from different subscription levels.",
+          "To use the points calculator:",
+          "• In your HubSpot account, navigate toPartner>Tier.",
+          "• In the right sidebar, click the left let arrow iconto reveal the points calculator.",
+          "• In the points calculator tool, enter the following details:Sold amount:based on the selectedClient currency, enter the amount you would like to convert to points.Client market:select the country that the client is located in. Clients in growth markets will result in point multipliers.Client currency:select the client's currency.Will you also manage this client?:select whether you'll be managing the client.How many other partners will manage this client?:if you'll be managing the client, enter how many other partners will be managing them. Managed points will be split among the specified number of partners.",
+          "• Sold amount:based on the selectedClient currency, enter the amount you would like to convert to points.",
+          "• Client market:select the country that the client is located in. Clients in growth markets will result in point multipliers.",
+          "• Client currency:select the client's currency.",
+          "• Will you also manage this client?:select whether you'll be managing the client.",
+          "• How many other partners will manage this client?:if you'll be managing the client, enter how many other partners will be managing them. Managed points will be split among the specified number of partners.",
+          "• Below the fields, view the estimatedTotal points,Sold points, andManaged points.",
+          "• To convert points to and from different currencies, click theCurrencytab, then enter the following details:Conversion method:select whether you'd like to convert points to currency, or currency to points.Client market:select the country that the client is located in. Clients in growth markets will result in point multipliers.Client currency:select the client's currency.Sold points:if you're converting points to currency, enter the number of sold points to convert to currency.Managed points:if you're converting points to currency, enter the number of managed points to convert to currency.Sold value:if you're converting currency to points, enter the amount of sold value to convert to points.Managed value:if you're converting currency to points, enter the amount of managed value to convert to points.",
+          "• Conversion method:select whether you'd like to convert points to currency, or currency to points.",
+          "• Client market:select the country that the client is located in. Clients in growth markets will result in point multipliers.",
+          "• Client currency:select the client's currency.",
+          "• Sold points:if you're converting points to currency, enter the number of sold points to convert to currency.",
+          "• Managed points:if you're converting points to currency, enter the number of managed points to convert to currency.",
+          "• Sold value:if you're converting currency to points, enter the amount of sold value to convert to points.",
+          "• Managed value:if you're converting currency to points, enter the amount of managed value to convert to points."
+        ]
+      },
+      {
+        "title": "View and reach your HubSpot Team",
+        "content": [
+          "• In your HubSpot account, navigate toPartner>Dashboard.",
+          "• Click the HubSpot Teamtab. Your HubSpot Partner Development Manager (PDM) will be listed along with a brief description of how they help you.",
+          "• ClickSend emailto send your PDM an email with your queries from your default email client."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use the partner dashboard to view and manage your clients, understand your partner tier, and reach the HubSpot team that supports you as a partner.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T21:40:57.844260"
+  }
+]

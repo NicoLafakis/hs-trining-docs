@@ -1,0 +1,967 @@
+[
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/analyze-survey-responses",
+    "title": "Analyze survey responses",
+    "sections": [
+      {
+        "title": "Responses",
+        "content": [
+          "• Click theResponsestab to see all the feedback you've received for the survey.",
+          "• Select thedate rangeto view the responses that were submitted within a specific date range.",
+          "• To filter your responses, clickFilter responses:Filter by associated company:filter by the contact's associated company.",
+          "• Filter by associated company:filter by the contact's associated company.",
+          "• Select theOnly show responses with comments check box to only show responses with comment.",
+          "• Select theOnly show responses with comments check box to only show responses with comment.",
+          "• To filter responses based on contact properties, in the left sidebar menu, clickMore filters. Search for a contact property and click its name. Select the filter option you want and clickApply Filter.",
+          "• To view a specific type of response, clickDetractors,PassivesorPromotersto view the respective responses.",
+          "• To reply to your contact's response, click on their name. In the right panel, click theReply from drop down menu and select an account connected to to the conversations inbox. You can also add a comment to the conversation by clicking on theCommenttab.. Comments are only visible to you and your team.",
+          "• To edit the columns, clickActionsabove the table >Edit columns.In the dialog box, search or browse through properties on the left.Select the check box next to a property to add it to your selected columns.To reorder a column, click and drag a property.To remove a column, click theXto the right of the property.ClickSave.",
+          "• In the dialog box, search or browse through properties on the left.Select the check box next to a property to add it to your selected columns.",
+          "• Select the check box next to a property to add it to your selected columns.",
+          "• To reorder a column, click and drag a property.To remove a column, click theXto the right of the property.",
+          "• To reorder a column, click and drag a property.",
+          "• To remove a column, click theXto the right of the property.",
+          "• ClickSave.",
+          "• You can export your survey response data by clickingExport survey responsesThe data will export as a CSV file and will contain all of the details for each survey response. If you apply any filters before exporting, the export will contain only the survey responses that match your filters.In the pop-up, selectSurvey response dashboard data in current viewto export all columns in the dashboard.SelectAll available survey response dashboard datato export all survey response data.",
+          "• In the pop-up, selectSurvey response dashboard data in current viewto export all columns in the dashboard.",
+          "• SelectAll available survey response dashboard datato export all survey response data.",
+          "• Users withSuper admin permissions can delete individual survey responses from theResponsestab. To delete a survey response, hover over the response and clickDelete."
+        ]
+      },
+      {
+        "title": "Analyze",
+        "content": [
+          "On theAnalyzetab, view summaries and charts of your feedback metrics. The metrics on this tab will differ slightly between survey types.",
+          "The first report will show you an overview of your data.",
+          "• Surveyed:how many visitors were surveyed.",
+          "Please note:a value ofN/AunderSurveyedindicates that HubSpot was unable to register a view for a survey response. As a result, the contact may not display in the survey analytics. This can occur because the respondent was using for example, an ad blocker or had a browser extension installed that blocked our tracking code.",
+          "• Responses:how many of the surveyed visitors responded.",
+          "• Responses with comments:how many responses included comments.",
+          "• Sent:how many surveys were sent out.",
+          "• Delivered:how many sent surveys were delivered to the recipient's inbox.",
+          "• Opened:how many of the delivered surveys were opened.",
+          "• Responses:how many recipients filled out the survey.",
+          "• Responses with comments:how many survey responses included comments.",
+          "Each survey type also includes a set of visual reports.Customer Loyalty (NPS) surveys will show:",
+          "• Your NPS score:the percent ofPromotersminus the percent ofDetractors. On the NPS scale, aPromoteris a 9-10,Passiveis a 7-8, andDetractoris a 0-6. This report calculates the score based on the final date of your selected timeframe.",
+          "• How your customers are feeling:the percentage of people who arePromoters,Passive, andDetractors.",
+          "• How your customers are feeling over time:your customer loyalty responses over the selected timeframe. This report calculates the score based on a running total of NPS survey responses within the timeframe.",
+          "Customer Satisfaction (CSAT) surveys will show:",
+          "• How satisfied your customers are:the percentage of customers who responded to the survey as happy, neutral, or unhappy.",
+          "• How satisfied your customers are over time:your customer satisfaction survey responses over the selected timeframe.",
+          "Customer Support (CES) surveys will show:",
+          "• How customers feel about your support experience:the percentage of customers who found your support experience, easy, neutral, or difficult.",
+          "• How customers feel about your support experience over time:your customer support survey responses over the selected timeframe."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to analyze customer feedback surveys to improve your business processes with detailed reports and data-driven insights.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:13:45.158254"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/create-a-custom-survey",
+    "title": "Create a custom survey",
+    "sections": [
+      {
+        "title": "Create a custom survey",
+        "content": [
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• In the upper-right, click Create survey.",
+          "• ClickNext.",
+          "• Select the delivery method:Email:the survey will be sent via email to your customers.Shareable link: the survey will be created on a standalone page that you share through a link.Web page:the survey will be created on one of your website pages.Workflow(BETA): the survey will be sent to your contacts via work flows. Learn more about sending surveys via work flows.",
+          "• Email:the survey will be sent via email to your customers.",
+          "• Shareable link: the survey will be created on a standalone page that you share through a link.",
+          "• Web page:the survey will be created on one of your website pages.",
+          "• Workflow(BETA): the survey will be sent to your contacts via work flows. Learn more about sending surveys via work flows.",
+          "• click Create.",
+          "• Please note:To send an email survey, users must haveMarketing access permissions,includingPublishaccessto the Marketing email tool.If you un publish an email survey, contacts who have been sent the survey will be able to respond for 14 days afterward. Link-based surveys don't expire unless the survey is unpublished.",
+          "• To send an email survey, users must haveMarketing access permissions,includingPublishaccessto the Marketing email tool.",
+          "• If you un publish an email survey, contacts who have been sent the survey will be able to respond for 14 days afterward. Link-based surveys don't expire unless the survey is unpublished."
+        ]
+      },
+      {
+        "title": "Survey",
+        "content": [
+          "• In theBuild your survey section, you can select the types of questions you will be asking your respondents. Click or drag a question to the right panel to build your survey:To add a question that's been used in a previous survey, select a question fromPreviously used questions section.To create a new survey question, select one of the types in theQuestion types survey. You can add an industry standard question for net promoter score or customer satisfaction by selecting theNPSorCSATmodule.",
+          "• To add a question that's been used in a previous survey, select a question fromPreviously used questions section.",
+          "• To create a new survey question, select one of the types in theQuestion types survey. You can add an industry standard question for net promoter score or customer satisfaction by selecting theNPSorCSATmodule.",
+          "Please note:ifyou're editing an existing survey that has already been published, you cannot edit or delete the survey questions.",
+          "• In the right preview screen, click a question to edit its details.In theQuestionsection:Click to toggle theMake this field required switch on to make a question required.Click thetext boxto edit the text or format of the survey question. If you're creating anNPSquestion, you cannot edit the text or format of the survey question.",
+          "• In theQuestionsection:Click to toggle theMake this field required switch on to make a question required.Click thetext boxto edit the text or format of the survey question. If you're creating anNPSquestion, you cannot edit the text or format of the survey question.",
+          "• Click to toggle theMake this field required switch on to make a question required.",
+          "• Click thetext boxto edit the text or format of the survey question. If you're creating anNPSquestion, you cannot edit the text or format of the survey question.",
+          "• Help text:in theHelp text field, provide additional information to clarify the purpose of a field.Placeholder text: in thePlaceholder text field, enter a prompt or example to guide your visitors on what type of information to enter. This text disappears once the user starts typing.If you're creating aRatingquestion, click theIcondropdown menu, and selectCircleorStarto choose the type of icon used.",
+          "• Help text:in theHelp text field, provide additional information to clarify the purpose of a field.Placeholder text: in thePlaceholder text field, enter a prompt or example to guide your visitors on what type of information to enter. This text disappears once the user starts typing.If you're creating aRatingquestion, click theIcondropdown menu, and selectCircleorStarto choose the type of icon used.",
+          "• Help text:in theHelp text field, provide additional information to clarify the purpose of a field.",
+          "• Placeholder text: in thePlaceholder text field, enter a prompt or example to guide your visitors on what type of information to enter. This text disappears once the user starts typing.",
+          "• If you're creating aRatingquestion, click theIcondropdown menu, and selectCircleorStarto choose the type of icon used.",
+          "• In theFeedback property section:click Create feedback property to create a new property to store your question's response data.In the right panel, you can edit the property label, group, as well as its field type and options. Once you're done, click Create. Any property you create in theSurveyeditor can beused as a filter in other HubSpot tools, such as reports.To add an existing custom feedback property, you must first add a question of the same property field type. For example, to view all drop down select custom feedback properties, add a drop down select question to the survey.To use an existing feedback property, click and type in theSearch existing feedback properties bar, or if applicable, select a property from the list. Any property you select in theSurveyeditor can beused as a filter in other HubSpot tools, such as reports.",
+          "• In theFeedback property section:click Create feedback property to create a new property to store your question's response data.In the right panel, you can edit the property label, group, as well as its field type and options. Once you're done, click Create. Any property you create in theSurveyeditor can beused as a filter in other HubSpot tools, such as reports.To add an existing custom feedback property, you must first add a question of the same property field type. For example, to view all drop down select custom feedback properties, add a drop down select question to the survey.To use an existing feedback property, click and type in theSearch existing feedback properties bar, or if applicable, select a property from the list. Any property you select in theSurveyeditor can beused as a filter in other HubSpot tools, such as reports.",
+          "• click Create feedback property to create a new property to store your question's response data.In the right panel, you can edit the property label, group, as well as its field type and options. Once you're done, click Create. Any property you create in theSurveyeditor can beused as a filter in other HubSpot tools, such as reports.",
+          "• In the right panel, you can edit the property label, group, as well as its field type and options. Once you're done, click Create. Any property you create in theSurveyeditor can beused as a filter in other HubSpot tools, such as reports.",
+          "• To add an existing custom feedback property, you must first add a question of the same property field type. For example, to view all drop down select custom feedback properties, add a drop down select question to the survey.To use an existing feedback property, click and type in theSearch existing feedback properties bar, or if applicable, select a property from the list. Any property you select in theSurveyeditor can beused as a filter in other HubSpot tools, such as reports.",
+          "• To use an existing feedback property, click and type in theSearch existing feedback properties bar, or if applicable, select a property from the list. Any property you select in theSurveyeditor can beused as a filter in other HubSpot tools, such as reports.",
+          "• Once you've selected a corresponding feedback property, depending on the property field type, click to edit the property's options,values, and labels. ForRatingproperties, select theReverse scale check box to change the order of your rating values.You can also add dependent fields in custom feedback surveys. Learn how to set that uphere.",
+          "• Once you've selected a corresponding feedback property, depending on the property field type, click to edit the property's options,values, and labels. ForRatingproperties, select theReverse scale check box to change the order of your rating values.You can also add dependent fields in custom feedback surveys. Learn how to set that uphere.",
+          "• Once you've selected a corresponding feedback property, depending on the property field type, click to edit the property's options,values, and labels. ForRatingproperties, select theReverse scale check box to change the order of your rating values.",
+          "• You can also add dependent fields in custom feedback surveys. Learn how to set that uphere.",
+          "• ClickDonein the top left to continue building your survey.",
+          "• ClickDonein the top left to continue building your survey.",
+          "• In theCommon modules section, click and drag a module to the right panel to add a header, paragraph of text, image, divider, or step to your survey.",
+          "• If you're adding a step to your survey, click and drag theStepmodule to the right panel, then customize the modules within each step. Once published, each step will have its own page within the survey and a progress bar will appear to show users their progress."
+        ]
+      },
+      {
+        "title": "Thank you",
+        "content": [
+          "• To include a default image at the top of your thank you message, click to toggle the image switch on. ClickReplaceto change the image.",
+          "• Enter yourHeaderandBodytext.",
+          "• Continue to the next tab:For email and work flow (BETA) surveys, click theRecipientstab.For share able link surveys, click theAutomationtab.For web page surveys, click theTargetingtab.",
+          "• For email and work flow (BETA) surveys, click theRecipientstab.",
+          "• For share able link surveys, click theAutomationtab.",
+          "• For web page surveys, click theTargetingtab."
+        ]
+      },
+      {
+        "title": "Email (EmailandWorkflow(BETA) surveys only)",
+        "content": [
+          "• In theEmail settings section, set theSurvey language,Company name,CompanyURL,FromnameandFromaddressfor your survey. You can select the name and address of any user in your account.",
+          "• In theSubject line field, enter your subject line.To insert a personalization tokenin the subject, clickcontactsPersonalization token.You can then choose from contact, deal, or ticket tokens, depending on the trigger criteria you've selected for sending the survey.For example, if you've chosen aticket pipeline trigger, you can use ticket personalization tokens.Enter a default value and clickInsert.",
+          "• To insert a personalization tokenin the subject, clickcontactsPersonalization token.You can then choose from contact, deal, or ticket tokens, depending on the trigger criteria you've selected for sending the survey.For example, if you've chosen aticket pipeline trigger, you can use ticket personalization tokens.",
+          "• Enter a default value and clickInsert.",
+          "• In theAdvanced settings section, you can select an office location. This information will appear in the footer of the email.",
+          "• In theEmail body section, enter aGreetingandIntroductionfor your survey email. ClickcontactsPersonalization tokento include a personalization tokens.",
+          "• In theThemesection, add a featured image.Click to toggle theFeatured image switch on and clickReplace.In the right panel, select an image or click Add imageto upload a new image.ClickRemoveto remove the image.",
+          "• Click to toggle theFeatured image switch on and clickReplace.",
+          "• In the right panel, select an image or click Add imageto upload a new image.",
+          "• ClickRemoveto remove the image.",
+          "• To edit the text of the start survey button, enterButton text.",
+          "• Select one of the default color options, or set a custom color by entering ahex color valueor clicking the color picker to the right.",
+          "• In the right panel, preview how the survey will look."
+        ]
+      },
+      {
+        "title": "Options (Shareable linkandWeb page surveys only)",
+        "content": [
+          "• In the Settingssection, click theSurvey language drop down menu and select the language you want the survey to be in.",
+          "• If you're creating a Shareable link survey, enter your company name.",
+          "• In theThemesection, select one of the default color options, or set a custom color by entering ahex color valueor clicking the color picker to the right."
+        ]
+      },
+      {
+        "title": "",
+        "content": [
+          "• To continue, click theThank youtab."
+        ]
+      },
+      {
+        "title": "Recipients (Emailsurveys only)",
+        "content": [
+          "• In theWhosection, select the trigger criteria contacts must meet to be sent the survey:",
+          "• Contact-based surveys:trigger your survey based on the date your contact became a customer, contact or associated object properties, or by selecting static lists. Survey responses will be associated to the contact and associated company only. To associate survey responses with tickets or deals, select the trigger typeTicket pipelineorDeal stage.",
+          "• Became a customer date:select this option to send the survey to customers who became a customer more than 30 days ago.Start from scratch:select this option to create your own criteria.Select a property typeand click Create criteria.On theCriteriatab, customize your criteria.You can clickANDorORto further customize the filters. You can set filters based on any contact, company, deal, and ticket properties.ClickApply.",
+          "• Became a customer date:select this option to send the survey to customers who became a customer more than 30 days ago.",
+          "• Start from scratch:select this option to create your own criteria.Select a property typeand click Create criteria.On theCriteriatab, customize your criteria.You can clickANDorORto further customize the filters. You can set filters based on any contact, company, deal, and ticket properties.ClickApply.",
+          "• Select a property typeand click Create criteria.",
+          "• On theCriteriatab, customize your criteria.You can clickANDorORto further customize the filters. You can set filters based on any contact, company, deal, and ticket properties.",
+          "• ClickApply.",
+          "• Static lists:select this option to send the survey to contacts from a static list you’ve already created.",
+          "• Static lists:select this option to send the survey to contacts from a static list you’ve already created.",
+          "• Ticket-based surveys:Ticket pipeline:select this option to send the survey when a ticket in a selected pipeline is closed. Survey responses will be associated with the contact, associated company, and ticket. Each ticket pipeline can only be linked to one survey.",
+          "• Ticket pipeline:select this option to send the survey when a ticket in a selected pipeline is closed. Survey responses will be associated with the contact, associated company, and ticket. Each ticket pipeline can only be linked to one survey.",
+          "• Deal-based surveys:Deal pipeline:select this option to send the survey when a deal enters a specific stage. Survey responses will be associated with the contact, associated company, and deal. Each deal stage can only be linked to one survey.",
+          "• Deal pipeline:select this option to send the survey when a deal enters a specific stage. Survey responses will be associated with the contact, associated company, and deal. Each deal stage can only be linked to one survey.",
+          "• In theWhensection, select when the survey is sent:When the recipient meets the criteria: the email will send when the contact meets the criteria set in the previous section.Add delay:select how many minutes/hours/days the survey will send after the recipient meets the criteria.",
+          "• When the recipient meets the criteria: the email will send when the contact meets the criteria set in the previous section.",
+          "• Add delay:select how many minutes/hours/days the survey will send after the recipient meets the criteria.",
+          "• In theFrequencysection, select how often the survey will be sent. By default,One offwill be selected.To send the survey to customers on a regular basis, selectRecurringand use the drop down menu to select a cadence.It's not possible to send surveys ticket-based or deal-based surveys on a recurring basis.",
+          "• To send the survey to customers on a regular basis, selectRecurringand use the drop down menu to select a cadence.",
+          "• It's not possible to send surveys ticket-based or deal-based surveys on a recurring basis.",
+          "• Once a customer responds to a survey, your team can easily view responses within help deskor the in box, under thePast Feedbackcard in the right panel.",
+          "• To continue, click theAutomationtab."
+        ]
+      },
+      {
+        "title": "Targeting (Web page surveys only)",
+        "content": [
+          "On theTargetingtab, target your visitors by choosing when you want the survey to appear on your site."
+        ]
+      },
+      {
+        "title": "Target website pages",
+        "content": [
+          "In theWheresection, choose the website URL to display the survey on. You can add conditional logic for specific URLs and/or query parameter values. By default, the survey will appear on all pages.",
+          "• To show the survey when the visitor is on a specific website URL, in theWebsite URLsection:Click the first drop down menuand selectWebsite URL.Click the second drop down menuand select a targeting rule.Enter your rule criteria in the text field.",
+          "• Click the first drop down menuand selectWebsite URL.",
+          "• Click the second drop down menuand select a targeting rule.",
+          "• Enter your rule criteria in the text field.",
+          "• To show the pop-up form when a visitor is on a website page whose URL includes specific query parameters:Click the first drop down menuand selectQuery parameter.In the first text field, enter the query parameter name.Click the drop down and select a targeting rule.",
+          "• Click the first drop down menuand selectQuery parameter.",
+          "• In the first text field, enter the query parameter name.",
+          "• Click the drop down and select a targeting rule.",
+          "• In the second text field, enter the query parameter value.",
+          "• In the second text field, enter the query parameter value.",
+          "• To add another rule, click Add rule.",
+          "• To exclude the survey from certain pages, click Add exclusion rule.",
+          "• Select the option toTurn off survey on small screen sizes (mobile, tablet devices)to prevent the survey from showing on small screen sizes."
+        ]
+      },
+      {
+        "title": "Triggers",
+        "content": [
+          "In theWhen should it be shown section, set when the survey will appear on the page. You can select from the following options:",
+          "• Trigger on button click: when the visitor clicks a button on a page, display the survey.",
+          "• Trigger on page scroll: the survey will appear when the visitor scrolls beyond a certain % of the page.",
+          "• Trigger on exit intent: the survey will appear when the visitor moves their cursor to the top bar of the browsing window.",
+          "• Trigger after elapsed time: the survey will appear when the visitor has spent a specific duration on your page.",
+          "• Trigger after inactivity: the survey will appear when the visitor is inactive on your page for a specific duration."
+        ]
+      },
+      {
+        "title": "Frequency",
+        "content": [
+          "In theFrequencysection, choose how often the survey will appear. You can select from the following options:",
+          "• After a set time period: once a visitor has responded, the survey will appear every {x} days. Click the drop down menu and select the number of days.",
+          "• Repeat: the survey will appear every time the visitor visits the selected web page, even if they've responded to the survey before.",
+          "• Don't show again: once a visitor has responded to the survey, the survey won't appear again.",
+          "Click theAutomationtab to continue."
+        ]
+      },
+      {
+        "title": "Automation",
+        "content": [
+          "Decide which users get notified about new survey responses."
+        ]
+      },
+      {
+        "title": "Email survey automation settings",
+        "content": [
+          "• To select users and/or teams to receive survey response notifications, click theAdd users or teams drop down menu and select a user or team.",
+          "• To remind customers to complete the survey, click theSend survey reminder email drop down menu and select how many days after the initial survey is sent to resend the survey email. Then, toggle the switch on to resend the email.",
+          "• To create a work flow and automate actions based on your survey, at the top, click Create work flow.A new tab will open for you to create a work flow.",
+          "• If your HubSpot account has access to marketing contacts, you can set any contacts created through this survey as marketing contacts. TheSet contacts created as marketing contacts toggle is switched on by default."
+        ]
+      },
+      {
+        "title": "Shareable link and web page survey automation settings",
+        "content": [
+          "• Click theAdd users or teams drop down menu to select which users receive a notification when a survey response is submitted.",
+          "• To create a work flow and automate actions based on your survey, at the top, click Create work flow.A new tab will open for you to create a work flow.",
+          "• If your HubSpot account has access to marketing contacts, you can set any contacts created through this survey as marketing contacts. TheSet contacts created as marketing contacts toggle is switched on by default."
+        ]
+      },
+      {
+        "title": "Review and publish",
+        "content": [
+          "Review your survey settings to ensure that the settings in previous steps have been set up correctly.",
+          "• To see how the survey will appear on desktop, mobile, and tablet, click Preview.",
+          "• If you're creating anEmailsurvey, to send yourself a version of the survey, clickSend test survey in the top right. You can preview the email as a specific contact by clicking theReceive email as specific contact drop down menu and then selecting a contact.",
+          "• If you're creating aShareable link survey:ClickSharein the top right, then clickCopyin the dialog box to copy the survey link.ClickexternalLinkTest survey in the top right to open a preview of the survey in a new tab.",
+          "• ClickSharein the top right, then clickCopyin the dialog box to copy the survey link.",
+          "• ClickexternalLinkTest survey in the top right to open a preview of the survey in a new tab.",
+          "• To review your settings, clickReview and publish in the top right.",
+          "• When you're done, clickPublishto take your survey live.",
+          "After publishing the survey, you will not be able to edit or delete any of the survey's questions. Instead, you'll need to un publish the survey and create a new one.",
+          "To un publish a survey:",
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• Hover over the survey, then click theActionsdropdown menu and selectUnpublish."
+        ]
+      },
+      {
+        "title": "Edit, clone and delete a survey",
+        "content": [
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• To edit an existing survey, hover over the survey and click Edit.",
+          "• To clone a survey, hover over a survey and clickClone.In the popup box, give the cloned survey a name and clickClone.",
+          "• In the popup box, give the cloned survey a name and clickClone.",
+          "• To delete a survey, hover over a survey and clickActions>Delete.In the popup box, select the check box and clickDelete.",
+          "• In the popup box, select the check box and clickDelete."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to create custom surveys. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:13:55.968717"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/how-do-i-send-a-customer-loyalty-survey",
+    "title": "Create and conduct customer loyalty surveys",
+    "sections": [
+      {
+        "title": "Survey",
+        "content": [
+          "Depending on which type of survey you’re creating, follow the instructions to customize the web page survey or email survey."
+        ]
+      },
+      {
+        "title": "Web page surveys",
+        "content": [
+          "• In theSurveysection:",
+          "• Click theSurvey language drop down menu and select the language you want the survey to be in.Enter your company name.",
+          "• Click theSurvey language drop down menu and select the language you want the survey to be in.",
+          "• Enter your company name.",
+          "• Click to expand thePositionsection:Select a location for your web page survey:Slide-in callout left,Slide-in callout right,Slide-in box left,Slide-in box right, orDropdown banner.In the right panel, preview how the survey will be displayed, then click theCustomizetab to continue.",
+          "• Select a location for your web page survey:Slide-in callout left,Slide-in callout right,Slide-in box left,Slide-in box right, orDropdown banner.",
+          "• In the right panel, preview how the survey will be displayed, then click theCustomizetab to continue.",
+          "• To customize your theme color, click to expand theThemesection, then, select a default color, enter ahex valueor click the color picker on the right.",
+          "• In the right panel, preview the website survey, then click theFeedbacktab to continue."
+        ]
+      },
+      {
+        "title": "Email surveys",
+        "content": [
+          "• In theEmail settings section:Click theSurvey language drop down menu and select the language you want the survey to be in.Enter your company nameand select theFrom nameandFrom address that your survey will be sent from. You can select the name and email address of any user in your account.",
+          "• Click theSurvey language drop down menu and select the language you want the survey to be in.",
+          "• Enter your company nameand select theFrom nameandFrom address that your survey will be sent from. You can select the name and email address of any user in your account.",
+          "• Write aSubject linefor your survey email. To include a personalization token, clickcontactsContact token.Click to expand theAdvanced settings section, then use the drop down menu to select the office address that will display on the footer of the email.",
+          "• Write aSubject linefor your survey email. To include a personalization token, clickcontactsContact token.",
+          "• Click to expand theAdvanced settings section, then use the drop down menu to select the office address that will display on the footer of the email.",
+          "• Click to expand theEmail body section:In theGreetingfield, customize the text that appears at the top of your survey.",
+          "• In theGreetingfield, customize the text that appears at the top of your survey.",
+          "• Click to expand theThemesection:To include an image in the email survey, click to toggle theFeatured image switch on.To customize your theme color, select a default color, enter ahex valueor click the color picker on the right.",
+          "• To include an image in the email survey, click to toggle theFeatured image switch on.",
+          "• To customize your theme color, select a default color, enter ahex valueor click the color picker on the right.",
+          "• To customize the domain that is used in the footer of your email,edit your logo linkin your CMS Settings.",
+          "• In the right panel, preview the email survey, then click theFeedbacktab to continue."
+        ]
+      },
+      {
+        "title": "Feedback",
+        "content": [
+          "Customize your follow-up questions to learn more about your why your customers responded with a detractor, passive, or promoter score.",
+          "• To customize a follow-up question for a low score, click the0 - 6 Detractorstab.",
+          "• To customize a follow-up question for a neutral score, click the7 - 8 Passivetab.",
+          "• To customize a follow-up question for a high score, click the9- 10 Promoterstab.",
+          "• In the right panel, preview the follow up question, then click theThank youtab to continue."
+        ]
+      },
+      {
+        "title": "Thank you",
+        "content": [
+          "Customize the thank you message a customer will see after submitting the survey:",
+          "• Navigate the response tabs to customize the image and text that appears:To include an image on the thank you message, click to toggle theFeatured image switch on. To select a different image, clickReplace. Edit the image alt text in theAlt text field.In theHeader text field, edit the copy that appears above the message text.In theBody text field, enter a message to appear after a customer submits their score.",
+          "• To include an image on the thank you message, click to toggle theFeatured image switch on. To select a different image, clickReplace. Edit the image alt text in theAlt text field.",
+          "• In theHeader text field, edit the copy that appears above the message text.",
+          "• In theBody text field, enter a message to appear after a customer submits their score.",
+          "• In the right panel, preview the thank you messages, then click theRecipientsorTargetingtab to continue."
+        ]
+      },
+      {
+        "title": "Recipients (Email survey only)",
+        "content": [
+          "Choose the recipients of the survey:",
+          "• In theWhosection, select the criteria your contacts have to meet to receive a survey:Became a customer date:the default filterBecame a customer is more than 30 days agowill be used.Contact criteria: set criteria based on any contact, company, deal ticket, and survey response properties.Static contact lists:select one of your static lists.",
+          "• Became a customer date:the default filterBecame a customer is more than 30 days agowill be used.",
+          "• Contact criteria: set criteria based on any contact, company, deal ticket, and survey response properties.",
+          "• Static contact lists:select one of your static lists.",
+          "• On theCriteriatab, customize the filters by clicking theANDorORbuttons. You can set criteria based on any contact, company, deal, and ticket properties.",
+          "• By default, contacts who already meet the selected criteria will not receive the survey. To conduct this survey with existing contacts who meet the criteria, click theOptionstab, then click to toggle theEnroll existing contacts switch on.",
+          "• Once you're done with setting up the filters, in the bottom left, clickApply.",
+          "• In theFrequencysection, selectRecurringorOne off. If you selectRecurring, click the drop down menuand select how often the survey will be sent.",
+          "• To continue, click theAutomationtab."
+        ]
+      },
+      {
+        "title": "Targeting (Web page only)",
+        "content": [
+          "To display on one of your web pages, the HubSpot tracking code must be installed on that page.",
+          "• In theWhosection, select the criteria your contacts have to meet to receive a survey:",
+          "• Became a customer date:the survey will be sent to contacts who became a customer more than 30 days ago. To change the date range, click Edit criteria.Start from scratch:the survey will be sent to the contacts who meet the criteria that you set using contact, company, deal, and ticket properties. click Create criteria to select filters.Static lists:the survey will be sent to the contacts on one of your static lists. Click theSendtodropdown menu and select one of your static lists.",
+          "• Became a customer date:the survey will be sent to contacts who became a customer more than 30 days ago. To change the date range, click Edit criteria.",
+          "• Start from scratch:the survey will be sent to the contacts who meet the criteria that you set using contact, company, deal, and ticket properties. click Create criteria to select filters.",
+          "• Static lists:the survey will be sent to the contacts on one of your static lists. Click theSendtodropdown menu and select one of your static lists.",
+          "• In theWheresection, select the website URL or query parameters to use to target where the survey will appear. In order for a survey to display on one of your web pages, the HubSpot tracking code must be installed on that page.",
+          "• To add multiple targeting rules, click Add rule.To exclude pages or query parameters that you don’t want the survey to display on, click Add exclusion rule.To include all pages that begin with your target URL (e.g., hubspot.com and hubspot.com/blog), enter/*after your target URL.To remove the survey from a specific website page, click the delete trash icon next to the website page URL.To turn on the survey for mobile devices, select theShow survey on small screen sizes check box.",
+          "• To add multiple targeting rules, click Add rule.",
+          "• To exclude pages or query parameters that you don’t want the survey to display on, click Add exclusion rule.",
+          "• To include all pages that begin with your target URL (e.g., hubspot.com and hubspot.com/blog), enter/*after your target URL.",
+          "• To remove the survey from a specific website page, click the delete trash icon next to the website page URL.",
+          "• To turn on the survey for mobile devices, select theShow survey on small screen sizes check box.",
+          "• In theWhensection, enter the number of seconds that must pass before the survey is shown to a visitor. You can also select theOn 50% page scroll option.",
+          "• In theFrequencysection, selectRecurringorOne off. If you selectRecurring, click the drop down menuand select how often the survey will be sent.",
+          "• To continue, click theAutomationtab."
+        ]
+      },
+      {
+        "title": "Web page survey",
+        "content": [
+          "• Click theAdd users or teams drop down menu and select the users and teams to notify.",
+          "• To only send notifications for survey responses that include comments, select the check box."
+        ]
+      },
+      {
+        "title": "Email Survey",
+        "content": [
+          "• Click theAdd users or teams drop down menu, and select users and/or teams to receive survey response notifications via email.",
+          "• To remind customers to complete the survey, click theSend survey reminder email drop down menu and select how many days after the initial survey is sent to resend the survey email. Then, toggle the switch on to resend the email.",
+          "• To set up follow-up actions based on survey responses, click Create work flow below theDetractors,Passives, and/orPromoterssections. In the right panel, select the actions to automate or clickSee moreto see other actions. Learn more about using work flows actions.",
+          "Please note:customer loyalty survey work flows will not appear in the work flows tool (Automation>Workflows) and can only be edited from this tab of the survey setup."
+        ]
+      },
+      {
+        "title": "Summary",
+        "content": [
+          "• To preview how your survey will appear on desktop, tablet, and mobile, click theActionsdropdown menu and selectPreview. To send yourself a version of an email survey or view the survey on a test web page, click theActionsdropdown menu and selectTest surveyWhen you're done, clickReview andPublish.ClickPublishto take your survey live.",
+          "• To preview how your survey will appear on desktop, tablet, and mobile, click theActionsdropdown menu and selectPreview.",
+          "• To send yourself a version of an email survey or view the survey on a test web page, click theActionsdropdown menu and selectTest survey",
+          "• When you're done, clickReview andPublish.",
+          "• ClickPublishto take your survey live."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to set up and send a customer loyalty survey to monitor how likely customers are to recommend your company.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:14:07.581377"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/create-and-send-customer-satisfaction-surveys",
+    "title": "Create and conduct customer satisfaction surveys",
+    "sections": [
+      {
+        "title": "Survey",
+        "content": [
+          "On theSurveytab, you can customize the email settings, body, branding and appearance of your survey."
+        ]
+      },
+      {
+        "title": "Email Delivery",
+        "content": [
+          "• In theEmail settings section, click theSurvey language drop down menu and select the language you want the survey to be in.",
+          "• In theCompany name field, you can edit the company name that appears in the email footer. To edit the link address, navigate to your account's branding settings.",
+          "• Set theFromnameandFromaddressfor your survey. You can select the name and address of any user in your account.",
+          "• Enter your subject line. To insert a personalization tokenin the subject, clickcontactsPersonalization token, click theAdd contact token drop down menu and select atoken, enter aDefault value and clickInsert.",
+          "• To select the office location information that appears in the email footer, click to expand theAdvanced settings section, then click theOffice location drop down menu.",
+          "• In theEmail body section, enter aGreeting,IntroductionandSurvey question for your survey email. ClickcontactsPersonalization tokento include a personalization token.",
+          "• In theThemesection, to upload an image for the email survey, click to toggle theFeatured image switch on and clickReplace. In the right panel, select an image or click Add imageto upload a new image.",
+          "• Set a custom color by entering ahex color valueor clicking the color picker to the right.",
+          "• In the right panel, preview how the question looks.",
+          "• To continue, click theFeedbacktab."
+        ]
+      },
+      {
+        "title": "Web page delivery",
+        "content": [
+          "Please note:the web page survey will only show for contacts who are tracked by the cookies in their browser.",
+          "• Click theSurvey language drop down menu and select the language you want to display the survey in.",
+          "• If you select a callout position for your survey, select theUse different text when callout is closed check box and enter the call out textto appear when the callout is closed.",
+          "• Customize the survey question in theSurvey question text box. To include a personalization tokenin the question, clickPersonalization token.",
+          "• To select a location for the web page survey, click to expand thePositionsection and select an option:Slide-in box left,Slide-in box right,Slide-in callout left,Slide-in callout right, orDropdown banner. The right panel will show a preview for each option.",
+          "• To change the survey color, click to expand theThemesection and select one of the default color options, or set a custom color by entering ahex valueor clicking the color picker to the right.",
+          "• In the right panel, preview how the question looks.",
+          "• To continue, click theFeedbacktab.",
+          "Please note:if the visitor is unknown, an optional email collection field will display when the visitor fills out your web survey. If the visitor doesn't submit an email address, their response will display as unknown contact."
+        ]
+      },
+      {
+        "title": "Chat delivery",
+        "content": [
+          "• In theSurvey question field, make changes to the survey question text. To insert an agent personalization token, click theAgent token drop down menu.",
+          "• Click theSurvey language drop down menu and select a language for your survey content."
+        ]
+      },
+      {
+        "title": "Feedback",
+        "content": [
+          "Customize your feedback questions to learn more about the customer's response:",
+          "• ClickUnhappyto enter aFollow-up question for customers who were unhappy with their experience.",
+          "• ClickNeutralto enter aFollow-up question for customers who felt neutral about their experience.",
+          "• ClickHappyto enter aFollow-up question for customers who were happy with their experience.",
+          "• To continue, click theThank youtab."
+        ]
+      },
+      {
+        "title": "Thank you",
+        "content": [
+          "Customize data privacy settings and the thank you message a customer will see after submitting a survey response.",
+          "• If you have turned ondata privacy settings in your account, click theData privacy and consent drop down menu to add consent check boxes and text to your survey. You can choose from the following choices:NoneConsent check box for communications; survey submit as consent to process:show consent to communicate check boxes and consent to process text.Consent check boxes for communications and processing:show content to communicate and consent to process check boxes.Legitimate interest:show privacy text.",
+          "• None",
+          "• Consent check box for communications; survey submit as consent to process:show consent to communicate check boxes and consent to process text.",
+          "• Consent check boxes for communications and processing:show content to communicate and consent to process check boxes.",
+          "• Legitimate interest:show privacy text.",
+          "• Click theUnhappy,Neutral, andHappytabs to customize the thank you message for each type of response.",
+          "• For web pageand email surveys, in each tab:To enter a default image at the top of your thank you message, click to toggle theShow image switch on. ClickReplaceto change the image.Enter the header and body text of the message in the text fields.",
+          "• To enter a default image at the top of your thank you message, click to toggle theShow image switch on. ClickReplaceto change the image.",
+          "• Enter the header and body text of the message in the text fields.",
+          "• In the right panel, preview the thank you messages.",
+          "• To continue, click theRecipients,Audience, orTargetingtab."
+        ]
+      },
+      {
+        "title": "Recipients",
+        "content": [
+          "• By default, a survey will be sent to a contact if they became a customer more than 30 days ago. You can selectStart from scratch to create your own criteria using contact, company, deal, and ticket properties or selectStatic liststo select a static list you have created.",
+          "• To change the current filter, click Edit criteria. If you’re starting from scratch, select a property typeand click Create criteria."
+        ]
+      },
+      {
+        "title": "",
+        "content": [
+          "• In the left panel, customize your criteria.You can clickANDorORto further customize the filters. You can set filters based on any contact, company, deal, and ticket properties."
+        ]
+      },
+      {
+        "title": "",
+        "content": [
+          "• By default, contacts who already meet the selected criteria will receive the survey. To conduct this survey without existing contacts who meet the criteria, click theOptionstab, then click to toggle theDo you want to include existing contacts?switch off.",
+          "• By default, contacts who have already completed the survey will not receive the survey. To survey with contacts who have already completed the survey, click theOptionstab, then click to toggle theDo you want to re survey contacts?switch on."
+        ]
+      },
+      {
+        "title": "",
+        "content": [
+          "• In the right panel, the survey recipients will display. You can search through this list using the search bar in the upper right.",
+          "• Once you've set up the filters, clickApplyin the bottom left.",
+          "• To add a delay between the survey email send and when a contact meets the criteria you've set, select theAdd delay option. Click the drop down menuto select days or hours for the delay and enter anumber."
+        ]
+      },
+      {
+        "title": "",
+        "content": [
+          "• To continue, click theAutomationtab."
+        ]
+      },
+      {
+        "title": "Web page surveys",
+        "content": [
+          "• In theWhosection, select the criteria your contacts have to meet to receive a survey:All visitors:selectAll visitors to show the survey to all visitors. If you have data privacy settings turned on in your account, your survey must include a legal basis for communicating with contacts.Became a customer date:the default filterBecame a customer is more than 30 days agowill be used.Start from scratch:create your own criteria using contact, company, deal, and ticket properties.Static lists:select one of your static lists.",
+          "• All visitors:selectAll visitors to show the survey to all visitors. If you have data privacy settings turned on in your account, your survey must include a legal basis for communicating with contacts.",
+          "• Became a customer date:the default filterBecame a customer is more than 30 days agowill be used.",
+          "• Start from scratch:create your own criteria using contact, company, deal, and ticket properties.",
+          "• Static lists:select one of your static lists.",
+          "• To change the current filter, click Edit criteria.",
+          "• In theleft panel, customize the filters by clicking theANDorORbuttons. You can set filters based on any contact, company, deal, and ticket properties.",
+          "• In the right panel, the recipients of the survey will display. You can search through this list using the search bar in the top right. By default, contacts who have already completed the survey will not receive the survey.",
+          "• Once you're done setting up the filters, in the bottom right, clickApply.",
+          "• In theWheresection, select the website URL to display the survey.In order for a survey to display on one of your web pages, the HubSpot tracking code must be installed on that page.",
+          "• You can add multiple website URLs or exclude URLs that you don't want the survey to display on.",
+          "• To include all pages that begin with your target URL (e.g., hubspot.com and hubspot.com/blog), enter/*after your target URL.",
+          "• Click the delete trash iconon the right of a URL to remove the survey from it.",
+          "• To turn on the survey for mobile devices, click theShow survey on small screen sizes check box.",
+          "• In theWhensection, enter the number of seconds before the survey is shown to a visitor. You can also select on 50% page scroll.",
+          "• In theFrequencysection, selectNever,After a set time period, orAlways. If you selectAfter a set time period, click theShow the survey drop down menu to select how much time will pass before the survey will appear again.",
+          "• To continue, click theAutomationtab."
+        ]
+      },
+      {
+        "title": "Chat surveys",
+        "content": [
+          "After you close a chat conversation with a visitor, you can send the customer satisfaction survey from within the selected chat widget.",
+          "• To choose which chat flows to connect the survey to, click the drop down menuand select the check boxes next to the desired chat flows.",
+          "• To continue, click theNotificationstab."
+        ]
+      },
+      {
+        "title": "Notifications (Chat surveys only)",
+        "content": [
+          "Decide which team members should be notified of new survey responses.",
+          "• Click theAdd users or teams drop down menu and select the users and teams to notify.",
+          "• To only send notifications for survey responses that include comments, select the check box.",
+          "• To continue, click theAutomationtab."
+        ]
+      },
+      {
+        "title": "Automation",
+        "content": [
+          "• In theWho gets notified about new survey responses?section, click theAdd users or teams drop down menu and select users or teams that'll receive email notifications when a customer submits a support survey.",
+          "• To view a preview of the notification email, click Preview example email notification.",
+          "• Select theOnly send notifications for survey responses that contain comments check box to only receive notifications for survey responses with comments.",
+          "• In theAutomate your follow-up actions, you can set up follow-up actions based on survey responses. click Create work flow below the1 - 3 Difficult,4- 5 Neutral, and/or6 - 7 Easysections. In the right panel, select the actions to automate or clickSee moreto see other actions. Learn more about using work flows actions.",
+          "Please note:customer satisfaction survey work flows will not appear in the work flows tool (Automation>Workflows). They can only be edited from this tab of the survey setup."
+        ]
+      },
+      {
+        "title": "Review and publish",
+        "content": [
+          "Review your survey settings to ensure that the settings in previous steps have been set up correctly.",
+          "• To see how the survey will appear on desktop, mobile, and tablet, click Preview.",
+          "• To send yourself a version of the survey, clickTest survey in the upper right. If doing an email survey, you can preview the email as a specific contact by clicking theReceive email as specific contact drop down menu and then selecting a contact.",
+          "• To review your settings, clickReview and publish in the upper right.",
+          "• When you're done, clickPublishto take your survey live."
+        ]
+      }
+    ],
+    "meta_description": "Set up and conduct a customer satisfaction survey to measure how customers felt about an experience they had with your business.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:14:19.937126"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/how-do-i-send-a-customer-support-survey",
+    "title": "Create and conduct customer support surveys",
+    "sections": [
+      {
+        "title": "Survey",
+        "content": [
+          "On theSurveytab, you can customize the email settings, body, branding and appearance of your survey."
+        ]
+      },
+      {
+        "title": "Email settings",
+        "content": [
+          "• In the left panel, click theSurvey language drop down menu and choose which language you want the survey to be in.",
+          "• Enter your company name.",
+          "• Set theFrom nameandFrom address that your survey will be sent from. You can select the name and address of any user in your account.",
+          "• Enter aSubject linefor your survey email. You can clickcontactsContact tokento include a personalization token.",
+          "• ClickAdvanced settings to expand the section:Click theOffice location drop down menu and select an option.This information will appear at the footer of your email. Learn more about managing your email footer.",
+          "• Click theOffice location drop down menu and select an option.",
+          "• This information will appear at the footer of your email. Learn more about managing your email footer."
+        ]
+      },
+      {
+        "title": "Email body",
+        "content": [
+          "• In the left panel, clickEmail bodyto expand the section and edit the body of the survey email.",
+          "• Edit the text that appears at the top of your survey using theGreetingfield. You can clickcontactsContact tokento include a personalization token.",
+          "• Edit the text that appears before your survey question using theIntroductionfield. You can clickticketTickettokensto include a personalization token.",
+          "• View the text that appears in your survey question in theCustomer Effort Score (CES) question field. This text cannot be edited."
+        ]
+      },
+      {
+        "title": "Theme",
+        "content": [
+          "• In the left panel, clickThemeto expand the section and edit the appearance of the survey email.",
+          "• Click to toggle theFeatured image switch on to upload an image for the email survey. ClickReplaceto upload your own image or select an existing one from the file manager.",
+          "• In theAlt text field, enter a description of the image.",
+          "• Set a custom color by entering ahex color value, or select a default color by clicking the color picker to the right.",
+          "• In the right panel, review the email, and when done, click theFeedbacktab to continue."
+        ]
+      },
+      {
+        "title": "Feedback",
+        "content": [
+          "In the left panel, customize the follow-up questions based on the score they gave.",
+          "• Click the1- 3 Difficulttab to enter text for customers who gave a low score.",
+          "• Click the4 - 5 Neutraltab to enter text for customers who gave a neutral score.",
+          "• Click the6 - 7 Easytab to enter text for customers who gave a high score.",
+          "• In the right panel, preview the follow-up question, and click theThank youtab to continue."
+        ]
+      },
+      {
+        "title": "Thank you",
+        "content": [
+          "In the left panel, customize the thank you message a customer will see after submitting their survey response:",
+          "• Click1 - 3 Difficult,4 - 5 Neutral,and6 - 7 Easyto customize a differentImage,Header text, andBody textfor each category of survey responses.",
+          "• Toggle theShow image switch on or off to show or not show an image with your thank you message. ClickReplaceto upload your own image or select an existing one from the file manager.",
+          "• Enter a header for your thank you message in theHeader text field for the selected category.",
+          "• Enter a thank you message in theBody text field for the selected category.",
+          "• In the right panel, preview the thank you messages, and click theRecipientstab to continue."
+        ]
+      },
+      {
+        "title": "Recipients",
+        "content": [
+          "Choose when the survey will be sent and who the survey will be sent to:",
+          "Please note:a customer support survey will be sent only once per ticket. For example, if a ticket is closed and then re-opened, an additional survey will not be sent once the ticket is closed again.",
+          "• In theChoose who gets the survey section, click the drop down menuto select the pipeline and ticket status that'll trigger the survey to be sent.",
+          "• In theWhensection, choose when your survey will be sent:",
+          "• Immediately:the survey will be sent immediately after the ticket is closed.Add delay: the survey will be sent a custom amount of time after the ticket is closed. In theSend the survey field, enter a number and select theunit of time(minutes, hours, days) to send the survey email to your customers.",
+          "• Immediately:the survey will be sent immediately after the ticket is closed.",
+          "• Add delay: the survey will be sent a custom amount of time after the ticket is closed. In theSend the survey field, enter a number and select theunit of time(minutes, hours, days) to send the survey email to your customers."
+        ]
+      },
+      {
+        "title": "Automation",
+        "content": [
+          "• In theWho gets notified about new survey responses?section, click theAdd users or teams drop down menu and select users or teams that'll receive email notifications when a customer submits a support survey.",
+          "• To view a preview of the notification email, click Preview example email notification.",
+          "• Select theOnly send notifications for survey responses that contain comments check box to only receive notifications for responses with comments.",
+          "• In theAutomate your follow-up actions, you can set up follow-up actions based on survey responses. click Create work flow below the1 - 3 Difficult,4- 5 Neutral, and/or6 - 7 Easysections. In the right panel, select the actions to automate or clickSee moreto see other actions. Learn more about using work flows actions.",
+          "Please note:customer support survey work flows will not appear in the work flows tool.They can only be edited from this tab of the survey setup."
+        ]
+      },
+      {
+        "title": "Review and publish",
+        "content": [
+          "• To see how the survey will appear on desktop, mobile, and tablet, in the upper right, clickActionsand selectPreview.",
+          "• To send yourself a version of the survey, in the upper right, click Actions and selectSend test survey. You can preview the email as a specific contact by clicking theChoose a contact to test your survey personalization drop down menu and then selecting a contact.",
+          "Please note:if you choose a specific contact when sending a test survey, the test survey will display that contact's personalization token values, but will not display any ticket personalization tokens. Once you publish the survey, the ticket personalization token values will appear for the specific ticket associated with a survey.",
+          "• When you're done, in the upper right, clickReview and publish. In the right panel, clickPublishto take your survey live."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to set up and send a customer support survey to hear from your customers about their support experience with one of your reps.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:14:32.069165"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/customer-feedback-faqs",
+    "title": "Customer feedback | Frequently Asked Questions",
+    "sections": [
+      {
+        "title": "What is NPS?",
+        "content": [
+          "NPS surveys, also called customer loyalty surveys, are focused on better understanding your customer’s relationship with your brand and product overall, not just their experience with one particular transaction.The 11-point scale allows for tracking more granular changes in responses over time.An NPS score is calculated by subtracting the percentage ofDetractorsfrom the percentage ofPromoters."
+        ]
+      },
+      {
+        "title": "How often should I send an NPS survey?",
+        "content": [
+          "You should send NPS to your customers at regular intervals, typically every quarter, every 6 months, or every 12 months. You should typically trigger this after your customers have used your product for some time so they can provide meaningful feedback."
+        ]
+      },
+      {
+        "title": "Can I create multiple NPS surveys?",
+        "content": [
+          "Yes, you can create multiple NPS surveys in your account."
+        ]
+      },
+      {
+        "title": "Can I customize the NPS question?",
+        "content": [
+          "No, NPS is an industry standard. You can only customize the company name."
+        ]
+      },
+      {
+        "title": "What response rate can I expect?",
+        "content": [
+          "Depending on your industry and how often you communicate with your customers, you could see anywhere from a 5 - 15% response rate."
+        ]
+      },
+      {
+        "title": "Can I send reminders to people who don’t respond?",
+        "content": [
+          "Yes, you cansend an automatic reminder emaila defined amount of time after the original survey was sent."
+        ]
+      },
+      {
+        "title": "Can I create work flows based on responses?",
+        "content": [
+          "Yes, you can use theNPSactivity properties in work flows to trigger your work flow based on contacts' NPS responses. The properties include:",
+          "• Last NPS survey comment",
+          "• Last NPS survey date",
+          "• Last NPS survey rating",
+          "Alternatively, to set up actions based on a specific survey you can use theAutomation tabin the survey editor."
+        ]
+      },
+      {
+        "title": "Can I store responses as contact properties?",
+        "content": [
+          "Yes, this is automatically done for you. Allsurvey responses are stored in theLast NPS survey rating property in HubSpot. There are also default feedback survey response properties you can use to segment contacts and create reports."
+        ]
+      },
+      {
+        "title": "What is CES (Customer Effort Score)?",
+        "content": [
+          "CES is calculated by dividing the sum of all individual customer effort scores by the total number of respondents.CES surveys are often sent shortly after ticket resolution.",
+          "Data shows that CES outperforms both the NPS and the Customer Satisfaction Score (CSAT) at predicting future spending behavior. It predicts which customers are likely to defect, with 81% of customers reporting high effort saying they would speak negatively about the company to others.It’s also highly specific and actionable, allowing you to pinpoint weaknesses in different interactions throughout your business."
+        ]
+      },
+      {
+        "title": "Can I add more questions?",
+        "content": [
+          "No. Customer feedback aligns the way businesses craft the customer experience with the way modern consumers prefer to engage with those businesses. On average, for every additional question you add to a survey, you decrease your overall response rate by 30 – 50%. Keep it short and simple for both businesses and end-customers."
+        ]
+      },
+      {
+        "title": "Can I un publish an active survey?",
+        "content": [
+          "Yes. To un publish a survey:",
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• Hover over the survey, then click theActionsdropdown menu and selectUnpublish."
+        ]
+      },
+      {
+        "title": "Will this tool support non-English languages?",
+        "content": [
+          "To send surveys in non-English languages you will need to create a new survey for each language and insert the translated text in the fields."
+        ]
+      },
+      {
+        "title": "Can I send survey emails from my own domain?",
+        "content": [
+          "Yes, if you have connected your email sending domain, your survey emails will be sent on your domain."
+        ]
+      },
+      {
+        "title": "When will contacts see my web delivery surveys?",
+        "content": [
+          "When someone visits your website, HubSpot determines if they are one of your known contacts based on their browser cookies. If the visitor is a known contact who meets the segmentation criteria you've set for your web delivery survey, the survey will appear. If a contact visits your website, but does not have a cookie to link them to their contact record, they will not be shown your survey."
+        ]
+      },
+      {
+        "title": "Do contacts need to be set as marketing contacts to receive a survey via email?",
+        "content": [
+          "No, contacts do not need to be set as marketing to receive an email survey."
+        ]
+      },
+      {
+        "title": "Can I change the subscription type for feedback survey emails?",
+        "content": [
+          "No, you can not change the subscription typefor survey emails. By default, contacts who receive email surveys will have the subscription typeCustomer Service Communication."
+        ]
+      },
+      {
+        "title": "Can I use a feedback survey on a single-page app?",
+        "content": [
+          "No, single-page apps are not currently supported by HubSpot feedback surveys. In most single-page apps, the HTML is not loaded when navigating to another page. As a result, a survey form would not be submitted unless the visitor reloads the entire site.",
+          "* Net Promoter, Net Promoter System, Net Promoter Score, NPS and the NPS-related emoticons are registered trademarks of Bain & Company, Inc., Fred Reichheld and Satmetrix Systems, Inc."
+        ]
+      }
+    ],
+    "meta_description": "Find answers and general information quickly about the customer feedback tool in HubSpot.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:14:45.682564"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/survey-response-properties",
+    "title": "HubSpot's survey response properties",
+    "sections": [
+      {
+        "title": "Default survey response properties",
+        "content": [
+          "The default survey response properties are created automatically by HubSpot, but you can also create your own survey response properties in your property settings, or within custom surveys.",
+          "• Date: the date the feedback survey was submitted.",
+          "• Sentiment: how a contact feels about a product, service, or experience, and how likely they are to recommend it. The sentiment values are based on ratings, which include:Detractor:a contact will be considered a detractor when they submit aCustomer satisfaction survey(CSAT)with a rating of 0, aCustomer support survey(CES)with a rating of 1-3, or aCustomer loyalty survey(NPS)with a rating from 0-6.Passive:a contact will be considered passive when they submit aCustomer satisfaction survey(CSAT)with a rating of 1, aCustomer support survey(CES)with a rating of 4-5, or aCustomer loyalty survey(NPS)with a rating from 7-8.Promoter:a contact will be considered a promoter when they submit aCustomer satisfaction survey(CSAT)with a rating of 2, aCustomer support survey(CES)with a rating of 6-7, or aCustomer loyalty survey(NPS)with a rating from 9-10.",
+          "• Detractor:a contact will be considered a detractor when they submit aCustomer satisfaction survey(CSAT)with a rating of 0, aCustomer support survey(CES)with a rating of 1-3, or aCustomer loyalty survey(NPS)with a rating from 0-6.",
+          "• Passive:a contact will be considered passive when they submit aCustomer satisfaction survey(CSAT)with a rating of 1, aCustomer support survey(CES)with a rating of 4-5, or aCustomer loyalty survey(NPS)with a rating from 7-8.",
+          "• Promoter:a contact will be considered a promoter when they submit aCustomer satisfaction survey(CSAT)with a rating of 2, aCustomer support survey(CES)with a rating of 6-7, or aCustomer loyalty survey(NPS)with a rating from 9-10.",
+          "• Rating: a number to indicate how a contact feels about a product, service, or experience.ForCustomer support surveys(CES), the rating is a value from 1-7, where 1-3 isDifficult, 4-5 isNeutral, and 6-7 isEasy.ForCustomer loyalty surveys(NPS), the rating is a value from 0-10.ForCustomer satisfaction surveys(CSAT)the rating is a value from 0-2, where 0 is Unhappy, 1 isNeutral, and 2 isHappy.",
+          "• ForCustomer support surveys(CES), the rating is a value from 1-7, where 1-3 isDifficult, 4-5 isNeutral, and 6-7 isEasy.",
+          "• ForCustomer loyalty surveys(NPS), the rating is a value from 0-10.",
+          "• ForCustomer satisfaction surveys(CSAT)the rating is a value from 0-2, where 0 is Unhappy, 1 isNeutral, and 2 isHappy.",
+          "• Response: any notes the contact added to their survey response.",
+          "• Source: where the contact responded to the survey, includingEmailorShareable link.",
+          "• Submission name: the name of the contact’s feedback submission.",
+          "• Submission URL: the URL where the contact responded to the survey. This will only apply to surveys sent by webpage delivery.",
+          "• Survey ID: a unique identifier number for the feedback survey.",
+          "• Survey name: the name of the feedback survey.",
+          "• Survey type: the type of feedback survey. Values includeCustom survey,Customer support survey(CES),Customer satisfaction survey(CSAT), orCustomer loyalty survey(NPS).",
+          "• Industry Standard Question Type:the type of industry standard question added to the survey, whetherCustomer satisfaction survey(CSAT), orCustomer loyalty survey(NPS)."
+        ]
+      },
+      {
+        "title": "Custom survey response properties",
+        "content": [
+          "You can also create custom survey response properties to gather feedback that's specific to your business. Once you've created a property in your property settings or in the custom survey editor,the property will appear as a filter when youset list criteria,choose work flow enrollment triggers, or build custom reports."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use survey response properties to segment contacts, trigger work flow actions, and report on customer feedback.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:14:59.480287"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/organize-your-feedback-surveys",
+    "title": "Organize your feedback surveys",
+    "sections": [
+      {
+        "title": "View your feedback surveys",
+        "content": [
+          "To view all your feedback surveys:",
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• On theManagetab, view all the feedback surveys. You can filter for specific surveys and create views.",
+          "• On theAll Responsestab, view all the responses you've received to your feedback surveys.",
+          "• On theResponse tagstab, view all thetags created for your feedback survey responses."
+        ]
+      },
+      {
+        "title": "Manage your feedback survey views",
+        "content": [
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• In the top search bar, enter the name of the survey you want to locate.",
+          "• You can refine your search results by filtering by survey type, delivery method, or advanced filters:Type:Customer support (CES), Customer satisfaction (CSAT), Custom survey, or Customer loyalty (NPS)Delivery: chat, email, share able link, or web.",
+          "• Type:Customer support (CES), Customer satisfaction (CSAT), Custom survey, or Customer loyalty (NPS)",
+          "• Delivery: chat, email, share able link, or web.",
+          "• To filter by advanced details such as the language or published date, clickAdvanced filters.In the right panel, click Add filter.Select the filter criteria and refine it, then clickApply filter.To add more filter criteria, clickANDorOR. Learn more about usingANDandORlogic in HubSpot.To clone a filter group, clickClone.To delete a filter group, clickDelete.To remove existing filter criteria, hover over the criteria and click the delete icon.",
+          "• In the right panel, click Add filter.",
+          "• Select the filter criteria and refine it, then clickApply filter.",
+          "• To add more filter criteria, clickANDorOR. Learn more about usingANDandORlogic in HubSpot.",
+          "• To clone a filter group, clickClone.",
+          "• To delete a filter group, clickDelete.",
+          "• To remove existing filter criteria, hover over the criteria and click the delete icon.",
+          "• To customize the feedback survey data displayed in the view, click Edit columns. You can select up to 10 columns.",
+          "• In the dialog box:On the left, select the check boxes next to the properties or associations you want to appear in the view.On the right, click and drag the properties to rearrange them in the view.To remove a property, clickx.To remove all columns, clickRemove all columns.ClickSave.",
+          "• On the left, select the check boxes next to the properties or associations you want to appear in the view.",
+          "• On the right, click and drag the properties to rearrange them in the view.",
+          "• To remove a property, clickx.",
+          "• To remove all columns, clickRemove all columns.",
+          "• ClickSave.",
+          "• To save the selected filters as a view, clickSave viewin the top right.",
+          "• ClickSaveto save the filters, orSave as newto save as a new view.",
+          "• If adding a new view, enter a name for the view and select which users can view it.",
+          "• ClickConfirm."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to organize your feedback surveys. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:15:11.653122"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/feedback-surveys/tag-survey-responses",
+    "title": "Tag survey responses",
+    "sections": [
+      {
+        "title": "Tag an individual survey response",
+        "content": [
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• Click the survey you want to tag the responses for.",
+          "• Hover over the response and click Add tags.",
+          "• Click theTagsdropdown menu and select atag. Or, type in a tag and click+ Add tagto add a new tag.",
+          "• ClickUpdate tags."
+        ]
+      },
+      {
+        "title": "Bulk tag survey responses",
+        "content": [
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• In the left sidebar, clickAll responses.",
+          "• Select the check box next to the responses you want to tag and click Add tags.",
+          "• In the popup box, select one or more tags and click Add tags."
+        ]
+      },
+      {
+        "title": "Manage your tags",
+        "content": [
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• On the left sidebar, clickTags.",
+          "• On the upper right, click Add tags.",
+          "• In the popup box, enter a newtag nameand click Create.",
+          "• To delete a tag, select the tag and clickDelete tag.",
+          "• To edit a tag, hover over a tag and click Edit.",
+          "You can add up to 10 tags per survey response. Each tag can be up to 100 characters long.",
+          "Once created, tags can be used to filter responses, create views in the feedback tool, and used as criteria for lists and reports."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to tag feedback submissions. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:15:25.725054"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-feedback/use-dependent-fields-in-custom-feedback-surveys",
+    "title": "Use dependent fields in custom feedback surveys",
+    "sections": [
+      {
+        "title": "Add dependent fields to a custom feedback survey",
+        "content": [
+          "• In your HubSpot account, navigate toService>Feedback Surveys.",
+          "• Create a new custom surveyor hover over an existing survey and click Edit.",
+          "• In the survey preview on the right, hover over the field that you want to add dependent fields to, then click the edit pencil icon.",
+          "• In the left panel, click theLogictab.",
+          "• Click theQuestion type drop down menu and select a question type.",
+          "• Click the first[property]drop down menu and select the targeting rule for your dependent field. The options in this drop down menu vary depending on the field type.",
+          "• Click theFeedback property drop down menu and select which feedback property to map the question to. To create a new property, click Create feedback property.",
+          "• Enter text in theQuestionandHelp text fields.",
+          "• ClickSave.",
+          "• To add another dependent field, click+ Add another rule.",
+          "• To preview the dependent field, enter a value into theSelect or add a response field, then click Preview. The form on the right will then update to show how the conditional field will appear when the specified value is entered. To exit the preview, clickClear preview.",
+          "• After adding all dependent fields to the survey question, clickDonein the upper left to continue adding questions to the survey."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use dependent fields to ask further qualifying questions in feedback surveys based on previous answers.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T22:15:38.615334"
+  }
+]

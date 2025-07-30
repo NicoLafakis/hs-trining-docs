@@ -1,0 +1,2005 @@
+[
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-agent/analyze-your-customer-agents-performance",
+    "title": "Analyze your customer agent's performance",
+    "sections": [
+      {
+        "title": "View reports",
+        "content": [
+          "You can track key metrics, including the total number of resolved and deflected conversations, the number of conversations escalated to a human, agent workload and query volume, and the count of unanswered questions.",
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to thePerformancetab.",
+          "• On theReportspage, you can review:Impact this week: overview of the number of conversations resolved and handled this week, the average time to resolution, and the percentage of visitor feedback indicating the agent was helpful.",
+          "• Impact this week: overview of the number of conversations resolved and handled this week, the average time to resolution, and the percentage of visitor feedback indicating the agent was helpful.",
+          "• Conversations Resolved:the count of customer issues resolved by the customer agent over time.Conversations Deflected:the count of conversations deflected by the customer agent over time.",
+          "• Conversations Resolved:the count of customer issues resolved by the customer agent over time.",
+          "• Conversations Deflected:the count of conversations deflected by the customer agent over time.",
+          "• AI to Human Handoff:the count of hand offs from the customer agent to human agents over time.Agent Workload:the count of conversations or tickets assigned to the customer agent over time.Unanswered Questions:the count of questions the customer agent couldn’t answer.Visitor Feedback: the count of visitor feedback submissions, categorized by feedback type.Conversations Resolved by Channel: the count of conversations resolved by the customer agent, broken down by communication channel.",
+          "• AI to Human Handoff:the count of hand offs from the customer agent to human agents over time.",
+          "• Agent Workload:the count of conversations or tickets assigned to the customer agent over time.",
+          "• Unanswered Questions:the count of questions the customer agent couldn’t answer.",
+          "• Visitor Feedback: the count of visitor feedback submissions, categorized by feedback type.",
+          "• Conversations Resolved by Channel: the count of conversations resolved by the customer agent, broken down by communication channel."
+        ]
+      },
+      {
+        "title": "View knowledge gaps",
+        "content": [
+          "You can view a list of questions your customer agent could not answer, helping you identify knowledge gaps. You can then add responses to address and resolve these gaps.",
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to thePerformancetab.",
+          "• In the left sidebar, click Knowledge gaps.",
+          "• In the table, view the topic, number of conversations, and when the last conversation took place.",
+          "• To view more information, click theTopic. Here, you can see the exact question asked, a link to the corresponding ticket, and the date.",
+          "• To create an answer for the question, click Create a short answer in the top right:In the right panel, you can edit the question and enter an answer.To preview the answer, click Preview. To create the answer, click Create.",
+          "• In the right panel, you can edit the question and enter an answer.",
+          "• To preview the answer, click Preview.",
+          "• To create the answer, click Create.",
+          "• Once created, your answer can be found in theShort answer sidebar on the Content tab. Learn more about editing short answers.",
+          "• You can also dismiss topics or individual conversations once they've been resolved or are no longer useful:In the knowledge gaps table, click the topic. Select the check boxes next to the questions you want to dismiss. To dismiss the entire topic, select the check box at the top left of the table.Click Dismiss conversation. This will remove them from the knowledge gaps table.",
+          "• In the knowledge gaps table, click the topic.",
+          "• Select the check boxes next to the questions you want to dismiss. To dismiss the entire topic, select the check box at the top left of the table.",
+          "• Click Dismiss conversation. This will remove them from the knowledge gaps table."
+        ]
+      }
+    ],
+    "meta_description": "Track and enhance your customer agent's performance with HubSpot's Breeze AI. Monitor key metrics, identify knowledge gaps, and improve efficiency.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:01:02.406147"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/website-and-landing-pages/automatically-translate-multi-language-content",
+    "title": "Automatically translate multi-language content",
+    "sections": [
+      {
+        "title": "Create new multi-language variations with translations",
+        "content": [
+          "When you're creating new multi-language variations for pages or blogs, you can automatically generate translated versions based on the original content.",
+          "Please note:automatic translation is not currently available for custom blog modules and some custom page modules.",
+          "• Navigate to your content:Website Pages: In your HubSpot account, navigate toContent>Website Pages.Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.Blog: In your HubSpot account, navigate toContent>Blog.Email:In your HubSpot account, navigate toMarketing>Email.",
+          "• Website Pages: In your HubSpot account, navigate toContent>Website Pages.",
+          "• Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.",
+          "• Blog: In your HubSpot account, navigate toContent>Blog.",
+          "• Email:In your HubSpot account, navigate toMarketing>Email.",
+          "• Hover over a page or post, then click theMoredropdown menu and selectCreate multi-language variation.",
+          "• Click the Variation language drop down menu and select a language.",
+          "• If automatic translations are available for the selected language, select theTranslate using Breeze AI checkbox, then click Create & translate.",
+          "• In the content editor, edit the translated content, then click Publish in the top right."
+        ]
+      },
+      {
+        "title": "Understand available languages",
+        "content": [
+          "Automatic translation is currently available for the following languages:",
+          "• Arabic",
+          "• Bulgarian",
+          "• Chinese (simplified)",
+          "• Czech",
+          "• Danish",
+          "• Dutch",
+          "• English (US)",
+          "• English (UK)",
+          "• Estonian",
+          "• Finnish",
+          "• French",
+          "• German",
+          "• Greek",
+          "• Hungarian",
+          "• Indonesian",
+          "• Italian",
+          "• Japanese",
+          "• Korean",
+          "• Latvian",
+          "• Lithuanian",
+          "• Norwegian",
+          "• Polish",
+          "• Portuguese (PT)",
+          "• Portuguese (BR)",
+          "• Romanian",
+          "• Russian",
+          "• Slovak",
+          "• Slovenian",
+          "• Spanish",
+          "• Swedish",
+          "• Turkish",
+          "• Ukrainian"
+        ]
+      }
+    ],
+    "meta_description": "Learn more about automatically translating blog and page content into different languages. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:01:15.485791"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-agent/create-a-customer-agent",
+    "title": "Create a customer agent",
+    "sections": [
+      {
+        "title": "Best practices",
+        "content": [
+          "When working with the customer agent, it's recommended that you use content sources that:",
+          "• Contain common user queries, comprehensive information, and are regularly updated. For example, FAQs and knowledge base articles.",
+          "• Use clear headers and subheaders to break down content into sections.",
+          "• Include bullet points and lists for easier readability.",
+          "• Use simple language and avoid overly complex sentences.",
+          "• Incorporate common search phrases that users are likely to use.",
+          "• Use variations of common search phrases to improve the accuracy of responses and cover more user search terms.",
+          "Necessary disclosure:by using this tool, you agree to comply with OpenAI’s Usage Policies,Content Policy, and Sharing & Publication Policy. You can learn more about the way Breeze features leverage data at behind hub spot a i.com."
+        ]
+      },
+      {
+        "title": "Requirements",
+        "content": [
+          "Before you can create and publish a customer agent, the following must be true:",
+          "• You must have at least one Facebook, WhatsApp, or Live chat channel created and connected to the conversations in box or help desk work space.",
+          "• Only users withCustomer agent editor permission can create, edit and manage the customer agent.",
+          "• If you’re assigning the customer agent to a chat flow on a website that isn’t hosted with HubSpot,the HubSpot tracking code must be added to your external pages."
+        ]
+      },
+      {
+        "title": "Customer Agent HubSpot Credits",
+        "content": [
+          "Customer Agent is available throughHubSpot Credits.",
+          "A conversation will consume HubSpot Credits if it includes at least one reply from Customer Agent.",
+          "• One conversation ends after 24 hours of inactivity (for Live Chat, WhatsApp, and Facebook Messenger).",
+          "• Email conversations will reopen with no additional charges after 72 hours of inactivity.",
+          "Learn more about how Customer Agent uses HubSpot Credits."
+        ]
+      },
+      {
+        "title": "Set up your customer agent",
+        "content": [
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to theCustomer Agent, then selectLaunch.",
+          "• click Create Agent.",
+          "• General information page, set up your customer agent:In theNamefield, enter a name for your customer agent.Click theRoledropdown menu and choose from the following options:Customer Support, Marketing Specialist, orSales Representative.Click thePersonalitydropdown menu and assign your customer agent a set of traits and behaviors. You can choose from the following options:Friendly,Professional,Casual,Empathetic, orWitty.If you've set up brand voice, you can select it from the drop down list so your agent adopts the configured voice.",
+          "• In theNamefield, enter a name for your customer agent.",
+          "• Click theRoledropdown menu and choose from the following options:Customer Support, Marketing Specialist, orSales Representative.",
+          "• Click thePersonalitydropdown menu and assign your customer agent a set of traits and behaviors. You can choose from the following options:Friendly,Professional,Casual,Empathetic, orWitty.If you've set up brand voice, you can select it from the drop down list so your agent adopts the configured voice.",
+          "• Click Next.",
+          "• Choose the content your customer agent uses to answer questions:Click theAdd existing content drop down menu to select your HubSpotknowledge base articles,website pages,landing pages, and blogs.To use an existing file or upload a file, selectChoose files. In the right panel, search for and select an existing file or to upload a new file, clickUpload.To sync your customer agent with an external URL, enter a URL in thePublic URLfield.To sync all associated pages on a domain, select theImport related URLs check box. All URLs within the domain will be automatically crawled and synced.",
+          "• Click theAdd existing content drop down menu to select your HubSpotknowledge base articles,website pages,landing pages, and blogs.",
+          "• To use an existing file or upload a file, selectChoose files. In the right panel, search for and select an existing file or to upload a new file, clickUpload.",
+          "• To sync your customer agent with an external URL, enter a URL in thePublic URLfield.",
+          "• To sync all associated pages on a domain, select theImport related URLs check box. All URLs within the domain will be automatically crawled and synced.",
+          "• When you have added your content sources, click Create agentin the bottom right."
+        ]
+      },
+      {
+        "title": "Assign your customer agent to a channel",
+        "content": [
+          "Once you've selected the content source for your customer agent, you can assign it to Facebook, WhatsApp. Live chat or Email (BETA) channels.",
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to theAssignmenttab.",
+          "• In the top right, clickAssign.",
+          "• On theChannel selection page, click the drop down menuand choose whether you want to connect a channel from an inbox or help desk.",
+          "• Click a channel. You can assign the agent to WhatsApp, Facebook or Live chat channels. If you've opted into theAssign Customer Agent to Emailbeta, you can assign it to your email account.",
+          "• ClickNext.",
+          "• On theCustomer Agent Assignment page, select the check boxes next to the channel accounts you want to assign your customer agent to.",
+          "• ClickNext.",
+          "• On theHandoffpage, you can choose to keep your agent assigned to the conversation or transfer to a human agent.",
+          "• Handoff to human agent:if your customer agent can’t answer a question, it'll ask the visitor to rephrase the question, or transfer the conversation to a human agent.Click theIf the AI can’t answer, assign to drop down menu to select the users or teams that'll receive the conversations the customer agent can’t answer:No one: the conversation will be sent to theUnassignedview in the in box or help deskfor your team members to triage.Specific users and teams: select the users and teams the incoming conversations should be routed to.",
+          "• Handoff to human agent:if your customer agent can’t answer a question, it'll ask the visitor to rephrase the question, or transfer the conversation to a human agent.Click theIf the AI can’t answer, assign to drop down menu to select the users or teams that'll receive the conversations the customer agent can’t answer:No one: the conversation will be sent to theUnassignedview in the in box or help deskfor your team members to triage.Specific users and teams: select the users and teams the incoming conversations should be routed to.",
+          "• Click theIf the AI can’t answer, assign to drop down menu to select the users or teams that'll receive the conversations the customer agent can’t answer:No one: the conversation will be sent to theUnassignedview in the in box or help deskfor your team members to triage.Specific users and teams: select the users and teams the incoming conversations should be routed to.",
+          "• No one: the conversation will be sent to theUnassignedview in the in box or help deskfor your team members to triage.",
+          "• Specific users and teams: select the users and teams the incoming conversations should be routed to.",
+          "Please note:only users withassignedSales HuborService Hubpaid seats can be included in your routing rules. Learn more about the additional requirements for automatically routing conversations.",
+          "• By default, the chat’s avatar photo will be updated to the newly assigned user. If you don’t want to replace the avatar, clear theUpdate chat heading avatar check box.",
+          "• By default, the chat’s avatar photo will be updated to the newly assigned user. If you don’t want to replace the avatar, clear theUpdate chat heading avatar check box.",
+          "• By default, the chat’s avatar photo will be updated to the newly assigned user. If you don’t want to replace the avatar, clear theUpdate chat heading avatar check box.",
+          "• Stay assigned: if your customer agent can’t answer a question, it'll send the configuredHandoff unavailable message and remain assigned to the conversation. Learn how toedit your handoff messages.",
+          "• Stay assigned: if your customer agent can’t answer a question, it'll send the configuredHandoff unavailable message and remain assigned to the conversation. Learn how toedit your handoff messages.",
+          "• ClickAssign."
+        ]
+      },
+      {
+        "title": "Preview and test your customer agent",
+        "content": [
+          "After configuring your customer agent, you can test how your customer agent responds to questions. Previewing and testing your customer agent doesnotuseHubSpot Credits.",
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• In the top right, click Preview.",
+          "• In the right panel, test your customer agent. You can select a pre-populated example question to ask your customer agent. Or, enter a custom question in the chat widget.",
+          "• Click the settings settings icon in the top right and use the drop down menus to select the chat channel and language.",
+          "• If the agent is unable to answer a question, you'll be prompted to add more content to improve its knowledge. Learn more about knowledge gaps.",
+          "When your customer agent is assigned to a live chat channel that's on your website pages, visitors can start a conversation with it. When your customer agent responds, they will seePowered by AIwithin the header of the live chat widget.",
+          "If the customer agent knows the answer, it'll respond to the visitor and provide relevant sources. If the agent doesn’t know the answer, it'll ask the visitor to rephrase the question or transfer the conversation to a human agent. If the visitor doesn't reply within 24 hours, the chat will automatically close."
+        ]
+      },
+      {
+        "title": "Manage your customer agent",
+        "content": [
+          "After your customer agent has been created, you can test it, edit its content sources, re-sync URLs, and assign or remove it from live channels. Learn more about managing your customer agent."
+        ]
+      }
+    ],
+    "meta_description": "Create a customer agent powered by AI that uses your HubSpot content and public URLs to answer users' questions.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:01:28.212069"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/website-and-landing-pages/create-landing-pages-using-ai",
+    "title": "Create landing pages using AI with content agent",
+    "sections": [
+      {
+        "title": "Understand requirements",
+        "content": [
+          "• Verify that you have theWritepermissionfor landing pages. To publish pages, you'll also need thePublishpermission.",
+          "• Ensure that your page'sdomain is connected to HubSpot for publishing. If you're using HubSpot's free tools, your account includes a HubSpot-branded domain that's ready for publishing."
+        ]
+      },
+      {
+        "title": "Create a landing page using content agent",
+        "content": [
+          "• In your HubSpot account, navigate toContent>Landing Pages.",
+          "• In the top right, clickStart with AI.",
+          "• Select the purpose of the landing page. Some purposes support the option to add more information. For example, theOffer downloadable content option has an optional field to add a file that visitors can download.",
+          "• ClickDefine idea.",
+          "• In theLanding page description field, enter a description of the goals for your landing page. Include details about your company, products, and services.",
+          "• To improve your description, clickEnhance description.",
+          "• In theIndustrydropdown menu, select your industry.",
+          "• To select an ideal customer for this landing page, click theIdeal Customer Profile (ICP)drop down menu and select a profile. To create a new ICP, selectCreate ICP. Learn more about managing AI settings like ICPs.",
+          "• To change the language of your content, click theContent language drop down menu and select a language.",
+          "• click Add documents.",
+          "• Add up to 5 files such as images, video, or transcripts to improve the content of your landing pages. ClickUploadfilesto add a file from your device orBrowseto select a file from the files tool.",
+          "• ClickGenerate landing page.",
+          "• In the content editor,edit and publish your page."
+        ]
+      }
+    ],
+    "meta_description": "Create AI-driven landing pages with HubSpot's Breeze. Learn how to set up and publish pages tailored to your goals.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:01:40.823312"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/properties/create-smart-properties",
+    "title": "Create smart properties",
+    "sections": [
+      {
+        "title": "Before you get started",
+        "content": [
+          "To configure smart properties, you must haveHubSpot Credits.",
+          "Learn more about how smart properties use HubSpot Credits.",
+          "Please note:Please review theProduct & Services Catalogfor information about credit tiers and possible upgrades associated with your use of the enrichment products."
+        ]
+      },
+      {
+        "title": "Create smart properties",
+        "content": [
+          "Users withEdit property settingsorSuper Admin permissions can create custom text, number, or enumeration smart properties for company records. For example, you want your marketing team to have a rundown of a company’s selling practices. You create a multi-line text company property with enrichment toggled on. The result is your marketing team having a rundown within the record.",
+          "To create a smart property from scratch:",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• Navigateto a view.",
+          "• Click theverticalMenuthree vertical dots icon, then selectAdd column.",
+          "• click Create new property.In the right panel in theProperty label field, enter a name for your property.In theField type drop down menu select one of the following:Single-line textMulti-line textNumberSingle checkboxMultiple checkboxesRadio selectDropdown select click Add smart property prompt.Enter a question in theWhat do you want to know field.In theWhere should this data come from drop down menu, select from the following:Web research: data from searching the internet. This data is pulled using the company domain name property value for the record.Company website: data from the company's primary domain (e.g., hubspot.com). This data is pulled used the company domain name property value for the record.Property data: data from another property on the same record. Only one property can be selected. If you select a file property, it will use the first uploaded PDF file.Select a record to preview your configuration with existing company records.ClickSave prompt.click Create smart property.",
+          "• In the right panel in theProperty label field, enter a name for your property.",
+          "• In theField type drop down menu select one of the following:Single-line textMulti-line textNumberSingle checkboxMultiple checkboxesRadio selectDropdown select",
+          "• Single-line text",
+          "• Multi-line text",
+          "• Number",
+          "• Single check box",
+          "• Multiple check boxes",
+          "• Radio select",
+          "• Dropdown select",
+          "• click Add smart property prompt.",
+          "• Enter a question in theWhat do you want to know field.",
+          "• In theWhere should this data come from drop down menu, select from the following:Web research: data from searching the internet. This data is pulled using the company domain name property value for the record.Company website: data from the company's primary domain (e.g., hubspot.com). This data is pulled used the company domain name property value for the record.Property data: data from another property on the same record. Only one property can be selected. If you select a file property, it will use the first uploaded PDF file.",
+          "• Web research: data from searching the internet. This data is pulled using the company domain name property value for the record.",
+          "• Company website: data from the company's primary domain (e.g., hubspot.com). This data is pulled used the company domain name property value for the record.",
+          "• Property data: data from another property on the same record. Only one property can be selected. If you select a file property, it will use the first uploaded PDF file.",
+          "• Select a record to preview your configuration with existing company records.",
+          "• ClickSave prompt.",
+          "• click Create smart property.",
+          "• In the upper right of the index page table, click thesaveEditableViewSave icon.",
+          "To create a smart property with AI:",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• Navigateto a view.",
+          "• Click theverticalMenuthree vertical dots icon, then selectAdd column.",
+          "• click Create new propertyIn the right panel in theProperty label field, enter a name for your property (e.g.,Locations in Europe).Select afield type.ClickSuggest prompts for me. These suggestions use the property name to generate recommendations by data source (e.g., Does the company have any locations in Europe?).ClickUseon the option you want.Review the prompt text, then clickSave prompt.click Create smart property.",
+          "• In the right panel in theProperty label field, enter a name for your property (e.g.,Locations in Europe).",
+          "• Select afield type.",
+          "• ClickSuggest prompts for me. These suggestions use the property name to generate recommendations by data source (e.g., Does the company have any locations in Europe?).",
+          "• ClickUseon the option you want.",
+          "• Review the prompt text, then clickSave prompt.",
+          "• click Create smart property.",
+          "• In the upper right of the index page table, click thesaveEditableViewSave icon.",
+          "Please note:you cannot apply validation rules(e.g., require unique values) orSensitive Datato smart properties. Also,prompts that useLinkedIn(e.g., search LinkedIn company profile for sales roles)will be filtered out and may not return values when enriched."
+        ]
+      },
+      {
+        "title": "Manage smart properties",
+        "content": [
+          "After you've created a smart property, you can edit the prompt or remove the enrichment configuration from the property.",
+          "To manage a smart property:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, in theData Managementsection, clickData Enrichment.",
+          "• In theSmart Propertiestab, clickActions, then selectEditorDelete.",
+          "You can also manage your smart properties from property settings."
+        ]
+      },
+      {
+        "title": "Use smart properties",
+        "content": [
+          "Users withEnrich recordsorSuper Admin permissions can manually enrich smart properties in the CRM.",
+          "To bulk enrich smart properties from an index page:",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• Click the context menu icon of a smart property column, then selectSmart fill.",
+          "• In the dialog box, review the count of records to enrich and the credits available in your account. In theFill options section, select afill option, then selectSmart fill properties.",
+          "To enrich smart properties from an individual record:",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• Click the name of the record that you'd like to enrich.",
+          "• In the left panel, in theAbout this company section, clickActions. Then, selectRun smart properties.",
+          "• In the right panel, select the properties you want to enrich, then clickRun smart properties.",
+          "Learn more about viewing a record's property history."
+        ]
+      }
+    ],
+    "meta_description": "Enrich your CRM: Build custom AI-powered smart properties for company records. Learn: configuration, management, and enrichment of smart properties.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:01:51.623557"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/records/enrich-your-contact-and-company-data",
+    "title": "Enrich your contact and company data",
+    "sections": [
+      {
+        "title": "Manage user permissions",
+        "content": [
+          "To enrich records or edit enrichment settings, the user account will needSuper Adminor Enrich records permissions.",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toUsers & Teams.",
+          "• In the user table, click a user record, then click theAccesstab.",
+          "• UnderPermissions, click Edit permissions.",
+          "• In the left sidebar menu, use the search bar to search for enrichment permissions. Then, click to toggle theEnrich records switch on or off."
+        ]
+      },
+      {
+        "title": "Manage your enrichment settings",
+        "content": [
+          "You can configure Breeze Intelligence enrichment settings for contact and company data, for example, automatic or manual enrichment.",
+          "To configure your enrichment settings:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, in theData Managementsection, clickData Enrichment.",
+          "• In theSettingstab, configure the enrichment settings for your companies or contacts:",
+          "• Continuously enrich existing records:automatically update previously enriched records monthly when new data becomes available.Automatically enrich new records:automatically enrich any newly created records. Records created through channels such as form submissions, integration s, or manual entry. Records will be enriched per the requirements detailed here.Automatically enrich recently engaged contacts and companies: automatically enrich the records your team engages with. Engagements include: one-to-one emails, meeting bookings, and activities that update theLast engagement date property.Pause automatic enrichment at monthly credit limit: prevent enrichment when you have reached your monthly credit limit. This applies to theAutomatically enrich new recordsandAutomatically enrich recently engaged contacts and companies toggles.",
+          "• Continuously enrich existing records:automatically update previously enriched records monthly when new data becomes available.",
+          "• Automatically enrich new records:automatically enrich any newly created records. Records created through channels such as form submissions, integration s, or manual entry. Records will be enriched per the requirements detailed here.",
+          "• Automatically enrich recently engaged contacts and companies: automatically enrich the records your team engages with. Engagements include: one-to-one emails, meeting bookings, and activities that update theLast engagement date property.",
+          "• Pause automatic enrichment at monthly credit limit: prevent enrichment when you have reached your monthly credit limit. This applies to theAutomatically enrich new recordsandAutomatically enrich recently engaged contacts and companies toggles.",
+          "Please note:the pause enrichment setting does not apply to manual enrichment actions or enrichment by the following HubSpot tools:form shortening,imports, and work flows. This means it is possible to exceed your credit limit if enrichment occurs through those methods.",
+          "• In theToolstab, configure the enrichment settings for tools:Forms: allow users to configure form shortening in HubSpot forms.Imports: allow users to enrich contact and company data via imports.Workflow automation s: allow users to configure work flow actions that enrich eligible records.",
+          "• Forms: allow users to configure form shortening in HubSpot forms.",
+          "• Imports: allow users to enrich contact and company data via imports.",
+          "• Workflow automation s: allow users to configure work flow actions that enrich eligible records."
+        ]
+      },
+      {
+        "title": "Enrich individual contact or company records",
+        "content": [
+          "To enrich individual records:",
+          "• Navigate to your contact or company records:In your HubSpot account, navigate toCRM>Contacts.In your HubSpot account, navigate toCRM>Companies.",
+          "• In your HubSpot account, navigate toCRM>Contacts.",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• Click the name of the record that you'd like to enrich.",
+          "• In the left panel, in theAbout this contact section, clickActions. Then, selectEnrich record.",
+          "• In the right panel, any properties available for enrichment will appear, with the property's current value. Select the check boxes next to the properties that you'd like to add to the record.",
+          "• At the bottom, clickEnrich record."
+        ]
+      },
+      {
+        "title": "Enrich multiple contact or company records",
+        "content": [
+          "You can enrich contact or company records in bulk from the respective object's index page or the lists tool.",
+          "To bulk enrich from an index page:",
+          "• Navigate to your contacts or companies:Contacts: In your HubSpot account, navigate toCRM>Contacts.Companies:In your HubSpot account, navigate toCRM>Companies.",
+          "• Contacts: In your HubSpot account, navigate toCRM>Contacts.",
+          "• Companies:In your HubSpot account, navigate toCRM>Companies.",
+          "• Click the check boxes next to the records to enrich.",
+          "• To select all records in a view, select the top left check box. Then, clickSelect all [x] records. You can enroll a maximum of 100 records at a time from an index page.",
+          "• At the top of the table, clickEnrich records.",
+          "• In the dialog box, review the count of records to enrich, and the credits available in your account. At the bottom, clickEnrich records.",
+          "To bulk enrich from a list:",
+          "• In your HubSpot account, navigate toCRM>Lists.",
+          "• Click the name of an existing list, or create a new list.",
+          "• In the upper right, clickActions, then selectEnrich list.",
+          "• In the dialog box, review the count of records to enrich, and the credits available in your account. At the bottom, click AddEnrich record.",
+          "Please note:the credit balance reflects the number of credits in your account. Depending on your enrichment settings, instances where enrichment takes up to two hours, or if other users are in the account using, this number may have changed between actions. Please review theProduct & Services Catalogfor information about credit tiers and possible upgrades associated with your use of the enrichment products.",
+          "To bulk enrich from an import:",
+          "• In your HubSpot account, navigate toData Management>Data Integration.",
+          "• ClickImport a file.",
+          "• ClickStart import.",
+          "• Select your import settings.",
+          "• Configurefield mappings.",
+          "• Enter your import details.",
+          "• Select theEnrich records check box, then in the dialog box, perform the following:Review the count of records to enrich, and the credits available in your account.Toggle theEnrich records switches on.ClickEnrich.",
+          "• Review the count of records to enrich, and the credits available in your account.",
+          "• Toggle theEnrich records switches on.",
+          "• ClickEnrich.",
+          "• ClickFinish import."
+        ]
+      },
+      {
+        "title": "Review a contact or company's enrichment history",
+        "content": [
+          "For a quick view of contacts or companies that have been enriched, filter for theHas been enriched property. If the value isTrue, the record was enriched. You can also use this property in lists or reports.",
+          "To review more specific data, after a contact or company has been enriched, the enrichment will appear on the record's timeline, including the number of properties and the properties enriched.To review a contact or company's enrichment history:",
+          "• Navigate to your contact or company records:In your HubSpot account, navigate toCRM>Contacts.In your HubSpot account, navigate toCRM>Companies.",
+          "• In your HubSpot account, navigate toCRM>Contacts.",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• ClickAdvanced filters to filter for specific records. Learn more about filtering records on an index page.",
+          "• Click the name of a record.",
+          "• At the top, click theActivitiestab.",
+          "• In the top left, clickFilter by drop down menu and select theEnrichmentcheckbox. All previous enrichment activities will appear on the record's activity timeline.",
+          "• In theRecord Enrichedactivity card, review the number of properties and the properties enriched. To review a property's history, click the property."
+        ]
+      },
+      {
+        "title": "Enrichment properties",
+        "content": [
+          "When enriching your contact or company records, you can enrich the following default contact and company properties:",
+          "Please note:for properties with categories (e.g., revenue ranges, types of industries) refer tothis spreadsheet with possible values."
+        ]
+      }
+    ],
+    "meta_description": "Enhance your CRM with enriched contact and company data using Breeze Intelligence credits. Learn to manage permissions, settings, and enrichment options.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:02:03.058027"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/blog/generate-blog-posts-using-ai-assistants",
+    "title": "Generate blog posts using AI",
+    "sections": [
+      {
+        "title": "Content",
+        "content": [
+          "Last updated:April 3, 2025",
+          "You can useBreeze, HubSpot's AI, to generate blog posts optimized for SEO by in putting prompts.",
+          "To use blog generation tools, theGive users access to generative AI tools setting must be turned on. It's also recommended to turn on settings for additional data access so the AI tools can generate blog posts more personalized to your business. Learn more about managing AI settings.",
+          "Please note:Please avoid sharing any sensitive information in your enabled data inputs for AI features, including your prompts. Admins can configure generative AI features in account management settings. For information on how HubSpot AI uses your data to provide trustworthy AI, with you in control of your data, you can refer to ourHubSpot AI Trust FAQs.",
+          "Please note:titles and keywords that have already appeared on your blog will not be listed.",
+          "The author for the blog post will be set automatically according to the following:",
+          "• In your HubSpot account, navigate toContent>Blog.",
+          "• In the top right, clickStart with AI.",
+          "• Select a recommended topic for the blog content you want to generate,or enter your own description in the text field. ClickShow more ideasto generate additional recommended topics.",
+          "• By default, Breeze will consult the default domain for your blog and analyze the domain's associated company and industry based on third party data.",
+          "• If a default domain for your blog hasn't been set, Breeze will consult the company name and domain set in your account default settings.",
+          "• To design the blog post to rank for a specific SEO keyword, enter the keyword in theKeywordfield.",
+          "• Click theCountry of target audience drop down menu and select a country. You will be shown SEO data for visitors from that country.",
+          "• If you have multiple blogs, click theBlogdropdown menuand select ablog. Titles, keywords, and blog post content will be generated in the blog's language. Learn more about working with multi-language blogs.",
+          "• To provide additional information about your blog topic, you can upload up to 10 documents. In theReference files and content section, clickUpload filesto add files from your device orBrowseto add files from the files tool.",
+          "• To specify an industry for your audience, click theIndustrydropdown menu and select an industry.",
+          "• To specify information about your ideal customer:Click to expand theCustomizesection.Click theIdeal Customer Profile (ICP)drop down menu and select anICP, or click Create ICPto create a new profile in yourAI settings.",
+          "• Click to expand theCustomizesection.",
+          "• Click theIdeal Customer Profile (ICP)drop down menu and select anICP, or click Create ICPto create a new profile in yourAI settings.",
+          "• Click to expand theCustomizesection.",
+          "• Click theIdeal Customer Profile (ICP)drop down menu and select anICP, or click Create ICPto create a new profile in yourAI settings.",
+          "• In the bottom right, clickSelect title.",
+          "• Review the list of titles and SEO keywords based on your prompt, along with the following metrics:MSV:Monthly Search Volume, the number of times per month users searched for this term on Google.Difficulty to rank: the difficulty to rank organically on search engine results pages for that keyword. A higher number indicates greater difficulty ranking well in search results.Keyword intent: the general goal of the person performing the search. The following keyword intents may appear:Navigational:find a specific page.Informational:learn more about a topic.Commercial:research products before making a purchase.Transactional: complete a specific action, usually a purchase.",
+          "• MSV:Monthly Search Volume, the number of times per month users searched for this term on Google.",
+          "• Difficulty to rank: the difficulty to rank organically on search engine results pages for that keyword. A higher number indicates greater difficulty ranking well in search results.",
+          "• Keyword intent: the general goal of the person performing the search. The following keyword intents may appear:Navigational:find a specific page.Informational:learn more about a topic.Commercial:research products before making a purchase.Transactional: complete a specific action, usually a purchase.",
+          "• Navigational:find a specific page.",
+          "• Informational:learn more about a topic.",
+          "• Commercial:research products before making a purchase.",
+          "• Transactional: complete a specific action, usually a purchase.",
+          "• MSV:Monthly Search Volume, the number of times per month users searched for this term on Google.",
+          "• Difficulty to rank: the difficulty to rank organically on search engine results pages for that keyword. A higher number indicates greater difficulty ranking well in search results.",
+          "• Keyword intent: the general goal of the person performing the search. The following keyword intents may appear:Navigational:find a specific page.Informational:learn more about a topic.Commercial:research products before making a purchase.Transactional: complete a specific action, usually a purchase.",
+          "• Navigational:find a specific page.",
+          "• Informational:learn more about a topic.",
+          "• Commercial:research products before making a purchase.",
+          "• Transactional: complete a specific action, usually a purchase.",
+          "• Navigational:find a specific page.",
+          "• Informational:learn more about a topic.",
+          "• Commercial:research products before making a purchase.",
+          "• Transactional: complete a specific action, usually a purchase.",
+          "• To edit a title, click the title, then enter a new version of the title.",
+          "• To generate additional options, clickShow more titles.",
+          "• Select atitle, then clickReview outline.",
+          "• In theBlog post description field, edit the description of your post. This description will be used to generate the post and will be set as the post's meta description.",
+          "• By default, a featured image will be generated for the blog post. Edit the description, or clear theInclude an AI-generated image with this post check box to skip generating an image.",
+          "• In theParagraph headers section, you can manage the headings for the post:To generate a new heading, hover over an existing heading and click the refresh refresh icon.",
+          "• To generate a new heading, hover over an existing heading and click the refresh refresh icon.",
+          "• To generate a new heading, hover over an existing heading and click the refresh refresh icon.",
+          "• To reorder headings, click a heading, then drag it into the desired position.To add more specific information to a paragraph, click Add talking point under a heading, then enter a talking point. You can add up to five talking points for each heading.To delete a heading or talking point, hover over it, then click theX.",
+          "• To reorder headings, click a heading, then drag it into the desired position.",
+          "• To add more specific information to a paragraph, click Add talking point under a heading, then enter a talking point. You can add up to five talking points for each heading.",
+          "• To delete a heading or talking point, hover over it, then click theX.",
+          "• To reorder headings, click a heading, then drag it into the desired position.",
+          "• To add more specific information to a paragraph, click Add talking point under a heading, then enter a talking point. You can add up to five talking points for each heading.",
+          "• To delete a heading or talking point, hover over it, then click theX.",
+          "• In the bottom right, clickGenerate blog post. If you have a brand voice set up, the post will be generated using your brand voice.",
+          "• The author for the blog post will be set automatically according to the following:If there are no authors in your account, the current user will be created as the author of the post.If there is only one author in your account, that author will be set as the author of the post.If there is an author in the account whose email matches that of the current user, that author will be set as the author of the post.Otherwise, the author field will be left blank.",
+          "• If there are no authors in your account, the current user will be created as the author of the post.",
+          "• If there is only one author in your account, that author will be set as the author of the post.",
+          "• If there is an author in the account whose email matches that of the current user, that author will be set as the author of the post.",
+          "• Otherwise, the author field will be left blank.",
+          "• In the content editor, edit the blog post for voice, content, and accuracy.",
+          "• In the top right, clickPublishto take the post live.",
+          "• If there are no authors in your account, the current user will be created as the author of the post.",
+          "• If there is only one author in your account, that author will be set as the author of the post.",
+          "• If there is an author in the account whose email matches that of the current user, that author will be set as the author of the post.",
+          "• Otherwise, the author field will be left blank."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about generating blog posts based on prompts using AI tools. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:02:15.462150"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/campaigns/generate-campaign-insights-using-ai",
+    "title": "Generate campaign insights using AI",
+    "sections": [
+      {
+        "title": "Review your AI-generated campaign summary",
+        "content": [
+          "From the campaign details page, review an AI-generated campaign summary to get an overview of your campaign's performance.",
+          "• In your HubSpot account, navigate toMarketing>Campaigns.",
+          "• Click the campaign you want to view insights for. In theCampaign summary section, you can review an AI-generated summary of the campaign.",
+          "• To review a summary of all activity in the campaign, clickSummarize activity feed (BETA). The summary will appear in the copilot panel.",
+          "• To review a more detailed summary, clickView in-depth summary.In the copilot panel, you can review an in-depth summary of the campaign.Click to expand theCampaign overvieworKey metrics sections for more information.",
+          "• In the copilot panel, you can review an in-depth summary of the campaign.",
+          "• Click to expand theCampaign overvieworKey metrics sections for more information.",
+          "• To ask additional questions about the campaign, clickAsk a question. In the Copilot panel, enter your question and click thesend icon.",
+          "• To copy the summary, click the clipboard icon.",
+          "• To provide feedback about a summary or Copilot response:If an answer was what you expected, click the thumbs up icon.If an answer wasn’t what you expected or the thumbs down icon",
+          "• If an answer was what you expected, click the thumbs up icon.",
+          "• If an answer wasn’t what you expected or the thumbs down icon",
+          "• To close the summary on your performance page, clickClose."
+        ]
+      },
+      {
+        "title": "Summarize your campaign using Copilot",
+        "content": [
+          "In addition to the automatically generated summary, you can also manually generate the same campaign summary using Copilot.",
+          "• In your HubSpot account, navigate toMarketing>Campaigns.",
+          "• Click the campaign you want to view insights for.",
+          "• In the top right, clickActionsand select summarize. In the Copilot panel, you can review an in-depth summary of the campaign.",
+          "• Click to expand theCampaign overvieworKey metrics sections for more information.",
+          "• To copy the summary, click the clipboard icon.",
+          "• To provide feedback about a summary or Copilot response:If an answer was what you expected, click the thumbs up icon.If an answer wasn’t what you expected or the thumbs down icon",
+          "• If an answer was what you expected, click the thumbs up icon.",
+          "• If an answer wasn’t what you expected or the thumbs down icon",
+          "• For more information about a campaign, enter a prompt or question and click thesend icon."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use the campaign analytics tool to measure the effectiveness of the marketing campaigns you've created in HubSpot.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:02:28.529253"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/files/generate-images-using-ai",
+    "title": "Generate images using AI",
+    "sections": [
+      {
+        "title": "Edit AI settings",
+        "content": [
+          "Before generating images, you will need to grant access in your AI settings:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, in theAccount management section, navigate toAI.",
+          "• In theAccesstab of your AI settings, toggle theGive users access to generative AI tools and features switch on.",
+          "• To save the generated images to the files tool, you will need to toggle theFiles data switch on. Learn more about managing your AI settings."
+        ]
+      },
+      {
+        "title": "Generate images in your content",
+        "content": [
+          "You can generate images using AI for blog posts, website and landing pages, emails, and social posts:",
+          "• In your HubSpot account,navigate to the asset that you want to add an image to.",
+          "• Add an image to your content.",
+          "• In the right panel, at the bottom, clickGenerate with AI.",
+          "• In theDescribe your image field, enter the prompt for the image.To view an example prompt, clickTry an example. An example prompt should automatically appear in theDescribe your image field.To improve your prompt text, clickEnhance prompt.",
+          "• To view an example prompt, clickTry an example. An example prompt should automatically appear in theDescribe your image field.",
+          "• To improve your prompt text, clickEnhance prompt.",
+          "• To automatically generate a prompt based on an existing image, click the image iconin the top right. Then, use thefile picker to select an existing image from your device.",
+          "• To automatically generate a prompt based on an existing image, click the image iconin the top right. Then, use thefile picker to select an existing image from your device.",
+          "• Click theStyledropdown menu and select animage style. This will be set toStyle decided by AIby default.",
+          "• Click theSizedropdown menu and select the dimensions for your image.",
+          "• After setting up your prompt, at the bottom, clickGenerate. In theResultssection, review your AI-generated images.",
+          "• To use an image directly, hover over the image and clickInsert.",
+          "• To save your images to the files tool, clickSelect. Then, select the check boxes next to the images that you'd like to save. At the bottom, clickSave to files.",
+          "• To review the full size image, hover over the image and clickExpand.To crop the image, in the bottom left, clickCrop.To edit the image with Adobe express, in the bottom left, click Edit with Adobe express. To learn more about the basics of using Adobe Express, check out theirLearn Adobe Expressguide.To save an image to the files tool, in the bottom right, clickSave to files.To use an image, in the bottom right, clickInsert.",
+          "• To crop the image, in the bottom left, clickCrop.",
+          "• To edit the image with Adobe express, in the bottom left, click Edit with Adobe express. To learn more about the basics of using Adobe Express, check out theirLearn Adobe Expressguide.",
+          "• To save an image to the files tool, in the bottom right, clickSave to files.",
+          "• To use an image, in the bottom right, clickInsert."
+        ]
+      },
+      {
+        "title": "Explore and use AI-generated images",
+        "content": [
+          "• In your HubSpot account,navigate to the asset that you want to add an image to.",
+          "• Add an image to your content.",
+          "• In the right panel, at the bottom, clickGenerate with AI.",
+          "• At the top, click theExploretab.",
+          "• To use a sample image directly, hover over the image and clickInsert.",
+          "• To use a prompt from a sample image, hover over the image and clickCopy prompt.",
+          "• To review the full-size image, hover over the image and click expand.To crop the image, in the bottom left, clickCrop.To edit the image with Adobe express, in the bottom left, click Edit with Adobe express. To learn more about the basics of using Adobe Express, check out theirLearn Adobe Expressguide.To save an image to the files tool, in the bottom right, clickSave to files.To use an image, in the bottom right, clickInsert.",
+          "• To crop the image, in the bottom left, clickCrop.",
+          "• To edit the image with Adobe express, in the bottom left, click Edit with Adobe express. To learn more about the basics of using Adobe Express, check out theirLearn Adobe Expressguide.",
+          "• To save an image to the files tool, in the bottom right, clickSave to files.",
+          "• To use an image, in the bottom right, clickInsert."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about using Breeze AI to generate images.  ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:02:41.338205"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/blog/generate-images-using-ai-assistants",
+    "title": "Generate images using AI",
+    "sections": [
+      {
+        "title": "Edit AI settings",
+        "content": [
+          "Before generating images, you will need to grant access in your AI settings:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, in theAccount management section, navigate toAI.",
+          "• In theAccesstab of your AI settings, toggle theGive users access to generative AI tools and features switch on.",
+          "• To save the generated images to the files tool, you will need to toggle theFiles data switch on. Learn more about managing your AI settings."
+        ]
+      },
+      {
+        "title": "Generate images in your content",
+        "content": [
+          "You can generate images using AI for blog posts, website and landing pages, emails, and social posts:",
+          "• In your HubSpot account,navigate to the asset that you want to add an image to.",
+          "• Add an image to your content.",
+          "• In the right panel, at the bottom, clickGenerate with AI.",
+          "• In theDescribe your image field, enter the prompt for the image.To view an example prompt, clickTry an example. An example prompt should automatically appear in theDescribe your image field.To improve your prompt text, clickEnhance prompt.",
+          "• To view an example prompt, clickTry an example. An example prompt should automatically appear in theDescribe your image field.",
+          "• To improve your prompt text, clickEnhance prompt.",
+          "• To automatically generate a prompt based on an existing image, click the image iconin the top right. Then, use thefile picker to select an existing image from your device.",
+          "• To automatically generate a prompt based on an existing image, click the image iconin the top right. Then, use thefile picker to select an existing image from your device.",
+          "• Click theStyledropdown menu and select animage style. This will be set toStyle decided by AIby default.",
+          "• Click theSizedropdown menu and select the dimensions for your image.",
+          "• After setting up your prompt, at the bottom, clickGenerate. In theResultssection, review your AI-generated images.",
+          "• To use an image directly, hover over the image and clickInsert.",
+          "• To save your images to the files tool, clickSelect. Then, select the check boxes next to the images that you'd like to save. At the bottom, clickSave to files.",
+          "• To review the full size image, hover over the image and clickExpand.To crop the image, in the bottom left, clickCrop.To edit the image with Adobe express, in the bottom left, click Edit with Adobe express. To learn more about the basics of using Adobe Express, check out theirLearn Adobe Expressguide.To save an image to the files tool, in the bottom right, clickSave to files.To use an image, in the bottom right, clickInsert.",
+          "• To crop the image, in the bottom left, clickCrop.",
+          "• To edit the image with Adobe express, in the bottom left, click Edit with Adobe express. To learn more about the basics of using Adobe Express, check out theirLearn Adobe Expressguide.",
+          "• To save an image to the files tool, in the bottom right, clickSave to files.",
+          "• To use an image, in the bottom right, clickInsert."
+        ]
+      },
+      {
+        "title": "Explore and use AI-generated images",
+        "content": [
+          "• In your HubSpot account,navigate to the asset that you want to add an image to.",
+          "• Add an image to your content.",
+          "• In the right panel, at the bottom, clickGenerate with AI.",
+          "• At the top, click theExploretab.",
+          "• To use a sample image directly, hover over the image and clickInsert.",
+          "• To use a prompt from a sample image, hover over the image and clickCopy prompt.",
+          "• To review the full-size image, hover over the image and click expand.To crop the image, in the bottom left, clickCrop.To edit the image with Adobe express, in the bottom left, click Edit with Adobe express. To learn more about the basics of using Adobe Express, check out theirLearn Adobe Expressguide.To save an image to the files tool, in the bottom right, clickSave to files.To use an image, in the bottom right, clickInsert.",
+          "• To crop the image, in the bottom left, clickCrop.",
+          "• To edit the image with Adobe express, in the bottom left, click Edit with Adobe express. To learn more about the basics of using Adobe Express, check out theirLearn Adobe Expressguide.",
+          "• To save an image to the files tool, in the bottom right, clickSave to files.",
+          "• To use an image, in the bottom right, clickInsert."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about using Breeze AI to generate images.  ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:02:54.861205"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/marketing-email/generate-preview-text-for-marketing-emails-using-hubspot-ai",
+    "title": "Generate preview text for marketing emails using HubSpot AI",
+    "sections": [
+      {
+        "title": "Understand limitations and considerations",
+        "content": [
+          "• After you generate a pair of preview text suggestions, you can only generate new suggestions up to five more times for a single email.",
+          "• The generated preview text will be in the language you set on theSetuptab in the email editor."
+        ]
+      },
+      {
+        "title": "Understand AI-generated content best practices",
+        "content": [
+          "• Proofread and edit your AI-generated content before publishing it.",
+          "• Edit AI-generated content to maintain your brand's voice and style.",
+          "• Balance the use of AI-generated content with content written by a human.",
+          "• While HubSpot has security measures in place, content assistant may occasionally generate incorrect, biased, offensive, or misleading information. Verify the accuracy of the output's content, especially any statistics or facts.",
+          "• The large language model that powers content assistant tends to produce inconsistent results in non-English languages. HubSpot is working on better supporting these languages in the coming months. For now, use extra care in checking non-English content for accuracy and clarity."
+        ]
+      },
+      {
+        "title": "Manage preview text assistant setting for all users",
+        "content": [
+          "By default, the preview text assistant will be available to all users in your account. You can turn this setting off in your account settings:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, in theAccount Managementsection, navigate toAI.",
+          "• In theAccesstab of your AI settings, click to toggle theGive users access to generative AI tools and features switch on."
+        ]
+      },
+      {
+        "title": "Generate preview text using HubSpot AI",
+        "content": [
+          "To generate a preview text for your marketing email:",
+          "• In your HubSpot account, navigate toMarketing>Email.",
+          "• Click the name of a drafted marketing email.",
+          "• In the email editor, click theInboxtab.",
+          "• In theSubject line field, enter a subject linefor your email. This will be used along with the content of the email to generate the preview text.",
+          "• Draft the content of your email.",
+          "• In thePreview text field, clickGenerateto generate two suggestions.",
+          "• In the dialog box, clickInsertnext to a suggestion to add it as your preview text.",
+          "• To see more suggestions like an existing suggestion, hover over the suggestion and clickMore like this.",
+          "• To generate new suggestions, clickGenerate new ideas."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to generate preview text ideas for your marketing emails using HubSpot AI (BETA).",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:03:07.022993"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/generate-sales-email-templates-with-ai-assistant",
+    "title": "Generate sales email templates with AI assistant",
+    "sections": [
+      {
+        "title": "Understand AI-generated content best practices",
+        "content": [
+          "• Proofread and edit your AI-generated content before publishing it.",
+          "• Edit AI-generated content to maintain your brand's voice and style.",
+          "• Balance the use of AI-generated content with content written by a human.",
+          "• While HubSpot has security measures in place, AI assistants may occasionally generate incorrect, biased, offensive, or misleading information. Verify the accuracy of the output's content, especially any statistics or facts.",
+          "• The large language model that powers AI assistants tends to produce inconsistent results in non-English languages. HubSpot is working on better supporting these languages in the coming months. For now, use extra care in checking non-English content for accuracy and clarity."
+        ]
+      },
+      {
+        "title": "Edit settings for AI assistants",
+        "content": [
+          "To generate sales email templates using AI, you must turn on your AI settings:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, in theAccount management section, navigate toAI.",
+          "• In theAccesstab of your AI settings, click to toggle theGive users access to generative AI tools and features switch on. Learn more about managing yourAI settings."
+        ]
+      },
+      {
+        "title": "Generate new sales templates using AI assistant",
+        "content": [
+          "To create new sales templates using HubSpot's AI assistant:",
+          "• In your HubSpot account, navigate toCRM>Templates.",
+          "• In the top right, clickNew template, then selectFrom scratch.",
+          "• Enter a name and subject for your template.",
+          "• To make the template private so only you can view and use the template, click theShared with everyone drop down menu and selectPrivate. You can also change who the template is shared withon the templates dashboard.",
+          "• In the bottom right, clickGenerate template with AI.",
+          "• In the dialog box, click theEmail type drop down menu, then select an email type based on your preferred tone and intent.",
+          "• In theWhat are you selling?field, enter a description of your product or service.",
+          "• In theWho are you selling to?field, enter a description of your customer.",
+          "• In the next field, enter a description that summarizes the content you want to include in this email.",
+          "• In theSelect the tone of your email section, select the check box next to each tone you want to use in your email.",
+          "• ClickGenerate."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to generate sales email templates with AI assistant (BETA).",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:03:19.491117"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/marketing-email/generate-subject-lines-for-marketing-emails-with-hubspot-ai",
+    "title": "Generate subject lines for marketing emails using HubSpot AI",
+    "sections": [
+      {
+        "title": "Understand limitations and considerations",
+        "content": [
+          "• After you generate a pair of subject line suggestions, you can only generate new suggestions up to five more times for a single email.",
+          "• The generated subject lines will be in the language you set on theSetuptab in the email editor."
+        ]
+      },
+      {
+        "title": "Understand AI-generated content best practices",
+        "content": [
+          "• Proofread and edit your AI-generated content before publishing it.",
+          "• Edit AI-generated content to maintain your brand's voice and style.",
+          "• Balance the use of AI-generated content with content written by a human.",
+          "• While HubSpot has security measures in place, content assistant may occasionally generate incorrect, biased, offensive, or misleading information. Verify the accuracy of the output's content, especially any statistics or facts.",
+          "• The large language model that powers content assistant tends to produce inconsistent results in non-English languages. HubSpot is working on better supporting these languages in the coming months. For now, use extra care in checking non-English content for accuracy and clarity."
+        ]
+      },
+      {
+        "title": "Manage subject line assistant setting for all users",
+        "content": [
+          "By default, the subject line assistant will be available to all users in your account. You can turn this setting off in your account settings:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, in theAccount Managementsection, navigate toAI.",
+          "• In theAccesstab of your AI settings, click to toggle theGive users access to generative AI tools and features switch on."
+        ]
+      },
+      {
+        "title": "Generate subject lines using HubSpot AI",
+        "content": [
+          "To generate a subject line for your marketing email:",
+          "• In your HubSpot account, navigate toMarketing>Email.",
+          "• Click the name of a drafted marketing email.",
+          "• In the email editor, click theInboxtab.",
+          "• Finish drafting the content of the email.",
+          "• In theSubject line section, clickGenerate.",
+          "• In the dialog box, clickInsertnext to a suggestion to add it as your subject line.",
+          "• To see more suggestions like an existing suggestion, hover over the suggestion and clickMore like this.",
+          "• To generate new suggestions, clickGenerate new ideas.",
+          "You can also generate subject lines for your marketing emails using the HubSpot mobile app. Learn more about how to design and edit emails in the mobile app."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to generate subject lines for marketing emails using HubSpot AI.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:03:31.445429"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/ai-tools/get-started-using-breeze-intelligence",
+    "title": "Get started with Breeze Intelligence enrichment",
+    "sections": [
+      {
+        "title": "Enrichment options",
+        "content": [
+          "To get started using Breeze Intelligence, you can configure your settings to choose how records are enriched. The settings can be configured differently for contacts or companies and can all be turned on at the same time.",
+          "• Automatic enrichment: new records are automatically enriched.",
+          "• Continuous enrichment: existing records are updated monthly as new data becomes available. With this option, your data is automatically refreshed without using credits.",
+          "For example, you're aSuper Adminin an account getting started with Breeze Intelligence. You want to start enriching records through the CRM and some connected apps. You can toggle on automatic and continuous enrichment. This setup ensures newly created records are enriched and enriched monthly when new data becomes available.Learn more about turning on enrichment settings and manual enrichment."
+        ]
+      },
+      {
+        "title": "Enrich records",
+        "content": [
+          "Once your enrichment settings are configured,Super Adminsor users withEnrich records permissions can enrich records in the ways listed below. To view the contact and company data that can be enriched, refer tothis list of properties.",
+          "• Individual record enrichment: enrich an individual contact or company while viewing a record. When enriching a single record, you can choose the properties you'd like to enrich. Learn how to enrich individual records.",
+          "• Bulk enrichment: enrich multiple contacts and companies from an object index page or an import. When enriching in bulk, all eligible properties will be enriched for the selected records. Learn how to enrich multiple records.",
+          "• Intelligence tab: enrich an individual company or contact record from theIntelligencetab. When enriching on theIntelligencetab, you can choose which properties to enrich, but you can also access website visitor activity and company qualification information. Learn how touse the Intelligence tab.",
+          "Please note: prior to enriching records, it's recommended totest record eligibility for enrichment."
+        ]
+      },
+      {
+        "title": "Use enriched data in HubSpot tools",
+        "content": [
+          "The following are examples of how you can use enriched data in your HubSpot account:",
+          "• Evaluate buyer intent: the buyer intent tool, powered by Breeze Intelligence,helps you gain insight into the companies visiting your website so you can identify which companies to focus on.",
+          "• Shorten forms: with form shortening, when a visitor fills out a form, HubSpot checks the enrichment dataset for existing data and only displays the fields that can’t be enriched.",
+          "• Improvelead scoring: prioritize high-potential prospects with complete and accurate profiles.",
+          "• Build targeted marketing campaigns: use enriched fields likeJob title,Industry, andCompany sizeto segment your audience effectively.",
+          "• Personalize customer interactions: use enriched data to more reliably populate personalization tokens in emails, messages, pages, etc.",
+          "• Refineworkflows: use enriched data to trigger work flow enrollment."
+        ]
+      },
+      {
+        "title": "Enrichment credits",
+        "content": [
+          "Breeze Intelligence uses a credit-based billing system for enrichment. When getting started with Breeze Intelligence, it's recommended to start with the tier that matches your typical usage (i.e. the number of contacts and companies you create each month) and add credits as your needs grow.",
+          "Refer tothis article for more information about HubSpot Credits and billing."
+        ]
+      },
+      {
+        "title": "Legal compliance",
+        "content": [
+          "To learn more about how Breeze Intelligence complies with global data protection laws:",
+          "• Navigate to the HubSpot Trust Center.",
+          "• Click Data Privacy FAQ.",
+          "• ClickviewViewordownloadDownload.",
+          "• Navigate to the HubSpot’s Enrichment Productssection.",
+          "Please note:while these features live in HubSpot, your own legal team is the best resource to give you compliance advice tailored to your specific situation."
+        ]
+      },
+      {
+        "title": "Frequently asked questions",
+        "content": [
+          "Below, review common questions and answers related to Breeze Intelligence."
+        ]
+      },
+      {
+        "title": "How does HubSpot source data for the Breeze Intelligence commercial dataset?",
+        "content": [
+          "Breeze Intelligence combines data from public sources, third-party vendors, and from across the Internet to create the most comprehensive, enriched profile for contacts and companies in your account."
+        ]
+      },
+      {
+        "title": "Does HubSpot use AI to enrich the data?",
+        "content": [
+          "HubSpot’s large language models and AI extract, normalize, and categorize data we collect to create up-to-date company and buyer profiles. Then, humans verify the accuracy of the AI models and improve them over time. For more information about HubSpot AI models and how we train models, see theAI Trust FAQs."
+        ]
+      },
+      {
+        "title": "What data does Hubspot collect and save from accounts that use Breeze Intelligence?",
+        "content": [
+          "HubSpot collects and saves different data types from accounts for buyer intent,data enrichment, andform shortening. HubSpot collects and saves the following data points:",
+          "• Buyer Intent:Company domain, online identifiers (including VIDs and IP addresses), timestamp of the website visit, and URL path for the visit. Seeherefor more information about the HubSpot tracking code and the data HubSpot collects.",
+          "• Contact Enrichment:business email addresses you've submitted to HubSpot for enrichment.",
+          "• Company Enrichment:company domain names you've submitted to HubSpot for enrichment.",
+          "• Form Shortening:HubSpot doesn't collect or save data from your use of form shortening."
+        ]
+      },
+      {
+        "title": "How will HubSpot use data we collect from accounts via Breeze Intelligence?",
+        "content": [
+          "HubSpot will use the data points listed above to both provide enrichment product features and improve products and services, including enhancing the Breeze Intelligence commercial dataset. HubSpot may use enrichment data as confirming signals to verify information in the Breeze Intelligence commercial dataset. Learn more about theProduct Specific Termsthat apply to Breeze Intelligence."
+        ]
+      },
+      {
+        "title": "How does Breeze Intelligence verify the quality and accuracy of its data?",
+        "content": [
+          "Breeze Intelligence dynamically weighs and scores its sources to choose the most reliable data for each property.",
+          "When a company or contact record is created, data undergoes a series of checks to verify accuracy and freshness regularly. A human quality assurance team of specialists will also review the data for consistency and accuracy."
+        ]
+      },
+      {
+        "title": "Will my data be overwritten?",
+        "content": [
+          "No, existing data is preserved unless you choose to overwrite it during manual enrichment."
+        ]
+      },
+      {
+        "title": "Are there any restrictions or limitations on what I can or can't do with enriched data?",
+        "content": [
+          "When using enriched data, you must comply with HubSpot’sTerms of Service, which include obligations to comply with all laws and regulations that apply to your use of the enriched data. Such obligations include providing notices and opt-out mechanisms and collecting consents and permissions to collect, use, and share with HubSpot personal data."
+        ]
+      },
+      {
+        "title": "What happens to my CRM records if a contact requests removal from the Breeze Intelligence commercial dataset?",
+        "content": [
+          "If a contact in your CRM reached out to HubSpot and requested that HubSpot delete their data from the commercial dataset, that CRM contact will have a property label enrichment opt out.Super admins, orusers assigned to handle data subject requests, will also receive a notification. Learn how to manage data requests.",
+          "Users can keep enriched data if they’ve established their own separate, independent legal basis for keeping such data (e.g., you received data about the contact during your direct interactions with them). Otherwise, such information should be deleted from the CRM."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about Breeze Intelligence and find answers to the most commonly asked questions about Breeze Intelligence tools.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:03:43.245622"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/customer-agent/manage-your-customer-agent",
+    "title": "Manage your customer agent",
+    "sections": [
+      {
+        "title": "Edit content sources",
+        "content": [
+          "You can add, edit or remove the content sources your customer agent uses to answer questions."
+        ]
+      },
+      {
+        "title": "Add content sources",
+        "content": [
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to the Content tab.",
+          "• To add a content source, click Add content in the top right. Then, select an option:To sync HubSpot content or import public URLs, selectHubSpot content & links.Click theSync HubSpot content drop down menu and select HubSpot content. You can sync knowledge base articles,website pages,landing pages, and blogs. Then, click Add.",
+          "• To sync HubSpot content or import public URLs, selectHubSpot content & links.Click theSync HubSpot content drop down menu and select HubSpot content. You can sync knowledge base articles,website pages,landing pages, and blogs. Then, click Add.",
+          "• Click theSync HubSpot content drop down menu and select HubSpot content. You can sync knowledge base articles,website pages,landing pages, and blogs. Then, click Add.",
+          "• In theImport public URLsfield, enter apublic URL. Then, click Add.To sync all associated pages on a domain, select theImport related URLs check box. Up to 1,000 URLs within the domain will be automatically crawled and synced.",
+          "• In theImport public URLsfield, enter apublic URL. Then, click Add.To sync all associated pages on a domain, select theImport related URLs check box. Up to 1,000 URLs within the domain will be automatically crawled and synced.",
+          "• In theImport public URLsfield, enter apublic URL. Then, click Add.",
+          "• To sync all associated pages on a domain, select theImport related URLs check box. Up to 1,000 URLs within the domain will be automatically crawled and synced.",
+          "• To use an existing file or upload a file, selectFiles.",
+          "• In the right panel, search for and select an existing file. Then, clickInsert files.To upload a new file, clickUpload.",
+          "• In the right panel, search for and select an existing file. Then, clickInsert files.",
+          "• To upload a new file, clickUpload.",
+          "• To create a short answer, selectShort answers. In the right panel, use the text boxes to edit the question or answer. Then, click Create."
+        ]
+      },
+      {
+        "title": "Edit short answers",
+        "content": [
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to the Content tab.",
+          "• In the left sidebar, clickShort answer.",
+          "• Click the name of the answer you want to edit.",
+          "• In the right panel, use the text boxes to edit the question or answer.",
+          "• Once you're done, clickSave.",
+          "Please note:the customer agent will be automatically re-synced if any updates are made to synced knowledge base articles. Other content sources are automatically re-synced on a weekly basis."
+        ]
+      },
+      {
+        "title": "Remove content sources",
+        "content": [
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to the Content tab.",
+          "• In the left sidebar, select asource(E.g.,Knowledge BaseorWebsite)",
+          "• In the table view, select the check box next to the source you want to remove, then clickRemove as source.",
+          "• To prevent the customer agent from citing the content, toggle the citations switch off. If you're using private content, citations will be automatically toggled off."
+        ]
+      },
+      {
+        "title": "Manage the channels the customer agent is assigned to",
+        "content": [
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to theAssignmenttab.",
+          "• To remove the agent from the channel, hover over the channel and clickUnassign agent.",
+          "• To edit the channel's routing rules, hover over the channel and click Edit routing.On theManage Handoffpage, you can choose to keep your agent assigned or transfer to a human agent.Handoff to human agent:if your customer agent can’t answer a question, it will ask the visitor to rephrase or transfer to an available human agent. Learn more about managing user availability.Click theIf the AI can’t answer, assign to drop down to select users or teams:No one:the conversation will go to theUnassignedview in the in box or help desk.Specific users and teams:choose who the conversations should route to.",
+          "• On theManage Handoffpage, you can choose to keep your agent assigned or transfer to a human agent.Handoff to human agent:if your customer agent can’t answer a question, it will ask the visitor to rephrase or transfer to an available human agent. Learn more about managing user availability.Click theIf the AI can’t answer, assign to drop down to select users or teams:No one:the conversation will go to theUnassignedview in the in box or help desk.Specific users and teams:choose who the conversations should route to.",
+          "• Handoff to human agent:if your customer agent can’t answer a question, it will ask the visitor to rephrase or transfer to an available human agent. Learn more about managing user availability.",
+          "• Click theIf the AI can’t answer, assign to drop down to select users or teams:No one:the conversation will go to theUnassignedview in the in box or help desk.Specific users and teams:choose who the conversations should route to.",
+          "• No one:the conversation will go to theUnassignedview in the in box or help desk.",
+          "• Specific users and teams:choose who the conversations should route to.",
+          "Please note:only users withassignedSales HuborService Hubpaid seats can be included in your routing rules. Learn more about automatic routing requirements.",
+          "• By default, the chat avatar will update to the newly assigned user. To keep the current avatar, uncheckUpdate chat heading avatar.",
+          "• By default, the chat avatar will update to the newly assigned user. To keep the current avatar, uncheckUpdate chat heading avatar.",
+          "• By default, the chat avatar will update to the newly assigned user. To keep the current avatar, uncheckUpdate chat heading avatar."
+        ]
+      },
+      {
+        "title": "",
+        "content": [
+          "• Stay assigned:if your customer agent can’t answer a question, it sends theHand-off unavailable message and stays assigned. Learn how toedit your hand-off messages.",
+          "• Stay assigned:if your customer agent can’t answer a question, it sends theHand-off unavailable message and stays assigned. Learn how toedit your hand-off messages.",
+          "• ClickSave.",
+          "• To assign your customer agent to a channel, clickAssignin the top right. Learn more about"
+        ]
+      },
+      {
+        "title": "Pause customer agent assignment",
+        "content": [
+          "The customer agent usesHubSpot Credits. If your credits run out, the agent will temporarily stop being assigned to new conversations across any connected channels. Once you assign more credits, the agent will automatically resume handling conversations.",
+          "You can also manually pause the customer agent. This can be useful when updating or reviewing content sources, or making changes to the agent's configuration.",
+          "To manually pause customer agent assignment:",
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to theAssignmenttab.",
+          "• ClickPause assignment.",
+          "• In the dialog box, clickPause assignment.",
+          "Once paused, the customer agent will continue to handle existing threads until the conversation is resolved, but won't be assigned to any new threads. New conversations will be assigned based on the rules you've configured on theHandoffpage.",
+          "Please note:once customer agent assignment is paused, visitors will no longer seePowered by AIwithin the header of the live chat.",
+          "To manually resume customer agent assignment:",
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Click theAssignmenttab.",
+          "• Navigate to the banner at the top of the page and clickResume assignment.",
+          "• In the dialog box, clickResume assignment.",
+          "Configure your customer agent's settings",
+          "On theConfigurationtab, you can edit your customer agent's profile and customize hand-off messages."
+        ]
+      },
+      {
+        "title": "Edit your customer agent’s profile",
+        "content": [
+          "To edit your customer agent profile:",
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to theConfigurationtab.",
+          "• In theAgentNamefield, enter a name for your customer agent.",
+          "• Click theRoledropdown menu and choose from the following options:Customer Support, Marketing Specialist, orSales Representative.",
+          "• Click thePersonalitydropdown menu and assign your customer agent a set of traits and behavior. You can choose from the following options:Friendly,Professional,Casual,Empathetic, orWitty.",
+          "The customer agent will detect the customer's browser language and respond in that language. Learn more aboutHubSpot's language offerings."
+        ]
+      },
+      {
+        "title": "Customize hand-off messages",
+        "content": [
+          "You can customize the messages visitors see when they're transferred to your team, or if your team is unavailable.",
+          "Please note:the customer agent hand-off messages are sent based on user working hours and availability. Learn more about managing user working hours and availability.",
+          "To edit your customer agent's hand-off messages:",
+          "• In your HubSpot account, navigate toService>Customer Agent.",
+          "• Navigate to theConfigurationtab.",
+          "• In the left sidebar menu, clickHand-off.",
+          "• In theAvailability Messagingsection, use the text boxes to enter a message to display when your team is available, away, at max capacity, or outside of working hours.",
+          "• In theTriggerssection, click Add trigger. Use the text box to enter a word or phrase that will trigger a hand-off. For example,cancellation or refund."
+        ]
+      },
+      {
+        "title": "Analyze your customer agent's performance",
+        "content": [
+          "On thePerformancetab, learn how to analyze how your customer agent is performing and identify and address any knowledge gaps. Learn more about analyzing your customer agent."
+        ]
+      }
+    ],
+    "meta_description": "Manage and edit your customer agent's content, channels, profile, and hand-off messages.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:03:56.335253"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/blog/re purpose-content-using-ai-with-content-remix",
+    "title": "Repurpose content using AI with content remix",
+    "sections": [
+      {
+        "title": "Before you get started",
+        "content": [
+          "Before you begin working with this feature, make sure to fully understand what steps should be taken ahead of time, as well as the limitations of the feature and potential consequences of using it."
+        ]
+      },
+      {
+        "title": "Understand requirements",
+        "content": [
+          "• To use content remix, you will need to toggle theGive users access to generative AI tools and featuresandFiles data switches on inAI settings."
+        ]
+      },
+      {
+        "title": "Understand limitations & considerations",
+        "content": [
+          "• AMarketing HubProfessionalorEnterpriseaccount is required to generate social posts. TheMarketing SMSorSMS Shortcodeadd-on is required to generate SMS messages."
+        ]
+      },
+      {
+        "title": "Create a content remix",
+        "content": [
+          "You can create content remixes to generate new content.",
+          "• In your HubSpot account, navigate toContent>Remix.",
+          "• ClickStart remixing in the top right or select your starting content from the content remix homepage.",
+          "• At the top of the page, click theeditEdit iconand enter a name for your remix.",
+          "• In the center box, click Add content.",
+          "• In the left panel, select the content typeof your starting content.",
+          "• To add more starting content types:In the center box, click theExpand group icon in the top right corner.",
+          "• In the center box, click theExpand group icon in the top right corner.",
+          "• In theAdd more source material box, click Add content. You can have up to six pieces of starting content.",
+          "• In theAdd more source material box, click Add content. You can have up to six pieces of starting content.",
+          "• When you have finished adding your starting content, click Add content.",
+          "• In the content remix, click the+Addbutton below your starting content to generate new content.",
+          "• In the left panel, select the check box next to each content typeyou want to generate.",
+          "• To generate additional pieces of the same content type, use the up increase and down decrease icons in the counter to set how many pieces of that content type will be generated.",
+          "• Once no more than six pieces of content across all content types have been selected, clickNext.",
+          "• Customize the fields for the content types you've selected, then clickGenerate.",
+          "• Once a type of content has been generated, click its preview text, then view the full generated content in the right panel.",
+          "• ClickSave and edit in appto add the generated content to the related tool, then continue editing it there.",
+          "• To generate additional content based on the new content, click the+ Addbutton beneath a piece of generated content, then repeat the process."
+        ]
+      },
+      {
+        "title": "Use different types of starting content",
+        "content": [
+          "When you create a content remix, you can use different types of starting content. You canuse blogs, pages, and text. You can also remix your content using video, audio, and images."
+        ]
+      },
+      {
+        "title": "Use blogs, pages, and text in a content remix",
+        "content": [
+          "• In your HubSpot account, navigate toContent>Remix.",
+          "• ClickStart remixing or select your starting content from the content remix homepage.To edit an existing remix, click theManagetab and select the content remix name.",
+          "• In the center box, click Add content.",
+          "• In the left panel, selectBlogs, Pages, and Text.To use a post, page, or case study hosted on HubSpot, click theContent Typedropdown menuSelect the content type.Click theAdd content drop down menu and select the content.",
+          "• To use a post, page, or case study hosted on HubSpot, click theContent Typedropdown menuSelect the content type.Click theAdd content drop down menu and select the content.",
+          "• Select the content type.",
+          "• Click theAdd content drop down menu and select the content.",
+          "• To use a new block of text, selectStart from new text, then enter thetext.To use a document file, selectUpload new document file. ClickUpload a fileto upload a file from your computer orBrowse file manager to select a file from the files tool.",
+          "• To use a new block of text, selectStart from new text, then enter thetext.",
+          "• To use a document file, selectUpload new document file. ClickUpload a fileto upload a file from your computer orBrowse file manager to select a file from the files tool.",
+          "• To use a live page that's externally hosted, selectStart from a URL, then enter theURL.",
+          "• To use a live page that's externally hosted, selectStart from a URL, then enter theURL.",
+          "• When you have finished adding your blog, pages, text or files content, click Add content.",
+          "• Continue to generate new content."
+        ]
+      },
+      {
+        "title": "Use video in a content remix",
+        "content": [
+          "You can use video in your content remix by uploading a video file or selecting an existing file in the files tool.",
+          "• In your HubSpot account, navigate toContent>Remix.",
+          "• ClickStart remixing or select your starting content from the content remix homepage.To edit an existing remix, click theManagetab and select the content remix name.",
+          "• In the center box, click Add content.",
+          "• In the left panel, selectVideo.To upload a file from your computer, clickUpload a file.To select a file from the files tool, clickBrowse file manager.",
+          "• To upload a file from your computer, clickUpload a file.",
+          "• To select a file from the files tool, clickBrowse file manager.",
+          "• When you have finished adding your video content, click Add content.",
+          "• Continue to generate new content.",
+          "Please note:only .mov, .avi, .flv, .wmv, .rm, .3gp, .3g2, .asf, .asx, .mpg, .mp4, .mpeg, .swf, .m4v, and .webm files are supported."
+        ]
+      },
+      {
+        "title": "Use audio in a content remix",
+        "content": [
+          "• In your HubSpot account, navigate toContent>Remix.",
+          "• ClickStart remixing or select your starting content from the content remix homepage.To edit an existing remix, click theManagetab and select the content remix name.",
+          "• In the center box, click Add content.",
+          "• In the left panel, selectPodcasts & Audio.",
+          "• SelectSelect from existing contentorUpload new audio file.To use an existing audio file, click theAdd content drop down menu and select an existing podcast episode.To use a new audio file from your computer, clickUpload a file. To use a file from the files tool, clickBrowse file manager.",
+          "• To use an existing audio file, click theAdd content drop down menu and select an existing podcast episode.",
+          "• To use a new audio file from your computer, clickUpload a file. To use a file from the files tool, clickBrowse file manager.",
+          "• When you have finished adding your audio content, click Add content.",
+          "• Continue to generate new content.",
+          "Please note:only .aac, .aif, .m4a, .mp3, .mpa, .ra, .wav, and .wma files are supported. Additionally, converting large .wav files to .mp3 format is recommended before uploading."
+        ]
+      },
+      {
+        "title": "Use images in a content remix",
+        "content": [
+          "You can use images in your content remix by choosing from existing content in the files tool or uploading a new image.",
+          "• In your HubSpot account, navigate toContent>Remix.",
+          "• ClickStart remixing or select your starting content from the content remix homepage.To edit an existing remix, click theManagetab and select the content remix name.",
+          "• In the left panel, selectImage.To upload a file from your computer, clickUpload a file.To select a file from the files tool, clickBrowse file manager.",
+          "• To upload a file from your computer, clickUpload a file.",
+          "• To select a file from the files tool, clickBrowse file manager.",
+          "• When you have finished adding your image content, click Add content.",
+          "• Continue to generate new content.",
+          "Please note:only .jpg, .jpeg, .png, .gif, .tif, .tiff, .ico, .bmp, .webp, and .svg files are supported."
+        ]
+      },
+      {
+        "title": "Save a content remix as a template",
+        "content": [
+          "You can save your content remix as a template. With content remix templates, you can create reusable patterns for re purposing and distributing your content.",
+          "• In your HubSpot account, navigate toContent>Remix.",
+          "• ClickStart remixing or select your starting content from the content remix homepage.To edit an existing remix, click theManagetab and select the content remix name.",
+          "• Once you have customized your content remix, clickSave as template in the top right.",
+          "• In the dialog box, enter a name and description for your template, then clickSave.",
+          "• You can access saved templates from theSaved Templatestab of the content remix homepage."
+        ]
+      },
+      {
+        "title": "Delete content remixes",
+        "content": [
+          "You can delete individual content remixes or in bulk.",
+          "• In your HubSpot account, navigate toContent>Remix.",
+          "• Click theManagetab.",
+          "• To delete individual content remixes, hover over the content remix, then clickDelete.",
+          "• To bulk delete content remixes, select the check box next to each content remix you want to delete, then clickDelete."
+        ]
+      },
+      {
+        "title": "Understand content attributes",
+        "content": [
+          "You can set specific attributes for each type of content you generate.",
+          "• For ad posts, you can set the following attributes:Ad account: the connected ad account where the ad will be created.Objective: additional context for generating the ad.Include generated image in ad: whether an image for the ad will also be generated.",
+          "• Ad account: the connected ad account where the ad will be created.",
+          "• Objective: additional context for generating the ad.",
+          "• Include generated image in ad: whether an image for the ad will also be generated.",
+          "• For audio files, you can set the voice used.",
+          "• For blog posts, you can set the following attributes:Blog: the HubSpot blog where you will host the new post.Objective: additional context for generating the blog post.Length: the word count of the blog post -short,medium, orlong.Include generated image in blog post: whether a featured image for the blog post will also be generated.",
+          "• Blog: the HubSpot blog where you will host the new post.",
+          "• Objective: additional context for generating the blog post.",
+          "• Length: the word count of the blog post -short,medium, orlong.",
+          "• Include generated image in blog post: whether a featured image for the blog post will also be generated.",
+          "• For images, you can set the following attributes:Style: artistic style of the generated image.Image Dimensions: orientation of the generated image -square,landscape, or portrait.",
+          "• Style: artistic style of the generated image.",
+          "• Image Dimensions: orientation of the generated image -square,landscape, or portrait.",
+          "• For landing pages, you can set the following attributes:Template:the template used for the page.Objective: additional context for generating the landing page.Include generated image in landing page: whether an image for the page will also be generated.Image Style: if you're generating an image, the artistic style of the generated image.",
+          "• Template:the template used for the page.",
+          "• Objective: additional context for generating the landing page.",
+          "• Include generated image in landing page: whether an image for the page will also be generated.",
+          "• Image Style: if you're generating an image, the artistic style of the generated image.",
+          "• For marketing emails, you can set the following attributes:Template:the template used for the email.Brand: if you have the brands add-on, which brand will be associated with the email.Objective:additional context for generating the email.",
+          "• Template:the template used for the email.",
+          "• Brand: if you have the brands add-on, which brand will be associated with the email.",
+          "• Objective:additional context for generating the email.",
+          "• For podcasts, you can set the following attributes:Podcast show:the podcast show for the episode.Episode topic or idea:the key topics, goals, and main points of what the episode will cover.Country of target audience:the country that the podcast's target audience members should belong to. Specify the country for better SEO targeting.Include generated image in podcast:whether an image should be generated and included for the podcast's episode artwork.",
+          "• Podcast show:the podcast show for the episode.",
+          "• Episode topic or idea:the key topics, goals, and main points of what the episode will cover.",
+          "• Country of target audience:the country that the podcast's target audience members should belong to. Specify the country for better SEO targeting.",
+          "• Include generated image in podcast:whether an image should be generated and included for the podcast's episode artwork.",
+          "• For social posts, you can set the following attributes:Networks: the social network where the post will appear.Objective: additional context for generating the post.Include generated image in social post: whether an image for the post will also be generated.",
+          "• Networks: the social network where the post will appear.",
+          "• Objective: additional context for generating the post.",
+          "• Include generated image in social post: whether an image for the post will also be generated.",
+          "• For SMS messages, you can set the language.",
+          "• For video clips, you can set the following attributes:Custom Instructions:freeform input to guide the AI in creating clips.Aspect ratio:the aspect ratio of the clips. You can select 16:9, 4:3, or 9:16.Number of clips:the number of clips from you want to generate. You can create up to 10 clips at a time.",
+          "• Custom Instructions:freeform input to guide the AI in creating clips.",
+          "• Aspect ratio:the aspect ratio of the clips. You can select 16:9, 4:3, or 9:16.",
+          "• Number of clips:the number of clips from you want to generate. You can create up to 10 clips at a time.",
+          "• For website pages, you can set the following attributes:Template:the template used for the page.Objective: additional context for generating the page.Include generated image in landing page: whether an image for the page will also be generated.Image Style: if you're generating an image, the artistic style of the generated image.",
+          "• Template:the template used for the page.",
+          "• Objective: additional context for generating the page.",
+          "• Include generated image in landing page: whether an image for the page will also be generated.",
+          "• Image Style: if you're generating an image, the artistic style of the generated image."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about creating new types of content using AI with content remix. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:04:09.244256"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/branding/set-up-brand-voice-using-ai",
+    "title": "Set up brand voice using AI (BETA)",
+    "sections": [
+      {
+        "title": "Before you get started",
+        "content": [
+          "Before you begin working with this feature, make sure to fully understand what steps should be taken ahead of time, as well as the limitations of the feature and potential consequences of using it."
+        ]
+      },
+      {
+        "title": "Set up brand voice",
+        "content": [
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toAccount Defaults.",
+          "• Click theBrandingtab.",
+          "• In theBrand kit section, navigate to theBrand voice tab, then clickGenerate brand voice.",
+          "• In theUpload a writing sample field, you can upload a file, scan existing content, or paste a writing sample that uses your brand voice. The writing sample should be at least 500 words long and contain the beginning, middle and end of your content. To add a sample:To upload a sample, clickUpload file, then select thefile.To scan a piece of existing content (e.g. blog post, website page, existing files, URLs), clickBrowse existing content, then in the right panel, select the type of content. Select the[file/page/post]or enter the pageURL, then click Add.To paste a sample, clickPaste a writing sample, then paste your text.",
+          "• To upload a sample, clickUpload file, then select thefile.",
+          "• To scan a piece of existing content (e.g. blog post, website page, existing files, URLs), clickBrowse existing content, then in the right panel, select the type of content. Select the[file/page/post]or enter the pageURL, then click Add.",
+          "• To paste a sample, clickPaste a writing sample, then paste your text.",
+          "• ClickNext.",
+          "• Click theType of sample drop down menu and select the type that applies to your writing. If you've selected a blog post or website page, this is set automatically.",
+          "• In theTarget audience of sample, enter a description of the audience for your content.",
+          "• ClickGenerate brand voice, then wait for your writing sample to be analyzed.",
+          "• Customize the personality and tone of your brand voice set by the AI tools:To add additional characteristics, click the drop down menuand select a characteristic.To remove a characteristic, click theXnext to its name.You can have up to four characteristics.",
+          "• To add additional characteristics, click the drop down menuand select a characteristic.",
+          "• To remove a characteristic, click theXnext to its name.",
+          "• You can have up to four characteristics.",
+          "• To add additional context about your brand voice, click to expand theAdvanced settings section, then enter additional information:",
+          "• Enter your company mission.Enter anyTerms to avoid",
+          "• Enter your company mission.",
+          "• Enter anyTerms to avoid",
+          "• In theInclusivitysection, select the check box next to each in clu siv it y setting you wish to apply to your brand voice.",
+          "• In theInclusivitysection, select the check box next to each in clu siv it y setting you wish to apply to your brand voice.",
+          "• ClickDone."
+        ]
+      },
+      {
+        "title": "Apply brand voice to posts and pages",
+        "content": [
+          "You can use your brand voice to rewrite blog and page content in the content editor. Once configured, brand voice will be used for rewrite, expand, and shorten slash commands.",
+          "• Navigate to your content:Website Pages: In your HubSpot account, navigate toContent>Website Pages.Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.Blog: In your HubSpot account, navigate toContent>Blog.",
+          "• Website Pages: In your HubSpot account, navigate toContent>Website Pages.",
+          "• Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.",
+          "• Blog: In your HubSpot account, navigate toContent>Blog.",
+          "• Hover over a post or page and click Edit.",
+          "• In the content editor, highlight content, then click theartificialIntelligenceAI assistant iconand selectApply brand identity.",
+          "• In the right panel, review the rewritten content, then clickReplaceto replace your current content,Refineto refine it further, orCopyto copy the rewritten content."
+        ]
+      },
+      {
+        "title": "Apply brand voice to case studies",
+        "content": [
+          "You can use your brand voice to create and rewrite case study content in the case study editor:",
+          "• If this is your first time creating a case study:",
+          "• To use AI to create the case study, in the upper right clickStart with AIand follow the steps to create the case study.ClickStart from scratch to start without AI.",
+          "• To use AI to create the case study, in the upper right clickStart with AIand follow the steps to create the case study.",
+          "• ClickStart from scratch to start without AI.",
+          "• If you have existing case studies:To use AI to create the case study, in the upper right clickStart with AIand follow the steps to create the case study.To useCopilotto help you create a case study:To create a new case study, in the upper right click Create, or to edit an existing case study, click the name of the case study.UseCopilot prompts to update your case study.",
+          "• To use AI to create the case study, in the upper right clickStart with AIand follow the steps to create the case study.",
+          "• To useCopilotto help you create a case study:To create a new case study, in the upper right click Create, or to edit an existing case study, click the name of the case study.UseCopilot prompts to update your case study.",
+          "• To create a new case study, in the upper right click Create, or to edit an existing case study, click the name of the case study.",
+          "• UseCopilot prompts to update your case study.",
+          "• Your brand voice will be incorporated within the AI and Copilot suggestions."
+        ]
+      },
+      {
+        "title": "Apply brand voice to marketing emails",
+        "content": [
+          "You can use your brand voice to rewrite marketing email content in the email editor:",
+          "• In your HubSpot account, navigate toMarketing>Email.",
+          "• Hover over an email and click Edit.",
+          "• In the content editor, highlight content, then click theartificialIntelligenceAI assistant iconand selectApply brand identity.",
+          "• In the right panel, review the rewritten content, then clickReplaceto replace your current content,Refineto refine it further, orCopyto copy the rewritten content."
+        ]
+      },
+      {
+        "title": "Apply brand voice to social posts",
+        "content": [
+          "You can use your brand voice to rewrite social posts:",
+          "• In your HubSpot account, navigate toMarketing>Social.",
+          "• In the top right, click Create social posts.",
+          "• In the sidebar editor, click theSelect accounts drop down menu and select the check box next to each social network.",
+          "• In theDraftfield, enter your text.",
+          "• Highlight the text, clickartificialIntelligenceRefineand selectApply brand identity.",
+          "• In the right panel, review the rewritten content, then clickReplaceto replace your current content,Refineto refine it further, orCopyto copy the rewritten content."
+        ]
+      },
+      {
+        "title": "Apply brand voice to SMS messages",
+        "content": [
+          "If your account has theMarketing SMS Add-On, you can apply brand voice to your SMS messages.",
+          "• In your HubSpot account, navigate toMarketing>SMS.",
+          "• Hover over a message and click Edit.",
+          "• Highlight the text, clickartificialIntelligenceRefineand selectApply brand identity.",
+          "• In the right panel, review the rewritten content, then clickReplaceto replace your current content,Refineto refine it further, orCopyto copy the rewritten content."
+        ]
+      },
+      {
+        "title": "Edit or delete your brand voice",
+        "content": [
+          "Once you've set up your brand voice, you can manage its settings, including personality, tone, and usage, or delete the brand voice to start over.",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toAccount Defaults.",
+          "• Click theBrandingtab, then click the drop down menu and select abrand kit.",
+          "• Click theBrand voice tab.",
+          "• To edit the personality or tone, add or remove characteristics.",
+          "• To edit additional context for your brand voice, click to expand theAdvanced settings section, then edit your company mission,Terms to avoid, orInclusivityrules.",
+          "• By default, your brand voice will be used for blog posts, emails, pages, social posts, and SMS messages. To edit your brand voice settings for a channel:Click to expand theChannel-specific settings section.To turn off brand voice for a channel, toggle the switch next to that channel off.To set a different tone for a channel, selectUse a different tone for [channel].Click the drop down menu and select up to four characteristics.",
+          "• Click to expand theChannel-specific settings section.",
+          "• To turn off brand voice for a channel, toggle the switch next to that channel off.",
+          "• To set a different tone for a channel, selectUse a different tone for [channel].Click the drop down menu and select up to four characteristics.",
+          "• To delete your brand voice, scroll to the bottom of the page, then clickDelete my brand voice. In the dialog box, clickDeleteto confirm."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about setting up a consistent voice for your brand using AI tools. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:04:20.921283"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/inbox/summarize-conversations-in-the-conversations-inbox",
+    "title": "Summarize a conversation in the conversations inbox",
+    "sections": [
+      {
+        "title": "Understand AI-generated content best practices",
+        "content": [
+          "• Proofread and edit your AI-generated content before publishing it.",
+          "• Balance the use of AI-generated content with content written by a human. You can easily edit or customize a summary and also tag a teammate alongside the generated content.",
+          "• While HubSpot has security measures in place, the sum mari z ation feature may occasionally generate incorrect, biased, offensive, or misleading information. Verify the accuracy of the output's content, especially any statistics or facts.",
+          "• The large language model that powers this feature tends to produce inconsistent results in non-English languages. HubSpot is working on better supporting these languages in the coming months. For now, use extra care in checking non-English content for accuracy and clarity."
+        ]
+      },
+      {
+        "title": "Generate a conversation summary",
+        "content": [
+          "• In your HubSpot account, navigate toCRM>Inbox.",
+          "• Click a conversation.",
+          "• In the comment section, click the bulb light bulb iconto generate a summary.",
+          "Please note:summarizing WhatsApp conversations is not currently supported."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to summarize conversations using AI in the conversations inbox.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:04:33.625524"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/records/summarize-records",
+    "title": "Summarize a record (BETA)",
+    "sections": [
+      {
+        "title": "Use the Breeze record summary card",
+        "content": [
+          "You can use theBreeze record summary card to when previewing or viewing a record to access an AI-generated summary of the record. The summary includes information about your connection with the record, such as details about activities and ownership. The card's summary generates immediately on preview or record page load and can be refreshed after ten minutes.",
+          "To view general summarized information about the record,use Copilot to summarize the record instead."
+        ]
+      },
+      {
+        "title": "Add the Breeze record summary card to a view",
+        "content": [
+          "TheBreeze record summary card is included on records by default if you haven't yet customized your record or preview views. If you have previously customized views, to add the card:",
+          "• Navigate to the record preview editor or record view editor for contacts, companies, deals, or tickets.",
+          "• In the right panel, click Add cards.",
+          "• Select the check box of the defaultBreeze record summary card.",
+          "• To change the order in which the card appears, click and drag the card to its desired position.",
+          "• In the top right, clickSave and Exitto apply your changes."
+        ]
+      },
+      {
+        "title": "View the Breeze record summary card",
+        "content": [
+          "Once you've added theBreeze record summary card to your preview or record views, to view the summary:",
+          "• Navigate to your records:Contacts:In your HubSpot account, navigate toCRM>Contacts.Companies:In your HubSpot account, navigate toCRM>Companies.Deals:In your HubSpot account, navigate toCRM>Deals.Tickets:In your HubSpot account, navigate toCRM>Tickets.",
+          "• Contacts:In your HubSpot account, navigate toCRM>Contacts.",
+          "• Companies:In your HubSpot account, navigate toCRM>Companies.",
+          "• Deals:In your HubSpot account, navigate toCRM>Deals.",
+          "• Tickets:In your HubSpot account, navigate toCRM>Tickets.",
+          "• Topreview a record and view the summary card, hover over a record, then click Preview. TheBreeze record summary card will be visible in the preview panel.",
+          "• To view the summary card on a record, the name of a record. In the right sidebar, navigate to the defaultBreeze record summary card."
+        ]
+      },
+      {
+        "title": "Generate a summary on a record",
+        "content": [
+          "You can generate aBreeze record summaryusingBreeze Copiloteither from the record you're viewing or in theCopilot chat.",
+          "• Navigate to your records:Contacts:In your HubSpot account, navigate toCRM>Contacts.Companies:In your HubSpot account, navigate toCRM>Companies.Deals:In your HubSpot account, navigate toCRM>Deals.Tickets:In your HubSpot account, navigate toCRM>Tickets.",
+          "• Contacts:In your HubSpot account, navigate toCRM>Contacts.",
+          "• Companies:In your HubSpot account, navigate toCRM>Companies.",
+          "• Deals:In your HubSpot account, navigate toCRM>Deals.",
+          "• Tickets:In your HubSpot account, navigate toCRM>Tickets.",
+          "• Click the name of the record you want to summarize.",
+          "• Click theActionsdropdown menu, then selectSummarize. In the Copilot panel, review the record summary.",
+          "TheBreeze record summary will display a table of the record's properties, as well as paragraphs that summarize the record's notes and activities. Depending on the object and the data stored on the record, the following properties are displayed in the table:",
+          "• Company: Company name, Create date, Owner, Status (from Type, Lifecycle stage, or Lead status), Number of employees, Revenue, Last activity date, Phone number, Address, and Industry. If the company is a prospect, the summary will also show Number of open deals, Potential revenue, and Upcoming close dates. If the company is a customer, the summary will also show ARR from closed won deals and Number of open tickets.",
+          "• Contact: First name, Last name, Create date, Owner, Company name, Association labels, Job title, Phone number, Email, Status (Lifecycle Stage), and Last activity date. If the contact is a prospect, the summary will also show Number of open deals, Potential revenue, and Upcoming close dates. If the contact is a customer, the summary will also show ARR from closed won deals and Number of open tickets.",
+          "• Deal:Deal name, Create date, Company name, Owner, Pipeline, Deal stage, Deal amount, close date, Deal type, Last activity date, Forecast category, and Next step.",
+          "• Ticket: Ticket name, Description, Create date and time, Time since the ticket was opened, Company name, Owner, Pipeline, Ticket status, Source, Priority, Time to close, SLA due date, and Last activity date. If the ticket is closed, the summary will also show Close date and Resolution.",
+          "Learn more about using Copilot."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use Copilot to summarize the records in your HubSpot CRM.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:04:46.712983"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/account-management/understand-hubspot-credits-and-billing",
+    "title": "Understand HubSpot Credits and billing",
+    "sections": [
+      {
+        "title": "HubSpot Credits included in your subscription",
+        "content": [
+          "Starting on June 2, 2025, all paying HubSpot customers on the seats-based pricing model will receive an allocation of HubSpot Credits in their account. The quantity of included HubSpot Credits varies based on your highest-level HubSpot subscription and are not additive if you have multiple HubSpot subscriptions. For example, if you’re subscribed to both Marketing Hub Professional and Sales Hub Enterprise, your highest-level product edition would be Enterprise.",
+          "The table below shows the included HubSpot Credits based on your subscription level:",
+          "In addition to the included HubSpot Credits (and anyBreeze Intelligence Credits that may transition), you can buy additional HubSpot Credits as needed. Learn more about purchasing additional HubSpot Creditsandauto-upgrades."
+        ]
+      },
+      {
+        "title": "Features you can access with HubSpot Credits",
+        "content": [
+          "The features you can access with HubSpot Credits depend on the highest-level product edition of your HubSpot subscription.",
+          "Please note:only Paid Seat and Partner Seat users can use HubSpot Credits. Free users and View-only Seat users cannot use HubSpot Credits. .",
+          "Below is how HubSpot Credits usage aligns with your subscription level:"
+        ]
+      },
+      {
+        "title": "HubSpot Credits usage rates",
+        "content": [
+          "How many HubSpot Credits you may need or your account will consume is determined by the features you use. Learn more about how HubSpot features use HubSpot Credits."
+        ]
+      },
+      {
+        "title": "Key terms",
+        "content": [
+          "• Monthly allocation: HubSpot Credits reset every month, aligned with your subscription start date.",
+          "• Rollovers: unused credits expire at the end of each usage period and do not roll over to the next month.",
+          "• Reset date: HubSpot Credits reset on the first day of your subscription month.",
+          "• Automatic upgrades: if you use all your monthly allocated,included HubSpot Credits, you’ll be prompted to purchase additional HubSpot Credits.If you choose not to buy additional credits after using all of your included monthly allocation, any usage-based features will pause (e.g. Customer Agent, Breeze Intelligence, etc.) until your next reset date or until you purchase additional credit capacity packs.After your initial purchase of additional HubSpot Credits capacity packs, if your usage later exceeds the total credits in your account, your account will automatically be upgraded to include additional HubSpot Credits that reflect your usage.For example, if you're an Enterprise customer with an included monthly allotment of 5,000 HubSpot Credits, and you have purchased an additional 1,000 HubSpot Credits capacity pack, your plan has a total of 6,000 HubSpot Credits per month. If you use 6,500 HubSpot Credits in a usage cycle, an extra 1,000 HubSpot Credit pack will be automatically added to your subscription, increasing your monthly limit to 7,000 HubSpot Credits for the remainder of your contract.",
+          "• If you choose not to buy additional credits after using all of your included monthly allocation, any usage-based features will pause (e.g. Customer Agent, Breeze Intelligence, etc.) until your next reset date or until you purchase additional credit capacity packs.",
+          "• After your initial purchase of additional HubSpot Credits capacity packs, if your usage later exceeds the total credits in your account, your account will automatically be upgraded to include additional HubSpot Credits that reflect your usage.For example, if you're an Enterprise customer with an included monthly allotment of 5,000 HubSpot Credits, and you have purchased an additional 1,000 HubSpot Credits capacity pack, your plan has a total of 6,000 HubSpot Credits per month. If you use 6,500 HubSpot Credits in a usage cycle, an extra 1,000 HubSpot Credit pack will be automatically added to your subscription, increasing your monthly limit to 7,000 HubSpot Credits for the remainder of your contract.",
+          "• Purchase of additional credits: you can purchase additional HubSpot Credits capacity packs manually inAccount & Billingin your HubSpot account or with a sales rep. Additional credits are available immediately with prorated charges that align with your usage, for the remainder of your current billing period.",
+          "• Downgrades: you can remove added capacity packs at your next renewal by signing a new order form, and your downgrades take effect at the end of the current contractual commitment."
+        ]
+      },
+      {
+        "title": "Track your credit usage",
+        "content": [
+          "If you’re aSuper AdminorBilling Admin, it’s recommended that you regularly monitor your HubSpot Credits usage. To review your credit usage:",
+          "• In your HubSpot account, click your account namein the top right, then clickAccount & Billing.",
+          "• Click theUsage & Limitstab.",
+          "• In theleft sidebar menuclickHubSpot Credits.",
+          "On theUsage & Limitstab for HubSpot Credits, you can view the following:",
+          "• Your Credits: view your monthly allocation of HubSpot Credits.",
+          "• Usage this month: view how many HubSpot Credits you’ve used so far this month.In theManage credit use by feature section, you can also view a breakdown of the number of credits used by Breeze Intelligence and Breeze Customer Agent.Click the external link icon next toBreeze IntelligenceandBreeze Customer Agentto view the settings for each feature and pause its usage if necessary.",
+          "• In theManage credit use by feature section, you can also view a breakdown of the number of credits used by Breeze Intelligence and Breeze Customer Agent.",
+          "• Click the external link icon next toBreeze IntelligenceandBreeze Customer Agentto view the settings for each feature and pause its usage if necessary.",
+          "• Historical usage: view your HubSpot Credits usage over a given time period. Use theDate range drop down menu in the top left ofHistorical usageto filter the data to a specific time range.",
+          "• Usage log: view a detailed log of your HubSpot Credits usage over a given time period. This log includes details, such as the type of action that used credits, how many credits each action used, and how many times the action was performed."
+        ]
+      },
+      {
+        "title": "Credit usage notifications",
+        "content": [
+          "Real-time notifications in the form of global banners and notification emails will be triggered for usage thresholds reflected below. These notifications help you pro actively manage your account and avoid unexpected upgrades."
+        ]
+      },
+      {
+        "title": "Buy additional HubSpot Credits",
+        "content": [
+          "You can purchase any number of HubSpot Credits in increments of 1,000 credits manually inAccount & Billingin your HubSpot account or with a sales rep.",
+          "We’ve recommended packs of 5,000, 30,000, or 100,000 credits.For more information on HubSpot Credits recommended tier packages, review our Pricing page."
+        ]
+      },
+      {
+        "title": "Cancel or downgrade HubSpot Credits tier",
+        "content": [
+          "You can only cancel or downgrade your HubSpot Credits tier at the end of your contractual commitment term. To do this, reach out toHubSpot Supportbefore your renewal date."
+        ]
+      },
+      {
+        "title": "Breeze Intelligence Credits will transition to HubSpot Credits",
+        "content": [
+          "Between June 2 and June 15, 2025, your Breeze Intelligence Credits will transition to HubSpot Credits. No action is required, and there is no downtime or extra cost.",
+          "HubSpot Credits use a different enrichment ratio than Breeze Intelligence Credits:",
+          "• With Breeze Intelligence Credits: 1 credit = 1 enrichment.",
+          "• With HubSpot Credits: 10 credits = 1 enrichment.",
+          "Current customers with Breeze Intelligence Credits will be migrated to HubSpot Credits based on edition as reflected below.",
+          "For example, 2 packs of 100 Breeze Credits (200 total) transitions to 6,000 HubSpot Credits, providing 600 enrichment s.",
+          "Please note:if you used Breeze Intelligence on or before May 30, 2025, your Breeze Intelligence settings will remain the same. For example, if you had the auto-enrichment default switch for Breeze Intelligence turned on, it'll remain for HubSpot Credits. For HubSpot accounts created after June 2, 2025, the Breeze Intelligence auto-enrichment switch will be turned off by default. ."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about how to purchase Breeze Intelligence credits.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:04:58.630434"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/work flows/use-ai-assistants-in-work flows",
+    "title": "Use AI in work flows",
+    "sections": [
+      {
+        "title": "Turn on AI settings",
+        "content": [
+          "To use AI in your work flows, turn on the following settings:",
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, in theAccount management section, navigate toAI.",
+          "• In theAccesstab of your AI settings, click to toggle theGive users access to generative AI tools and features switch on.",
+          "• To personalize your content, click to toggle theCRM Dataswitch. This is recommended to generate outputs relevant to your company. Learn more about managing yourAI settings."
+        ]
+      },
+      {
+        "title": "Add triggers to your work flow with Breeze",
+        "content": [
+          "Use Breeze to suggest work flow enrollment triggers. When using Breeze to add work flow enrollment triggers, you can generate the following enrollment trigger types in contact, company, deal, and ticket-based work flows:",
+          "• Form submissions",
+          "• Property changes",
+          "• List Memberships changes",
+          "• Page Views",
+          "To use Breeze to suggest enrollment triggers to your work flow:",
+          "• In your HubSpot account, navigate toAutomation>Workflows.",
+          "• Click the name of an existing work flow.",
+          "• In the work flow editor, click the enrollment trigger box.",
+          "• In the left panel, clickUse AI to generateorGenerate a trigger with AI.",
+          "• In the left panel, describe the filter you want to apply. Then, clickGenerate trigger.",
+          "• The suggested trigger will appear in the form editor. To use the suggested trigger, clickKeep trigger.",
+          "• To refine or generate a different trigger, clickBack",
+          "• Continue setting your work flow."
+        ]
+      },
+      {
+        "title": "Add actions to your work flow with Breeze",
+        "content": [
+          "When using Breeze to add work flow actions, you can generate the following action types:",
+          "• Create Task",
+          "• Create object",
+          "• Set property",
+          "• Copy company property",
+          "• Set Marketing Contact Status",
+          "• Manage communication subscriptions",
+          "• Send Slack Notification",
+          "• Send internal email notification",
+          "• Send in-app notifications",
+          "• Delays",
+          "• Delay until date",
+          "• Rotate record to owner",
+          "• Based on a single property value branch",
+          "To use Breeze to suggest actions for your work flow:",
+          "• In your HubSpot account, navigate toAutomation>Workflows.",
+          "• Click the name of an existing work flow.",
+          "• In the top left, click Edit>Add action.",
+          "• In the left panel, clickUse AI to generate.",
+          "• Enter a prompt describing what actions you want to add to the work flow. Then, clickGenerate actions.",
+          "• In the work flow editor, review the suggested actions.To further customize a work flow action, click on the action. Learn more about using actions in work flows.",
+          "• To add the suggested actions to your work flow, in the left panel, clickKeep actions.",
+          "• To generate another set of actions, in the left panel, clickRe-generate."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use AI assistants to generate work flow enrollment triggers and actions using prompts. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:05:12.048137"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/use-ai-with-content-remix-in-the-content-editor-and-index-pages",
+    "title": "Use AI with content remix in the content editor and index pages",
+    "sections": [
+      {
+        "title": "Before you get started",
+        "content": [
+          "Before you begin working with this feature, make sure to fully understand what steps should be taken ahead of time, as well as the limitations of the feature and potential consequences of using it."
+        ]
+      },
+      {
+        "title": "Understand requirements",
+        "content": [
+          "• To use remixing in the content editor or on web content index pages, you will need to toggle theGive users access to generative AI tools and featuresandFiles data switches on inAI settings."
+        ]
+      },
+      {
+        "title": "Understand limitations & considerations",
+        "content": [
+          "• AMarketing HubProfessionalorEnterpriseaccount is required to generate social posts. TheMarketing SMSorSMS Shortcodeadd-on is required to generate SMS messages."
+        ]
+      },
+      {
+        "title": "Remix an existing page or post",
+        "content": [
+          "• To remix content from the content editor:Navigate to your content:Website Pages: In your HubSpot account, navigate toContent>Website Pages.Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.Blog: In your HubSpot account, navigate toContent>Blog.Click the name of your content.In the content editor, clickFileand thenRemix content.In the dialog box, select the check box next to each content typeyou want to generate. Click the increase or decrease icons to set how many pieces of that content type will be generated.To use a template to generate new content, click on a template in the select a template to remix your content into section.When you’ve finished, clickRemix.",
+          "• Navigate to your content:Website Pages: In your HubSpot account, navigate toContent>Website Pages.Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.Blog: In your HubSpot account, navigate toContent>Blog.",
+          "• Website Pages: In your HubSpot account, navigate toContent>Website Pages.",
+          "• Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.",
+          "• Blog: In your HubSpot account, navigate toContent>Blog.",
+          "• Click the name of your content.",
+          "• In the content editor, clickFileand thenRemix content.",
+          "• In the dialog box, select the check box next to each content typeyou want to generate. Click the increase or decrease icons to set how many pieces of that content type will be generated.",
+          "• To use a template to generate new content, click on a template in the select a template to remix your content into section.",
+          "• When you’ve finished, clickRemix.",
+          "• Incontent remix, once your content has been generated, click its preview text. Then, view the full generated content in the right panel.In the right panel, clickSave and edit in appto add the generated content to the related tool. Then, continue editing the content there.",
+          "• Incontent remix, once your content has been generated, click its preview text. Then, view the full generated content in the right panel.",
+          "• In the right panel, clickSave and edit in appto add the generated content to the related tool. Then, continue editing the content there.",
+          "• To remix content from content index pages:Navigate to your content:Website Pages: In your HubSpot account, navigate toContent>Website Pages.Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.Blog: In your HubSpot account, navigate toContent>Blog.",
+          "• Navigate to your content:Website Pages: In your HubSpot account, navigate toContent>Website Pages.Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.Blog: In your HubSpot account, navigate toContent>Blog.",
+          "• Website Pages: In your HubSpot account, navigate toContent>Website Pages.",
+          "• Landing Pages: In your HubSpot account, navigate toContent>Landing Pages.",
+          "• Blog: In your HubSpot account, navigate toContent>Blog.",
+          "• Hover over the name of your content, clickActions, and then clickRemix into another content type.In the dialog box, select the check box next to each content typeyou want to generate. Click the increase or decrease icons to set how many pieces of that content type will be generated.To use a template to generate new content, click on a template in the select a template to remix your content into section.When you’ve finished, clickRemix.",
+          "• Hover over the name of your content, clickActions, and then clickRemix into another content type.",
+          "• In the dialog box, select the check box next to each content typeyou want to generate. Click the increase or decrease icons to set how many pieces of that content type will be generated.",
+          "• To use a template to generate new content, click on a template in the select a template to remix your content into section.",
+          "• When you’ve finished, clickRemix.",
+          "• Incontent remix, once your content has been generated, click its preview text. Then, view the full generated content in the right panel.In the right panel, clickSave and edit in appto add the generated content to the related tool. Then, continue editing the content there.",
+          "• Incontent remix, once your content has been generated, click its preview text. Then, view the full generated content in the right panel.",
+          "• In the right panel, clickSave and edit in appto add the generated content to the related tool. Then, continue editing the content there."
+        ]
+      }
+    ],
+    "meta_description": "Use HubSpot's AI to create and remix content quickly using the content editor and index pages, improving your marketing efforts.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:05:24.834109"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/work flows/use-breeze-to-generate-selling-profiles-in-work flows",
+    "title": "Use Breeze to generate selling profiles in work flows",
+    "sections": [
+      {
+        "title": "Before you get started",
+        "content": [
+          "Before using theGenerate Selling Profileworkflow action to analyze your records' data, please note the following:",
+          "• TheGive users access to generative AI tools and featuresandCRM data settings must be turned on. Learn more about managing yourAI settings.",
+          "• TheGenerate Selling Profileaction has a limit of 3,000 executions per month, which resets at the start of each month. If you've reached the execution limit, the action will fail until the limit resets. During the beta, this limit is subject to change."
+        ]
+      },
+      {
+        "title": "Use theGenerate Selling Profileworkflow action",
+        "content": [
+          "• In your HubSpot account, navigate toAutomation>Workflows.",
+          "• Click the name of an existing work flow or create a new work flow.",
+          "• Set your enrollment triggers.",
+          "• Click the+ plus iconto add an action.",
+          "• In the left panel, click to expand theAIsection.Then, clickGenerate Selling Profile.",
+          "• In theDomainfield, enter the domain for the company's website. Or, select a property from the data panel token to set as the company domain.",
+          "• At the top, clickSave.",
+          "."
+        ]
+      },
+      {
+        "title": "Use outputs with other work flow actions",
+        "content": [
+          "After adding theGenerate Selling Profileaction to your work flow, you can use the generated output inother work flow actions where the data panel is used.",
+          "• In your HubSpot account, navigate toAutomation>Workflows.",
+          "• Click the name of an existing work flow or create a new work flow.",
+          "• Set up yourGenerate Selling Profileaction.",
+          "• Click the+ plus iconto add an action. Then, select a work flow action.",
+          "• In theChoose data variable panel, click theView properties or action outputs from drop down menu and selectAction outputs.",
+          "• Click to expand theGenerate Selling Profilesection, then selectProblems the company solves,Target ICP,Target Personas,Value Proposition, orWhat does the company.",
+          "• Continue setting up your work flow action."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use the 'Generate Selling Profile' work flow action create selling profiles for your prospecting agent. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:05:37.102060"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/dashboards/use-dashboards-in-the-mobile-app",
+    "title": "Use dashboards in the mobile app",
+    "sections": [
+      {
+        "title": "View and filter your dashboards in the mobile app",
+        "content": [
+          "• Open the HubSpotapp on your iOS or Android device.",
+          "• TapdashboardsDashboardsin the bottom navigation bar, or tap thelistViewMenuicon at the top left, scroll down, and tapdashboardsDashboards.",
+          "• To change your dashboards, tap the name of the current dashboard at the top of the screen and select a different dashboard.",
+          "• To edit the date range applied to the dashboard, tap theDate range drop down menu at the top of the dashboard. Then select a date range. TapApply.",
+          "• Reports on the dashboard which supportOwner&Teamfiltering will have the filtering criteria available. TapOwnersorTeams, and make the selections you're interested in. Alternatively, tap on a report on the dashboard to open it, and apply the filters there.",
+          "• To share a dashboard, tap theshareShare iconat the top right of the screen. Select where to share the report.",
+          "• To view an individual report, tap the report on a dashboard. To view AI insights on the report, tapGenerate Insightsat the bottom of the screen.",
+          "• To drill down into aKPI report, tap one of the values in the KPI chart to open the drill-down table. Once opened, you can tap to access individual CRM records or marketing assets supported on the mobile app (e.g. contacts, deals, marketing emails)."
+        ]
+      },
+      {
+        "title": "Create a report using AI in the mobile app",
+        "content": [
+          "On mobile you can use artificial intelligence (AI) to help create reports. You can enter a phrase or a question which will be used to generate a report. Once the report is generated, you can edit your prompt and regenerate the report to fit your needs before saving and adding it to your dashboard.",
+          "Please note:Please avoid sharing any sensitive information in your enabled data inputs for AI features, including your prompts. Admins can configure generative AI features in account management settings. For information on how HubSpot AI uses your data to provide trustworthy AI, with you in control of your data, you can refer to ourHubSpot AI Trust FAQs.",
+          "• Open the HubSpotapp on your iOS or Android device.",
+          "• At the top left of the screen, tap thelistViewMenuicon. Then, tapdashboardsDashboards.",
+          "• Tap+ AI Reportin the bottom right of the screen.",
+          "• Enter a phrase or question that summarizes the goal of your report. For best results, it's recommended that you include the desired object and time filters. For example,what sales person won the most deals last quarter?",
+          "• TapbreezeSingleStarGenerate. A report will be generated based on your goal.",
+          "• To modify the report's goal and generate a new template, update the text in the prompt, then tapbreezeRegenerateRegenerate. You can continue to enter new prompts and regenerate the report to better meet your goal.",
+          "• TapSave.",
+          "• Edit theReport nameand select the dashboard the report will be added to.",
+          "• TapSave."
+        ]
+      }
+    ],
+    "meta_description": "Manage and create HubSpot dashboards and reports on the go with the mobile app, using intuitive controls and AI-powered features for seamless performance tracking.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:05:50.529946"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/lists/use-ai-assistants-in-lists",
+    "title": "Use the AI assistant in lists to generate filters and descriptions",
+    "sections": [
+      {
+        "title": "Manage AI settings",
+        "content": [
+          "• In your HubSpot account, click the settings settings icon in the top navigation bar.",
+          "• In the left sidebar menu, navigate toAI.",
+          "• In theAccesstab, click to toggle theGive users access to generative AI tools and features switch on. To personalize your content, click to toggle theCRM Dataswitch on. This is recommended to generate outputs relevant to your company. Learn more about managing yourAI settings."
+        ]
+      },
+      {
+        "title": "Create a list with the AI assistant",
+        "content": [
+          "To use the AI assistant when creating a list:",
+          "• In your HubSpot account, navigate toCRM>Lists.",
+          "• In the upper-right, click Create list.",
+          "• Select the object with the records you want to segment in your list.",
+          "• In theGenerate list filters with AItext box, enter a description of the types of records you want to include in the list.",
+          "• ClickNext.",
+          "• The right panel will open with a preview of the generated filters.",
+          "• To adjust your prompt, click Edit prompt,update the description, then clickGenerate filters to generate new filters.",
+          "• If the filters are correct, click Add these filters.",
+          "• ClickReview and save.",
+          "• To generate a list description based on the filters, below theDescriptionfield, clickGenerate with AI. To adjust the description, manually enter changes or clickRegenerate.",
+          "• Confirm the other list details, then clickSave and process list."
+        ]
+      },
+      {
+        "title": "Edit a list's filters with the AI assistant",
+        "content": [
+          "To edit an existing active list's filters with the AI assistant:",
+          "• In your HubSpot account, navigate toCRM>Lists.",
+          "• Click the name of the active list to edit.",
+          "• In the left panel, click Edit filters.",
+          "• In the top right, clickUse AI to create filters.",
+          "• In the right panel, add a description of the records you want to include in the list, then clickGenerate filters.",
+          "• Review the generated filters.",
+          "• To adjust your prompt, click Edit prompt,update the description, then clickGenerate filters to generate new filters.",
+          "• If the filters are correct, click Add these filters.",
+          "• ClickSave list."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use AI to generate HubSpot lists. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:06:04.344352"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/records/use-the-intelligence-tab",
+    "title": "Use the intelligence tab",
+    "sections": [
+      {
+        "title": "Before you get started",
+        "content": [
+          "To enrich within theIntelligencetab, you must:",
+          "• Have aStarter,Professional, orEnterprisesubscription.",
+          "• HaveHubSpot Credits.",
+          "• HaveSuper AdminorEnrich records permissions."
+        ]
+      },
+      {
+        "title": "Use the intelligence tab",
+        "content": [
+          "You can view enrichment data in theIntelligencetab. You can also manually enrich your records from it. Learn more about the available enrichment properties.",
+          "To navigate to theIntelligencetab:",
+          "• Navigate to your contacts or companies.",
+          "• Click the name of the record you’d like to enrich.",
+          "• At the top, click theIntelligencetab."
+        ]
+      },
+      {
+        "title": "Update your data",
+        "content": [
+          "If any contact or company properties are incorrect or missing, there'll be an enrichment prompt at the top of theIntelligencetab. When enriching your data, current property values will be populated or overwritten.",
+          "To update your data:",
+          "• Navigate to your contacts or companies.",
+          "• Click the name of the record you’d like enrich.",
+          "• At the top, click theIntelligencetab",
+          "• If new data is available, clickEnrich. If your data is up to date, no action is needed and theEnrichbutton won't be available.",
+          "• In the right panel, review the properties you want to enrich. By default, all properties will be selected. If you’d like to retain any of your current property values, click the property check box to de-select properties you don’t want to enrich.",
+          "• ClickEnrich.",
+          "Please note:the credit balance reflects the number of credits in your account. Depending on your enrichment settings, instances where enrichment takes up to two hours, or if other users are in the account using, this number may have changed between actions. Pleasereview the Product & Services Catalogfor information about credit tiers and possible upgrades associated with your use of the enrichment products."
+        ]
+      },
+      {
+        "title": "Review visitor activity on company records",
+        "content": [
+          "You can view information about the company visiting your website in the last 30 rolling days.",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• Click the name of the company to review.",
+          "• At the top, click theIntelligencetab",
+          "• In theVisitor activity table, you can review:Website visits: the total number of times people from the company have visited your website. The arrow and percentage shows if visits have changed month over month.Line graph: shows the number of visits over the last 30 days.Unique visitors:total number of unique visitors to your website from the company.Last seen:when someone from the company last visited your site.",
+          "• Website visits: the total number of times people from the company have visited your website. The arrow and percentage shows if visits have changed month over month.",
+          "• Line graph: shows the number of visits over the last 30 days.",
+          "• Unique visitors:total number of unique visitors to your website from the company.",
+          "• Last seen:when someone from the company last visited your site.",
+          "• Top pages & paths:website pages most frequently visited by people from the company. This includes the total number of visits to each page.",
+          "• Top pages & paths:website pages most frequently visited by people from the company. This includes the total number of visits to each page."
+        ]
+      },
+      {
+        "title": "Review business profile details on company records",
+        "content": [
+          "To review key metrics and business profile information on theIntelligencetab:",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• Click the name of the company to review.",
+          "• At the top, click theIntelligencetab.If you have aStarter,Professional, orEnterprisesubscription and you've purchased Breeze Intelligence add-on, at the top, you can review key information about the company including:Employees: the total number of employees.Type:indicates if it is public or private company.Annual revenue:the total amount of money earned by the company over a 12-month period.",
+          "• If you have aStarter,Professional, orEnterprisesubscription and you've purchased Breeze Intelligence add-on, at the top, you can review key information about the company including:Employees: the total number of employees.Type:indicates if it is public or private company.Annual revenue:the total amount of money earned by the company over a 12-month period.",
+          "• Employees: the total number of employees.",
+          "• Type:indicates if it is public or private company.",
+          "• Annual revenue:the total amount of money earned by the company over a 12-month period.",
+          "• Below, you can also review basic information about the company such as address, industry, description, and company keywords.To review additional information about the company’s general information, industry, financial s, location, tech, and social channels, click the relevant title to expand each section.",
+          "• Below, you can also review basic information about the company such as address, industry, description, and company keywords.",
+          "• To review additional information about the company’s general information, industry, financial s, location, tech, and social channels, click the relevant title to expand each section."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to use the intelligence tab to get enriched insights into website visit data for companies within your CRM.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:06:17.907589"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/blog/use-the-post-narration-module",
+    "title": "Use the post narration module",
+    "sections": [
+      {
+        "title": "Add the post narration module to your blog template",
+        "content": [
+          "• In your HubSpot account, navigate toContent>Blog.",
+          "• Click the name of a blog post.",
+          "• In the content editor, click theSettingsmenu and selectPost narration.",
+          "• In the alert banner, click design manager. You will be redirected to your blog post template in the design manager.",
+          "• In your blog post template, paste the following HubL snippet where you want the audio player to appear:",
+          "{% module \"blog_post_audio\" path=\"@hubspot/blog_audio\", override able=False %}",
+          "• To change the color of the player, you can add the styles parameter. For example:",
+          "• In the top right, clickPublish changes."
+        ]
+      },
+      {
+        "title": "Use post narration in blog posts",
+        "content": [
+          "• In your HubSpot account, navigate toContent>Blog.",
+          "• Hover over a blog post, then click Edit.",
+          "• In the content editor, click theSettingsmenu and selectPost narration.",
+          "• In the dialog box, clickGenerate with AI.",
+          "• In the right panel, customize the text of your blog post in theNarration transcript field.",
+          "• Click theAI Voicedropdown menu and select avoice.",
+          "• ClickGenerate. An audio player will appear when the narration is ready to preview.",
+          "• Click theplayerPlayfdsplay iconin the audio player to preview the narration.",
+          "• click Add to blog postto finalize the narration, or clickGenerateto generate the narration again."
+        ]
+      }
+    ],
+    "meta_description": "Learn more about using the post narration module to create audio versions of your blog posts. ",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:06:30.438961"
+  },
+  {
+    "type": "article_content",
+    "url": "https://knowledge.hubspot.com/records/trend-insights-on-records",
+    "title": "View trend insights on company and contact records",
+    "sections": [
+      {
+        "title": "Add the customer spend trends card to a record view",
+        "content": [
+          "Users must haveCustomize record page layoutorSuper Adminpermissions to customize a record view. You can add the Customer spend trends card on contact and company records.",
+          "• Navigate to the record view editor.",
+          "• On the middle column, click Add cards.",
+          "• Select the check box of theCustomer spend trends card.",
+          "• In the top right, clickSave and Exitto apply your changes."
+        ]
+      },
+      {
+        "title": "Analyze spend trends",
+        "content": [
+          "Once you've added theCustomer spend trends card to your contact or company records, you can use the card's reports to monitor customer buying trends, highlighting deviations that can help you address negative trends. Trends use data from associated deal records. If you have access to theAI-assisted insights for reports beta, you can also generate AI-powered analysis to help better understand the report.",
+          "• Navigate to your companies or contacts:In your HubSpot account, navigate toCRM>Companies.In your HubSpot account, navigate toCRM>Contacts.",
+          "• In your HubSpot account, navigate toCRM>Companies.",
+          "• In your HubSpot account, navigate toCRM>Contacts.",
+          "• Click the name of a company or contact.",
+          "• In the middle column, navigate to theCustomer spend trends card.",
+          "• To select a report to view, click theReport type drop down menu, then select areport:MoM Comparative Revenue Analysis: displays monthly revenue based on closed won deal amounts compared to prior periods over a user defined custom date range.Revenue Trend Line: displays revenue from closed won deals over time in a line chart.Revenue by Pipeline: displays revenue from closed won deals broken down by the deal pipeline.",
+          "• MoM Comparative Revenue Analysis: displays monthly revenue based on closed won deal amounts compared to prior periods over a user defined custom date range.",
+          "• Revenue Trend Line: displays revenue from closed won deals over time in a line chart.",
+          "• Revenue by Pipeline: displays revenue from closed won deals broken down by the deal pipeline.",
+          "• To change the period of time you want analyzed by the report, click theDate range drop down menu, then select an option, including relative dates or custom date ranges.",
+          "• To change the frequency for displaying data, click theFrequencydropdown menu, then select an option.",
+          "• To update the axes properties, click Edit axes, then select properties for the X and Y axes.",
+          "• To view more information about a specific value on the report, click adata point. In the dialog box, review the relevant deals.",
+          "• To viewAI-generated insights about the report's data, click to expand theAI insights section. ClickGenerateto populate the insights.",
+          "Learn more about other revenue reports."
+        ]
+      }
+    ],
+    "meta_description": "Learn how to add trend cards to your records and use the cards to analyze prospect and customer behavior.",
+    "breadcrumbs": [],
+    "Latest upload date": "2025-06-19T15:06:42.881658"
+  }
+]
